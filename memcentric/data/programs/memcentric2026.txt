@@ -1,0 +1,11 @@
+# Memory-Centric Design 2026 (1st Memory-Centric Design), held with APCCAS 2026
+# source: https://apccas2026.org/?page_id=495 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-23.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Bokyung Kim {Bokyung Kim Dblpbccxjadcyb} [organizer]
+@session Programme | 
+@invited Memory-Centric Computing for AI Agents: From In-Memory Circuits to Agent-Aware Systems | Bonan Yan {Bonan Yan Dblpbgbxaidj}
+@invited Algorithms for Neuromorphic Computing: Designing Efficient Spiking Neural Networks | Youngeun Kim
+@invited Energy-Efficient AI Processors for Emerging Mobile Robots | Dongyun Kam {Dongyun Kam Dblpcdexeadi}
+@panel Research Opportunities and Career Development in AI Hardware and Circuits & Systems | Bokyung Kim {Bokyung Kim Dblpbccxjadcyb} [moderator]

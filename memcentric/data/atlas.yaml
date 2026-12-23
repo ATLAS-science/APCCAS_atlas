@@ -1,0 +1,24 @@
+# Settings of the Memory-Centric Design atlas. It has no repository of its own: it lives in the folder memcentric/ of the
+# APCCAS atlas, and its page is docs/memcentric/ (build: ATLAS_SUB=memcentric).
+id: memcentric
+short: "Memory-Centric Design"
+name: "Workshop on Memory-Centric Design for Next-Generation AI Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/APCCAS_atlas
+site: https://atlas-science.github.io/APCCAS_atlas/memcentric/
+intro: >-
+  Every circle is a person who took part in the Workshop on Memory-Centric Design for Next-Generation AI Systems, held on
+  the day before APCCAS 2026. In a usual computer the numbers travel from the memory to the processor and back, and in
+  artificial intelligence this travel costs more energy than the arithmetic itself. Memory-centric design does the work
+  inside the memory or next to it, like cooking in the pantry instead of carrying every egg to the kitchen.
+  The programme has talks only, no written papers, so a line would join only people who gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the page of the conference (https://apccas2026.org/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Invited talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

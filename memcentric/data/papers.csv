@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,memcentric2026.txt
+1,2026,talk,Organizing committee,Bokyung Kim (organizer),Organizers,,memcentric2026.txt
+1,2026,session,Programme,,,,memcentric2026.txt
+1,2026,invited,Memory-Centric Computing for AI Agents: From In-Memory Circuits to Agent-Aware Systems,Bonan Yan,Programme,,memcentric2026.txt
+1,2026,invited,Algorithms for Neuromorphic Computing: Designing Efficient Spiking Neural Networks,Youngeun Kim,Programme,,memcentric2026.txt
+1,2026,invited,Energy-Efficient AI Processors for Emerging Mobile Robots,Dongyun Kam,Programme,,memcentric2026.txt
+1,2026,panel,Research Opportunities and Career Development in AI Hardware and Circuits & Systems,Bokyung Kim (moderator),Programme,,memcentric2026.txt

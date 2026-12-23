@@ -1,0 +1,25 @@
+{
+ "year": 2020,
+ "source": "https://www.proceedings.com/57252.html",
+ "read": "2026-12-23",
+ "note": "the contents pages of the proceedings name the two keynotes and no sessions",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware Attack and Assurance with Machine Learning: A Security Threat to Circuits and Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IoT and Blockchain: Technologies, Challenges, and Applications",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

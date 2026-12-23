@@ -1,0 +1,31 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: apccas                    # short id, lower case; ids of papers start with it ("apccas2025:004")
+short: "APCCAS"
+name: IEEE Asia Pacific Conference on Circuits and Systems
+edition_word: conference      # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/APCCAS_atlas
+site: https://atlas-science.github.io/APCCAS_atlas/
+intro: >-
+  Every circle is a person who took part in APCCAS, the IEEE conference on circuits and systems of Asia and the Pacific.
+  A circuit is a set of electronic parts joined together to do one job; a system is many circuits working as a whole.
+  For example, in a hearing aid one circuit amplifies the sound, another turns it into numbers and a third removes the
+  noise; together they are a system. APCCAS is the regional sister of ISCAS, the world symposium on circuits and systems.
+  The first meeting was in Sydney in 1992. Until 2018 it met every two years, and since then every year.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at APCCAS, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every author an id of
+  their own, so two people with the same name stay two circles. The years that dblp lacks (1994-2000, 2004, 2026) come
+  from the records of IEEE; there some authors are printed with initials only ("K. Fujita") and could not be matched.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 1992; the sessions of 1994-2006, 2010, 2016, 2019, 2020 and 2025; the session chairs
+  of these years and of 2014, 2018, 2022 and 2023; the keynotes of most years.
+talks_note: >-
+  Live demonstrations, keynotes, talks, tutorials and session chairs are shown with a label and counted apart from the
+  papers; choose what to see in the list “Show”. A paper presented in a poster session is counted as a paper, because it
+  is reviewed and printed like the others.
+kinds:                        # poster sessions of APCCAS present ordinary papers of the proceedings
+  paper: ["Poster"]

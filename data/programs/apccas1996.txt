@@ -1,0 +1,135 @@
+# APCCAS 1996
+# source: https://www.crossref.org/ (records of IEEE, read 2026-12-23): 132 papers that dblp lacks (data/sources/extra-apccas.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The roles of soft computing and fuzzy logic in the conception, design and deployment of intelligent system | L. A. Zadeh
+Multimedia futures for the global Internet | R. Campbell
+Low bit-rate image coding for facial movement | Kunio Takaya {Kunio Takaya Dblpdhxhada}; R. Todd Reinhardt {R. Todd Reinhardt Dblpbccxidjg}
+New multiresolution motion estimation for wavelet transform video coding | Mi-Sook Chung {Mi-Sook Chung Dblpbehxgcbe}; Suk Kang; Jae-Ho Choi {Jae-Ho Choi Dblpgexdfca}; Hoon-Sung Kwak {Hoon-Sung Kwak Dblpabxcfbe}
+An image coding using overlapped wavelet transform with permutation scan | Tae Won Hur; Jeong Woo Kim {Jeong Woo Kim Dblpebxccfa}; Eung Sung Kim; Joong Han Choi; Keun Young Lee {Keun Young Lee Dblpdcxbade}
+A self-deleting neural network for vector quantization | Michiharu Maeda {Michiharu Maeda Dblpihxhab}; Hiromi Miyajima {Hiromi Miyajima Dblpgaxbbde}; S. Murashima
+Optimized subband coding of images | Kyu-Sik Park; Sung-Chan Hong; Hyeong-Kyo Kim
+Memory-constrained high-order entropy coding by Huffman table sharing and memory allocation | Seung Jun Lee {Seung Jun Lee Dblpjaxeiac}; Jun Seok Song {Jun Seok Song Dblpjjxciia}; Choong Woong Lee {Choong Woong Lee Dblpijxfcci}
+A study on a high-speed Gaussian random number generator | Byungyang Ahn
+The IC design of a high speed RSA processor | Ching-Chao Yang; Chein-Wei Jen {Chein-Wei Jen Dblphgxfdc}; Tian-Sheuan Chang {Tian-Sheuan Chang Dblpeaxgiei}
+An implementation of the 155M physical layer ASIC for ATM network-node interface | Chung-Wook Suh; Sung-Do Kim {Sang Duck Kim Dblpbcxbbfb}; Hee-Bum Jung {Hee-Bum Jung Dblpibxeieb}; Sang-Hoon Choi; Gui-Dong Kim; Won-Chul Song; Kyung-Soo Kim {Kyung-Soo Kim Dblpaixga}
+A source clock recovery by receiving data filling rate in AAL1 traffic | Jong-Hyeong Lee {Jong-Hyeong Lee Dblpcexeddb}
+Novel fractional-N PLL frequency synthesizer with reduced phase error | Yasuaki Sumi {Yasuaki Sumi Dblpidxcegj}; Shigeki Obote {Shigeki Obote Dblpfixihie}; Kazutoshi Tsuda {Kazutoshi Tsuda Dblpbccxidih}; Kouichi Syoubu {Kouichi Syoubu Dblpbccxiedd}; Yutaka Fukui {Yutaka Fukui Dblpjcxbchg}
+Implementation of code tracking loop for PCS system | Young Gyun Jeong; Jin Su Kim; Myoung Jin Kim {Min-Sung Kim Dblpfcxdfci}
+A novel area-efficient MOSFET-C filter design methodology | Shigetaka Takagi {Shigetaka Takagi Dblpjbxdbij}; Kazuyuki Wada {Kazuyuki Wada Dblpdfxbehf}; Nobuo Fujii {Nobuo Fujii Dblpahxcib}; Mohammed Ismail {Mohammed Ismail Dblpfaxfejjyb}; Dong Yong Kim {Dong Yong Kim Dblpccxejie}
+Novel enhanced pole selectivity bandpass filter with large dynamic range | A. Barua
+Verification strategy in PROVER | Khaled M. Elleithy {Khaled M. Elleithy Dblpaexdceg}; M. A. Aref
+Design of integrated continuous-time filters with low group-delay sensitivities | Kazuyuki Wada {Kazuyuki Wada Dblpdfxbehf}; Shigetaka Takagi {Shigetaka Takagi Dblpjbxdbij}; Nobuo Fujii {Nobuo Fujii Dblpahxcib}
+An effective method to find all solutions of piecewise-linear circuits by analyzing piecewise-linear equations step by step | H. Mizutani
+The use of a matrix cache to speed up the conventional transient simulation of piecewise linear circuits | Ekachai Leelarasmee {Ekachai Leelarasmee Dblpiaxgacg}; Methee Hwangkhunnatham {Methee Hwangkhunnatham Dblpaexgedc}
+A simple CMOS delay model for wide applications | Tae-Yong Choi; Won-Il Cho; Dong-Wook Kim
+Delay analysis of coupled transmission lines | Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; S. Muddu
+Speed improvement in the transient analysis of transmission lines | Francis C. M. Lau {Francis Chung-Ming Lau Dblplxfrancischungminglau}; Michael M. Yip {Michael M. Yip Dblpcjixbaea}
+Stability of 2-D discrete systems described by the Fornasini-Marchesini second model | Takao Hinamoto {Takao Hinamoto Dblpccxgfei}
+Multiplier-free IIR filter realizations with periodically time-varying coefficients | Sawasd Tantaratana {Sawasd Tantaratana Dblphaxjdg}
+Wordlength optimization of an MPEG-2 audio decoder | Min-Seop Jeong; Seehyun Kim {Seehyun Kim Dblphjxbahbc}; Jongseo Sohn {Jongseo Sohn Dblphbxbjbc}; Wonyong Sung {Wonyong Sung Dblpccxbjhf}
+Computational ordering of adaptive digital networks under pipeline constraints and its application to DSP compilers | Nobuhiko Sugino {Nobuhiko Sugino Dblpjixbgei}; J. Vilasdechanon; K. Likit-Anurucks {K. Likit-Anurucks Dblphbxdhgc}; Akinori Nishihara {Akinori Nishihara Dblpfgxcfch}
+Robustness of CNN implementations for Gabor-type filtering | Kwok Fai Hui; B. E. Shi
+Adaptive filters based on the high order error statistics | Sung Ho Cho {Sung Ho Cho Dblpddxdgda}; Sang Duck Kim {Sang Duck Kim Dblpbcxbbfb}
+LV complementary differential pair with programmable rail-to-rail constant-g/sub m/ | Changku Hwang {Changku Hwang Dblpiixbachf}; A. Motamed; Mohammed Ismail {Mohammed Ismail Dblpfaxfejjyb}
+A MOS analog mixer using a cross-coupled pair with source followers | Kin Chung Mak {Kin Chung Mak Dblpcahxddaf}; Howard C. Luong {Howard C. Luong Dblpbgaxfahg}
+Design of a novel linear 3-input CMOS OTA and its application to filter realization | MoonJae Jeong; Shigetaka Takagi {Shigetaka Takagi Dblpjbxdbij}; Zdzislaw Czarnul {Zdzislaw Czarnul Dblpdixdfja}; Nobuo Fujii {Nobuo Fujii Dblpahxcib}
+A switched-capacitor N-path signal generator | H. C. Patangia
+A fast algorithm for wavelet packet decomposition using statistical properties of images | Jeong-Ho Park; Jae-Ho Choi {Jae-Ho Choi Dblpgexdfca}; Hooq-Sung Kwak
+Application of uncovered region prediction for very low bit rate video coding | Yeong-An Jeong; Dong-Wook Kim; Sung-Hyun Han {Sung-Hyun Han Dblphcxbib}; Jong-Soo Choi {Jong-Soo Choi Dblpgdxehba}
+A statistical hypothesis test-based image segmentation for low-bit rate coding | Seoung-Jun Oh {Seoung-Jun Oh Dblpacxcfig}; Byung-Jo Bang; En-Suk Kim
+Adaptive contour representation based on morphological segmentation | Gi-Seok Kim; Young-Sik Park; Kun-Weon Song {Kun-Weon Song Dblpfjxbagcb}; Yeong-Ho Ha {Yeong-Ho Ha Dblpggxdche}
+Spatio-temporal scalable video coding using subband and adaptive field/frame interpolation | Takehiro Yoshida {Takehiro Yoshida Dblpcdfxiheb}; Kamtoshi Sawada {Kamtoshi Sawada Dblpcdfxihha}
+A uniform reconstruction level quantizer with improved performance at low bit rates | Seunghyeon Rhee {Seunghyeon Rhee Dblpibxeefj}; Yongkyu Kim {Yongkyu Kim Dblphhxdihe}; Hyun Men Jung {Hyun Men Jung Dblpbbfxidba}; Kyu Tae Park {Kyu Tae Park Dblpgbxbfjb}
+High-order entropy coding for tree structured vector quantization | Jun Seok Song {Jun Seok Song Dblpjjxciia}; Seung Jun Lee {Seung Jun Lee Dblpjaxeiac}; Choong Woong Lee {Choong Woong Lee Dblpijxfcci}
+Efficient Hierarchical Segmentation Based On PSNR For Low Bit Rate Coding | Young-sik Park; Gi-seek Kim; Yong-suk Kim {Yong-Suk Kim Dblphixgghd}; Kun-woen Song {Kun-Weon Song Dblpfjxbagcb}; Yeong-ho Ha {Yeong-Ho Ha Dblpggxdche}
+Implementation of interactive multimedia service system | Seon-Ja Kim; Young-Duk Park
+A multicast-based handoff for seamless connection in picocellular networks | Eunyong Ha; Yanghee Choi {Yanghee Choi Dblpicxcaii}; Chongsang Kim
+Seodang: a desktop video conferencing system for collaborative learning | Sang Jin Kim; Hyun Chul Kang; Hae Jin Kim; Hee Kuck Oh; Young Shik Moon {Young Shik Moon Dblpeixbjcf}; Sung Han Park {Sung-Han Park Dblpbjxejae}
+The communication bridge for message handling and protocol conversion services between ISDN and PSDN | Kun Suk Kim; Tae Man Han; Pyung Dong Cho
+HEART: a software architecture for distributed multimedia multiuser applications | T. Kwon; S. Park; Y. Choi {YoungShig Choi Dblpbfcxidgb}; H. Kim; S. Kwon
+Simulation of reticle seekers using the generated thermal images | Hyun-Ki Hong {Hyun-Ki Hong Dblpbexfjjb}; Sung-Hyun Han {Sung-Hyun Han Dblphcxbib}; Gyoung-Pyo Hong {Gyoung-Pyo Hong Dblpbccxieeh}; Jong-Soo Choi {Jong-Soo Choi Dblpgdxehba}
+A regenerator section overhead processing chip set for STM-64 | Seog-Hoon Lee; Jong-Ho Kim; Dong-Hyun Kim
+Interpretations of risk-sensitivity in dynamic optimization of circuit and systems | Chang-Hee Won; M. K. Sain; B. F. Spencer
+A collision-free reservation protocol for WDM optical star networks | Ho-Sook Lee {Ho-Sook Lee Dblpbccxieac}; Hjung-Yoon Choi; Sung-Woo Park; Young-Chon Kim {Young-Chon Kim Dblpeaxchbf}; Suk-Ju Jung; Sang-Il Lee
+New applications of computational geometry and graph theory to cellular mobile communications | Hiroshi Tamura {Hiroshi Tamura Dblpejxdeif}; Masakazu Sengoku {Masakazu Sengoku Dblpgixdjbg}; Shoji Shinoda {Shoji Shinoda Dblpidxegad}
+Trellis-coded 16-QAM with base station antenna switching in slow Rayleigh fading channel | Young-Kwon Hahm {Young-Kwon Hahm Dblpggxgfdj}
+Adaptive rate subscriber loop data transmission using Ethernet interfaces | Norifumi Takaya {Norifumi Takaya Dblpbccxidhj}; David E. Dodds {David E. Dodds Dblphcxgbgb}; C. D. McCrosky
+2-D adaptive line enhancer using a new lattice structure | N. Watanabe; Takayuki Nakachi {Takayuki Nakachi Dblphexcagd}; Nozomu Hamada {Nozomu Hamada Dblpihxhfd}
+A reconstruction method of damaged two-dimensional signal blocks using error correction coding based on DFT | S. Yamasaki
+Design of multidimensional separable-denominator digital filters in the spatial domain | Takao Hinamoto {Takao Hinamoto Dblpccxgfei}; Akimitsu Doi {Akimitsu Doi Dblpbccxbfja}
+GA-based design of multiplierless 2-D digital filters with very low roundoff noise | Young-Ho Lee {Young-Ho Lee Dblpbhxgbi}; Masayuki Kawamata {Masayuki Kawamata Dblphdxcbjc}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+A design of FIR filter using CSD with minimum number of registers | K. Suzuki; Hiroshi Ochi {Hiroshi Ochi Dblpcexecea}; Shigenori Kinjo {Shigenori Kinjo Dblphhxgfcj}
+Basis matrix representation of morphological filters with N-dimensional structuring elements | Kyung-Hoon Lee {Kyung-Hoon Lee Dblpaexhff}; Byung-Tae Choi {Byung-Tae Choi Dblpgbxbebg}; Aldo W. Morales {Aldo W. Morales Dblpdhxegji}; Sung-Jea Ko {Sung-Jea Ko Dblpdaxeafa}
+Gradient-based complex adaptive IIR notch filters for frequency estimation | Shotaro Nishimura {Shotaro Nishimura Dblpfbxfejj}; Hai-Yun Jiang {Hai-Yun Jiang Dblpccfxhaad}
+Recursive estimation based on the trended hidden Markov model in speech enhancement | Ki Yong Lee {Ki Yong Lee Dblpijxgee}; Jae Yeol Rheem {Jae Yeol Rheem Dblpeexdcbd}; K. Shirai
+Performance of connected digit recognizers with context-dependent word duration modeling | Oh Wook Kwon {Oh Wook Kwon Dblpcdxfhej}; Chong Kwan Un
+Spontaneous dialogue recognition with large out-of-vocabularies | Hang-Seop Lee
+Discriminative state-weighting of HMM-based speech recognizers | Oh Wook Kwon {Oh Wook Kwon Dblpcdxfhej}; Chong Kwan Un
+An overview of transceiver structures for advanced wireless personal communication systems (PCS) | P. Takis Mathiopoulos {P. Takis Mathiopoulos Dblpjgxbfbf}
+The latest FTTH technologies for full service access networks | I. Yamashita
+Methodology is the future | Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+Design of variable 2-D linear phase IIR filters with guaranteed stability | Tian-Bo Deng {Tian-Bo Deng Dblpfgxdagd}
+The roundoff noise analysis for block digital filters realized in cascade form | Uipil Chong; Soon-Jong Kim
+Design of linear phase FIR digital filters using minimal number of adders and subtractors | Mitsuhiko Yagyu {Mitsuhiko Yagyu Dblpjbxfehh}; M. Shiratori; Akinori Nishihara {Akinori Nishihara Dblpfgxcfch}
+Recovery of phase from first order spectrum | K. Takaya
+A performance-oriented circuit partitioning algorithm with logic-block replication for multi-FPGA systems | Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Masao Sato {Masao Sato Dblpafxdie}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}
+A hybrid multilevel/genetic approach for circuit partitioning | Charles J. Alpert {Charles J. Alpert Dblpebxedhj}; Lars W. Hagen {Lars W. Hagen Dblpfcxdbf}; Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}
+An improved partitioning method using clustering refinement [VLSI design] | Namhoon Kim; Chunghee Kim {Chunghee Kim Dblpghxbeji}; Hyunchul Shin {Hyunchul Shin Dblpijxeijg}
+CPU core generation for hardware-software codesign | Kyung-Sik Jang; H. Kunieda {Hiroaki Kunieda Dblpaexgdgd}
+VLSI register, instruction and data caches suited to on chip CPU multi-threading support for real-time multi-media applications | Graham R. Hellestrand {Graham R. Hellestrand Dblpagxbcfd}
+Accurate logic-level power simulation using glitch filtering and estimation | Wei-Chang Tsai {Wei-Chang Tsai Dblphfxdecc}; C. Bernard Shung {C. Bernard Shung Dblpchxfbeb}; D. C. Wang
+A modular and scalable ATM switch using shared buffer architecture | Young-Keun Park; Gyungho Lee {Gyungho Lee Dblpgdxgadg}
+A management mechanism for bus-based multiaccess ATM customer network | Jong-Oh Kim {Jeong Woo Kim Dblpebxccfa}; Young-Wook Cha; Kyou-Ho Lee {Keun Young Lee Dblpdcxbade}
+A high-speed arbitration scheme for an input buffering ATM switch architecture | Jung-Hoon Paik {Jung-Hoon Paik Dblphhxbiag}; Youn-Oh Jung; Chae-Tak Lim {Chae-Tak Lim Dblpbccxiebb}
+Characteristics of mobile communication traffic considering the vehicle movement in a band-shaped service area | Tatsuya Kabasawa {Tatsuya Kabasawa Dblpbexbhcb}; Masakazu Sengoku {Masakazu Sengoku Dblpgixdjbg}
+A 4 Mbps infrared wireless communication system dedicated to mobile computing | Hiroshi Uno {Hiroshi Uno Dblpacxejd}; K. Kumatami; Hiroyuki Okuhata {Hiroyuki Okuhata Dblpgcxdjfh}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}; Toru Chiba {Toru Chiba Dblpdixeea}
+Analysis of connection delay caused by dynamic channel assignment in cellular mobile communication systems | Keisuke Nakano {Keisuke Nakano Dblpdcxdaejyc}; Hiroshi Yoshioka {Hiroshi Yoshioka Dblpiaxeafc}; Masakazu Sengoku {Masakazu Sengoku Dblpgixdjbg}; Shoji Shinoda {Shoji Shinoda Dblpidxegad}
+Adaptive anti-jamming algorithm in DS-CDMA cellular system | Sook-Jin Lee; Hwa-Young Um; Soon-Young Lim; Woo-Gu Park
+A method of reconfiguration for multiple paths based on self-routing in CDMA mobile communication network | Byeong-Cheol Choi; Youn-Kwae Jeong; Chang-Soo Sone; Byeong-Nam Yoon
+Reachability criterion of live free choice Petri nets | T. Matsumoto
+Robust 3-D depth estimation using genetic algorithm in stereo image pairs | Yong-Suk Kim {Yong-Suk Kim Dblphixgghd}; Kyu-Phil Han; Eung-Joo Lee {Eung-Joo Lee Dblphbxcdfh}; Yeong-Ho Ha {Yeong-Ho Ha Dblpggxdche}
+Fast iterative image restoration algorithms | Joon Il Moon; Sang Ku Kim; Joon Ki Paik {Joon Ki Paik Dblpjdxbhba}; Moon Gi Kang {Moon Gi Kang Dblpaaxeafh}
+EMG signals recognition for continuous prosthetic arm control purpose | Jangwoo Kwon; Donghoon Lee; Sangmin Lee {Sangmin Lee Dblpgixdbb}; Naghwan Kim; Seunghong Hong
+Pulse-width-modulation feedforward neural network design with on-chip learning | Jenn-Chyou Bor; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}
+Performance evaluation on 3-D object recognition using a restricted neural network | Yoshikazu Miyanaga {Yoshikazu Miyanaga Dblpihxhcg}; K. Motoyoshi; Koji Tochinai {Koji Tochinai Dblpajxbgd}
+Cost-radius balanced spanning/Steiner trees | H. Mitsubayashi; Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}; Yoji Kajitani {Yoji Kajitani Dblpabxdcd}
+An optimal pin assignment algorithm with improvement of cell placement in standard cell layout | Shin'ichi Wakabayashi {Shin'ichi Wakabayashi Dblpdaxbfhg}; Y. Kishimoto; Tetsushi Koide {Tetsushi Koide Dblpjaxdbcf}
+Vertical floating pins in OTC routing [VLSI layout] | Ines Peters {Ines Peters Dblpccxfbgi}; Paul Molitor {Paul Molitor Dblpmxpmolitor}; M. Weber
+A hierarchical MCM routing using four-via routing | T. Watanabe; T. Fujii
+An improved hierarchical placement technique using clustering and region refinement | Wonjong Kim {Wonjong Kim Dblpbexedjd}; Kitaek Kim; Hyunchul Shin {Hyunchul Shin Dblpijxeijg}
+An analog layout floorplanner using its parameterized module layout structure | Young Soo Kim; Kwang Sub Yoon {Kwang Sub Yoon Dblpfjxjhb}
+Current-mode algorithmic pipeline analog-to-digital converter | A. J. Correia; J. C. Guilherme {Jorge Guilherme Dblpbjxccbf}; J. E. Franca {José E. Franca Dblpaexfeia}
+An 8-bit 70-MHz CMOS digital-to-analog converter with two-stage current cell matrix structure | Ji Hyun Kim; Kwang Sub Yoon {Kwang Sub Yoon Dblpfjxjhb}
+An 8-bit CMOS current-mode folding and interpolation A/D converter with three-level folding amplifiers | Kyung Myun Kim {Kyung Myun Kim Dblpbdfxcchh}; Kwang Sub Yoon {Kwang Sub Yoon Dblpfjxjhb}
+A 3-V, 1.47-mW, 120-MHz comparator for use in a pipeline ADC | J. Ho; H. Cam Luong
+Semi-state description of potassium and sodium channels in hair-cell-type circuits | Louiza Sellami {Louiza Sellami Dblpebxdcic}; Kuan Wong {Kuan Wong Dblpbccxiebi}; Robert W. Newcomb {Robert W. Newcomb Dblpnxrobertwnewcomb}
+Pb/In solder bump formation for a flip-chip bonding technique at high speed optical communication devices | Haksoo Han; Hyunsoo Chung; Sungkook Park; Yungil Joe; Sungsoo Park; Gwanchong Joo; Nam Hwang; Hee Tae Lee; Kang Seungoo; Song Min-Kyu
+Analysis of stability control of a power system with a distributed constant circuit model | Kiyoshi Takigawa {Kiyoshi Takigawa Dblpbccxieff}; Atushi Hamada {Atushi Hamada Dblpbccxieej}; Kensuke Kawasaki {Kensuke Kawasaki Dblpbccxieef}; Hiromu Ariyoshi {Hiromu Ariyoshi Dblpcdxdicf}
+Characteristic curve of nonlinear resistive circuits | Akio Ushida {Akio Ushida Dblpaexdgbi}; L. Jiang; Yoshifumi Nishio {Yoshifumi Nishio Dblpjixfhab}
+Gate load delay computation using analytical models | Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; S. Muddu
+Extracting frequency of an autonomous system by harmonic balance | Bostjan Persic {Bostjan Persic Dblpcaxbjbc}; Igor Medic {Igor Medic Dblpeixbjha}
+Design verification of complex microprocessors | Joonseo Yim {Joonseo Yim Dblpjaxbaha}; Changjae Park {Changjae Park Dblphexegcg}; Wooseung Yang {Wooseung Yang Dblpdhxfbbj}; Hunseung Oh {Hunseung Oh Dblpccxdibj}; Hoon Choi {Hoon Choi Dblpcdxdgce}; Seungjong Lee {Seungjong Lee Dblpibxdhhg}; Nara Won {Nara Won Dblpbgxihgc}; In-Cheol Park {In-Cheol Park Dblpehxeghg}; Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}
+Interconnect simulation based on passivity and method of characteristics | Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}; Junfa Mao {Junfa Mao Dblpcexcehb}; M. L. Wang
+Recent trends in image restoration and enhancement techniques | Aggelos K. Katsaggelos {Aggelos K. Katsaggelos Dblpkxaggeloskaggelos}
+On a generalization of a covering problem on undirected flow networks | Hiroshi Tamura {Hiroshi Tamura Dblpejxdeif}; H. Sugawara; Masakazu Sengoku {Masakazu Sengoku Dblpgixdjbg}; Shoji Shinoda {Shoji Shinoda Dblpidxegad}
+Scheduling directed acyclic task graphs with coarse granularity onto multiprocessors | Choung Shik Park; Sang Bang Choi
+Fault-tolerant meshes with efficient layouts | Toshinori Yamada {Toshinori Yamada Dblpbexegai}; Shuichi Ueno {Shuichi Ueno Dblpibxbfib}
+Link sharing scheme for fault tolerant systolic arrays based on mixed spatial-temporal triple modular redundancy | Mineo Kaneko {Mineo Kaneko Dblpgixghad}; H. Miyauchi; Choon-Sik Park {Choon-Sik Park Dblpcahxddbd}
+Generalized submarking reachability problems under unknown firing count vectors and their inverse problems of Petri nets | T. Matsumoto
+VLSI implementation of edge detector and vector quantizer for very low bitrate video encoding | Koji Miyanohana {Koji Miyanohana Dblpbccxieea}; Gen Fujita {Gen Fujita Dblpfgxfabb}; Takao Onoye {Takao Onoye Dblpdjxfjef}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}
+A novel VLSI architecture for clustering analysis | Mao-Fu Lai; Chaur-Heh Hsieh {Chaur-Heh Hsieh Dblpagxjag}
+A comparison of parallel multipliers with neuron MOS and CMOS technologies | Kei Hirose {Kei Hirose Dblpjfxbiid}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+A high-speed programmable FIR digital filter using switching arrays | Kuk-Tae Hong {Kuk-Tae Hong Dblpijxbabig}; Sung-Dae Yi; Kang-Min Chung
+Design techniques for a PAL/NTSC mixed-signal video encoder with 66 dB SNR and 0.4% differential gain | T. Cummins; J. Purcell
+High-performance VLSI architecture for three-dimensional instrumentation based on a new concurrent memory-access scheme | S. Lee; Masanori Hariyama {Masanori Hariyama Dblpiaxdihg}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Estimation of varying frequency by Gabor filters and neural network | Y. Okano; N. Hamada
+Automatic real-time identification of fingerprint images using wavelet transform and gradient of Gaussian | Woo Kyu Lee {Woo Kyu Lee Dblpbccxiecd}; Jae Ho Chung {Jae Ho Chung Dblpggxffig}
+Space-frequency adaptive image restoration based on wavelet decomposition | Hyoung Ho Lee; Joon Ki Paik {Joon Ki Paik Dblpjdxbhba}
+CMOS rotation-invariant pattern recognition system | Chin-Fong Chiu {Chin-Fong Chiu Dblpijxjca}; Chung-Yu Wu {Chung-Yu Wu Dblpahxbaba}
+Determining shape and reflectance properties objects by using diffuse illumination | Tae-Eun Kim {Tae-Eun Kim Dblpcbxgceh}; Seok-Hyun Ryu {Seok-Hyun Ryu Dblpacxceei}; Jong-Soo Choi {Jong-Soo Choi Dblpgdxehba}
+MCBP neural network formation for efficient recognition of tire sorting code by image processing | GunSeo Koo {GunSeo Koo Dblpbccxieae}; HaeSeok Oh {HaeSeok Oh Dblpbccxieci}
+Quotient canonical feature map competitive learning neural network | Jinwuk Scok; Seongwon Cho
+Comparison between Wiener and CLS image restoration techniques for multichannel images | Jeong Ho Shin {Jeong Ho Shin Dblpbdxhih}; Joon Ki Paik {Joon Ki Paik Dblpjdxbhba}; Moon Gi Kang {Moon Gi Kang Dblpaaxeafh}
+Motion detection and estimation for image sequence analysis using fan filtering and time-recursion method | Jae-Ho Choi {Jae-Ho Choi Dblpgexdfca}; Seung-Phil Lee; Hoon-Sung Kwak {Hoon-Sung Kwak Dblpabxcfbe}
+Abrupt scene change detection based on the temporal activity distributions | Jae Ho Chung {Jae Ho Chung Dblpggxffig}
+Image sequence interpolation for improving the resolution of the magnified image | J. H. Paik; K. P. Hong; J. K. Paik; J. H. Hwang
