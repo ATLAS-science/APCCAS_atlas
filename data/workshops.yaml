@@ -1,0 +1,25 @@
+# All APCCAS meetings. n = the number of the meeting. It met every two years from 1992 to 2018 and has met every year since then.
+# Dates and places: the records of the IEEE proceedings (Crossref). web: the record of the proceedings.
+# 2002: the record of dblp says Singapore, December 16-18; the IEEE record says Denpasar (Bali), October 28-31.
+- {n: 1, year: 1992, dates: "December 1992", place: "Sydney, Australia", web: "https://ieee-cas.org/", program: "", checked: false}   # its list of papers is not found yet
+- {n: 2, year: 1994, dates: "December 5-8, 1994", place: "Taipei, Taiwan", web: "https://doi.org/10.1109/apccas.1994", program: "apccas1994.txt", checked: true}
+- {n: 3, year: 1996, dates: "November 18-21, 1996", place: "Seoul, Korea", web: "https://doi.org/10.1109/apcas.1996", program: "apccas1996.txt", checked: true}
+- {n: 4, year: 1998, dates: "November 24-27, 1998", place: "Chiangmai, Thailand", web: "https://doi.org/10.1109/apccas.1998", program: "apccas1998.txt", checked: true}
+- {n: 5, year: 2000, dates: "December 4-6, 2000", place: "Tianjin, China", web: "https://doi.org/10.1109/apccas.2000", program: "apccas2000.txt", checked: true}
+- {n: 6, year: 2002, dates: "October 28-31, 2002", place: "Denpasar, Bali, Indonesia", web: "https://doi.org/10.1109/apccas.2002", program: "apccas2002.txt", checked: true}
+- {n: 7, year: 2004, dates: "December 6-9, 2004", place: "Tainan, Taiwan", web: "https://ieeexplore.ieee.org/xpl/conhome/9674/proceeding", program: "apccas2004.txt", checked: true}
+- {n: 8, year: 2006, dates: "December 4-7, 2006", place: "Singapore", web: "https://doi.org/10.1109/apccas11460.2006", program: "apccas2006.txt", checked: true}
+- {n: 9, year: 2008, dates: "November 30 - December 3, 2008", place: "Macao, China", web: "https://doi.org/10.1109/apccas13267.2008", program: "apccas2008.txt", checked: true}
+- {n: 10, year: 2010, dates: "December 6-9, 2010", place: "Kuala Lumpur, Malaysia", web: "https://doi.org/10.1109/apccas17063.2010", program: "apccas2010.txt", checked: true}
+- {n: 11, year: 2012, dates: "December 2-5, 2012", place: "Kaohsiung, Taiwan", web: "https://doi.org/10.1109/apccas19685.2012", program: "apccas2012.txt", checked: true}
+- {n: 12, year: 2014, dates: "November 17-20, 2014", place: "Ishigaki, Japan", web: "https://doi.org/10.1109/apccas33695.2014", program: "apccas2014.txt", checked: true}
+- {n: 13, year: 2016, dates: "October 25-28, 2016", place: "Jeju, Korea", web: "https://doi.org/10.1109/apccas39072.2016", program: "apccas2016.txt", checked: true}
+- {n: 14, year: 2018, dates: "October 26-30, 2018", place: "Chengdu, China", web: "https://doi.org/10.1109/apccas45437.2018", program: "apccas2018.txt", checked: true}
+- {n: 15, year: 2019, dates: "November 11-14, 2019", place: "Bangkok, Thailand", web: "https://doi.org/10.1109/apccas47518.2019", program: "apccas2019.txt", checked: true}
+- {n: 16, year: 2020, dates: "December 8-10, 2020", place: "Ha Long, Vietnam", web: "https://doi.org/10.1109/apccas50809.2020", program: "apccas2020.txt", checked: true}
+- {n: 17, year: 2021, dates: "November 22-26, 2021", place: "Penang, Malaysia", web: "https://doi.org/10.1109/apccas51387.2021", program: "apccas2021.txt", checked: true}
+- {n: 18, year: 2022, dates: "November 11-13, 2022", place: "Shenzhen, China", web: "https://doi.org/10.1109/apccas55924.2022", program: "apccas2022.txt", checked: true}
+- {n: 19, year: 2023, dates: "November 19-22, 2023", place: "Hyderabad, India", web: "https://doi.org/10.1109/apccas60141.2023", program: "apccas2023.txt", checked: true}
+- {n: 20, year: 2024, dates: "November 7-9, 2024", place: "Taipei, Taiwan", web: "https://doi.org/10.1109/apccas62602.2024", program: "apccas2024.txt", checked: true}
+- {n: 21, year: 2025, dates: "October 12-15, 2025", place: "Busan, Korea", web: "https://doi.org/10.1109/apccas67402.2025", program: "apccas2025.txt", checked: true}
+- {n: 22, year: 2026, dates: "October 25-28, 2026", place: "Fukuoka, Japan", web: "https://doi.org/10.1109/apccas64421.2026", program: "apccas2026.txt", checked: true}

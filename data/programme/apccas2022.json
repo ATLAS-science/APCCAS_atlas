@@ -1,0 +1,844 @@
+{
+ "year": 2022,
+ "source": "https://www.proceedings.com/68543.html and https://newshub.sustech.edu.cn/en/?p=37670",
+ "read": "2026-12-23",
+ "note": "the contents pages of the proceedings: sections by topic; no chairs. The two opening talks: the news page of SUSTech, which tells their subjects and not their exact titles",
+ "sessions": [
+  {
+   "title": "Opening talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Opening talk of Yong Lian: event-driven system architecture for ultra-low-power AIoT sensors",
+     "authors": [
+      "Yong Lian {Yong Lian Dblpbgxccee}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "keynote",
+     "title": "Opening talk of Shaojun Wei: dynamically reconfigurable technology for AI chips",
+     "authors": [
+      "Shaojun Wei {Shaojun Wei Dblpdjxgbga}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Artificial Intelligent Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design-Technology Co-optimization for Cryogenic Tensor Processing Unit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Texture-Depth-Based Attention for Face Recognition on IoT Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Karnaugh Map Approximate Adder With Intrinsic Error Compensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 1.93TOPS/W Deep Learning Processor with a Reconfigurable Processing Element Array Based on SRAM Access Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of a Low Power Switched-Capacitor-Based Analog Feature Extractor for Voice Keyword Spotting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Key Features Selection of Power System Operation Via Improved Clustering Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Two-stage Training Framework for Hardware Constraints of Computing-in-Memory Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical DNN with Heterogeneous Computing Enabled High-Performance DNA Sequencing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 104.76-TOPS/W, Spike-Based Convolutional Neural Network Accelerator with Reduced On-Chip Memory Data Flow and Operation Unit Skipping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Power Effective DLA for PBs in Opto-Electrical Neural Network Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-modal Asymmetric Autoencoders for Massive Photo Collection Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An LUT-Based Multiplier Array for Systolic Array-Based Convolutional Neural Network Accelerator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biomedical Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reduction of Motion Artifact in PPG signal with CDS-LMS Filter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compact Power Front-end Management for Wireless Supply of Multi-voltages to Neuromodulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low Noise TIA with Continuous Time-Gain Compensation for Ultrasound Transducers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 97 fJ/Conversion Neuron-ADC with Reconfigurable Sampling and Static Power Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 6.78 MHz High-Efficiency Wireless Power Transfer Transmitter With Adaptive Dead-Time Control and Transistor-Width Switching for Implantable Medical Devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Internet of Things Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 0.5 to 2GHz Blocker-Tolerant Receiver Achieving 29dBm OOB-IIP3 and 3.2 to 6dB NF Using Bottom-Plate Switched-Capacitor Technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nanowatt High Order Analog Fully-Differential Bandpass Filter with Passive Switched-Capacitor Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast-Transient Response Capacitor-Less FVF-LDO in 22-nm CMOS Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Power-Aware ECG Transmission Framework with Server Aided Lossless Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multimedia Systems and Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An 8-T Processing-in-Memory SRAM Cell-Based Pixel-Parallel Array Processor for Vision Chips",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Imaging System and Technologies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Subpixel Interpolation Disparity Refinement for Semi-Global Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Image Dataset Annotation Framework for Snow Covered Road Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 30.6-41.5uW 10-bit Column Parallel Single-Slope ADC with Minimum Voltage Feedback for CMOS Image Sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Dynamic JPEG CODEC with Adaptive Quantization Table for Frame Storage Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brain-Machine Interface Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 4-Channel Neural Stimulation IC Design with Charge Balancing and Exponential Current Output",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Wireless Power Design with High PCE and Fast Transient Response over a Large Loading Range for Multi-channel Neural Stimulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Optimization of Inductive Coils for 2FSK-based Power and Data Transmission for Biomedical Implants",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Neural Recording IC Design with on-chip CMOS Electrode Array for Brain-machine Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Noise Neural Signal Amplifier Achieving 1.6 NEF and 2.56 PEF for Brain-Machine Interface",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensory Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient Readout Circuit Based on Incremental Delta-Sigma ADC with Decimation Filter for CMOS Image Sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Linearity BJT-Based Time-Domain CMOS Temperature Sensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 40.6 ppm/°C 368 nW 10 kHz Relaxation Oscillator with Temperature-Sensor-based Piece-Wise Compensation Technique",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analog and Mixed Signal Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Third-Order CIFF Noise-Shaping SAR ADC with Nonbinary Split-Capacitor DAC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving < 1% Precision Clocking Solution with External-R under Practical Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 12-bit 1 GS/s Current Steering DAC with the Appointed and Thermometer Coding Scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 16-Bit 2 MS/s Cyclic-pipelined ADC with Calibration for Inter-stage Amplification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An 8-b 8-GS/s Time-Interleaved SAR ADC With Foreground Offset Calibration in 28nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Geometric Programming-Compatible Slew Rate Modeling for Two-Stage Operational Amplifier Design Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a High Voltage Level Shift with High dV/dt Immunity and High Speed",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-Time-Resolution Time-to-Digital Converter Using Coupled Ring Oscillator with Phase Averaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis and Design of High-Speed and Low-Distortion Bootstrapped Switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Vector Pair Based DWA Algorithm for Linearity Enhancement of CDACs in the NS-SAR ADC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 500-MS/s 9-Bit Time-Domain ADC Using a Nonbinary Successive Approximation TDC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "0.7-6 GHz Programable Gain Push-Pull Driver PA Based on Dual-Loop Biases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Digital Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Accurate and Time-Efficient Subtractor by Cross Format Coding in Stochastic Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Up to 13.7% Increase in Throughput of RISC V SoC Using Timing Speculative Razor SRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power Approximate Multiplier with Sign-Focus Compressor and Error Compensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient Approximate Floating-Point Multipliers for Wireless Communications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low Power and High Speed Designs of CIC Filter for Sigma-Delta ADCs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optically Reconfigurable Gate Array VLSI That Can Support a Perfect Parallel Configuration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ternary In-Memory MAC Accelerator With Dual-6T SRAM Cell for Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 500-MHz 32-bit DETFF-based Shift Register Utilizing 40-nm CMOS Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-Precision PVT-Tolerance Adaptive Clock Circuit Over Wide Frequencies in 28nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy Efficient Precision Scalable Computation Array for Neural Radiance Field Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of Approximate Floating-point FFT with Mantissa Bit-width Adjustment Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SME: A Systolic Multiply-accumulate Engine for MLP-based Neural Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power and Energy Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Ultra-Low-Supply Output-Capacitorless LDO with Signal- and Transient-Enhancement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Precision Hysteresis Controlled MPPT Circuit for Vibration Energy Harvesting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 65-nm Clock-Domain-Crossing Controller for Digital LDO Regulator with 1.7-ns Response Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.3-μA Quiescent Current Output Capacitor-Less LDO with Dynamic Slew Rate Enhance Buffer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 3-D Maximum Power Point Tracking Technique for Energy Harvesting System Based on Hill-Climbing Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Constant-pulse Scheme for Synchronous Half-bridge Converter Module",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Centralized Multi-String PV System Control with Multi-Dimensional MPPT Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 60V Input Integrated 3-to-1 Dual Inductor Hybrid Dickson Converter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Store, Supply, Extract and Recycle: A Boost/Buck Reconfigurable Converter for Thermal Energy Harvesting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Line-Transient Enhancement Techniques for Dual-Path Hybrid Converter Achieving Ultra-Low Output Overshoot/Undershoot",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communications Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 22 mW CMOS Receiver Frontend Using Active-Feedback Baseband and Passive-Voltage Mixers Embedded in Current Mirrors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-latency Multi-format Carrier Phase Recovery Hardware for Coherent Optical Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 160-Gb/s 0.37-pJ/bit PAM4 Optical Receiver in 28-nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 26-38GHz Ultra-Wideband Balanced Frequency Doubler in 0.15µ m GaAs pHEMT Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 4-Vppd160-Gb/s PAM-4 Optical Modulator Driver with All-Pass Filter-Based Dynamic Bias and 2- Tap FFE in 130-nm BiCMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Approximate-Computing-Based Adaptive Equalizer for Polarization Mode Dispersion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Complexity Parallel Syndrome Computation for BCH Decoders Based on Cyclotomic FFT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reconfigurable Active-RC Filter with Variable Gain and An RC-Reused Tuning Circuit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 50-Gb/s NRZ Receiver Targeting Low-Latency Multi-Chip Module Optical I/O in 45-nm SOI CMOS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Intelligent Security Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward A Real-Time Elliptic Curve Cryptography-Based Facial Security System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Digital Signal Processing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Eigen-decomposition Free Method for Computing Graph Fourier Transform Centrality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Implementation of Matrix Decomposition Based FIR Filter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time Skew Calibration for Time-Interleaved Analog-to-Digital Converters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of Matrix Filter Using Discrete Cosine Transform and Path Graph",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Signal Processing, Control and Communications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-Complexity Dynamic Single-Minimum Min-Sum Algorithm and Hardware Implementation for LDPC Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-speed Event-based Object Tracking with Heterogeneous Computing Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emotion Recognition of Physical Activities for Health Monitoring Using Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D Autonomous Navigation of UAVs: An Energy-Efficient and Collision-Free Deep Reinforcement Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Evasive Path Planning with Velocity Constraint",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thermometer Code of Log Mel-Frequency Spectral Coefficient for BNN-based Keyword Spotting System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Nonlinearly Systems and Circuit Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Responsive Framework for Optimal Power Flow Analysis in Power System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chaotic Sampling of Double Scroll Chaos for Digital Random Number Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autoencoder-Based Anomaly Detection for Time Series Data in Complex Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Change Point Detection for Time Series Data in Complex Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Nanoelectronics, Devices and System Integration",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bitwise Logical Operations in VCMA-MRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum Efficiency Enhancement in Si Avalanche Photodiodes in the NIR Regime via Surface Texturing Towards Autonomous Driving Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling of Sneaky Hardware Trojan Using Spin-orbit Torque Assisted Magnetic Tunnel Junction for High Speed Digital Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulation of Gap Structure Optical Waveguide with Phase Change Materials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logic Locking for Hardware Security Using Voltage-Gated Spin-orbit Torque Magnetic Tunnel Junction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "5G and Beyond Technologies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 32dBm OOB-IIP3 BW-Extended 5G-NR Receiver with 4th-Order Gain-Boosted N-Path LNA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 300-GHz Wideband Injection Locked Frequency Quadrupler in 250-nm InP DHBT Technology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Electronic Design Automation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hybrid Method for Signal Probability Estimation with Combinational Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical and Recursive Floorplanning Algorithm for NoC-Bascd Scalable Multi-Die FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Improved Multi-Objective Optimization Framework for Soft-Error Immune Circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Education in Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "\"Fusion, Interaction, and Training\": Cultivating Innovative Leading Talents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of a Training Computer Program for Circuit Analysis in the Time Domain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy Efficient Memory Computing Circuit and Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Quantization Model Based on a Floating-point Computing-in-Memory Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RRAM Computing-in-Memory Using Transient Charge Transferring for Low-Power and Small-Latency AI Edge Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 22-nm FDSOI 8T SRAM Based Time-Domain CIM for Energy-Efficient DNN Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pipelined Computing-in-Memory Macro with Computation-Memory Aware Technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 55nm 32Mb Digital Flash CIM Using Compressed LUT Multiplier and Low Power WL Voltage Trimming Scheme for AI Edge Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient Mixed-Bit ReRAM-based Computing-in-Memory CNN Accelerator with Fully Parallel Readout",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Devices, Circuits and Systems Beyond Moore’s Law",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Reliable and Economical Test Method for Semiconductor Device Aging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Booth-based Digital Compute-in-Memory Marco for Processing Transformer Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Total Dose and Single Event Effects on 16 Mbit Standalone Spin-Transfer Torque MRAM with 45 nm CMOS Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Synergetic Effects of Total Ionizing Dose and High Temperature on 180 nm DSOI Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of Integrated Circuit Hard Defect Location System Based on Thermal Laser Stimulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Application-specific AI inference on FPGAs",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware-Aware Quantization for Multiplierless Neural Network Controllers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Implementation of N-BEATS for Time Series Forecasting Using Block Minifloat Arithmetic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "RF/mmW/Sub-THz Circuits and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Frequency-Selective Limiting Using Automatic Gain Control of Stagger-Tuned N-Path Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.006-mm26-to-20-Gb/s NRZ Bang-Bang Clock and Data Recovery Circuit With Dual-Path Loop",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 60-GHz CMOS Balanced Power Amplifier with Miniaturized Quadrature Hybrids Achieving 19.0-dBm Output Power and 24.4% Peak PAE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 28GHz Current-mode Outphasing Power Amplifier with 23.3dBm Psat and 44.2% PAE in 40nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.004-mm2 O.7-V 31.654-μW BPSK Demodulator Incorporating Dual-Path Loop Self-Biased PLL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 27-29.5GHz 6-Bit Phase Shifter with 0.67 -1.5 degrees RMS Phase Error in 65nm CMOS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Design for Test on Memory, Circuit, and Device",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-type SRAM Test Structure with an Improved March LR Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of SEL Self-Recovery Hardness for 90nm COTS Devices Using R-C-S Network with DC-DC Converter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Study on Single Event Burnout Effect for 18V LDMOS Based on 0.18µm Process Technology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Efficient Design for Post-Quantum Cryptography",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A High-Speed NTT-Based Polynomial Multiplication Accelerator with Vector Extension of RISC-V for Saber Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High Throughput and Configurable Pseudo-random Number Extension Generator for Lattice-based Post-quantum Cryptography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight and Efficient Hardware Implementation for Saber Using NTT Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Efficient Architecture of Polynomial Multiplier with Variable Parameter Based on 2KNTT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Security Estimates for Approximate, IoT-Friendly R-LWE Cryptosystems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Speed and Low-Complexity Modular Reduction Design for CRYSTALS-Kyber",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxccee": "16/2244",
+  "Dblpdjxgbga": "39/6160"
+ }
+}

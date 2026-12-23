@@ -1,0 +1,578 @@
+# APCCAS 2008
+# source: https://dblp.org/db/conf/apccas/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.proceedings.com/4473.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 471 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 1 papers of the programme not in the proceedings (left out)
+#   the contents pages of the printed proceedings: sessions and chairs
+@session Keynote I | Seng-Pan U {Seng-Pan U Dblpdjxghac}
+@keynote New architectures for low-power delta-sigma analog-to-digital converter | Gabor C. Temes {Gabor C. Temes Dblpigxdgbd}
+@session Keynote II | 
+@keynote Body channel communication for low energy BSN/BAN | Hoi-Jun Yoo {Hoi-Jun Yoo Dblpdhxcghg}; Namjun Cho {Namjun Cho Dblpgexca}
+@session Special Session: High Performance Data Converters | Franco Maloberti {Franco Maloberti Dblpcbxejgi}
+High-performance data converters: Trends, process technologies and design challenges | Franco Maloberti {Franco Maloberti Dblpcbxejgi}
+A low offset rail-to-rail 12b 2MS/s 0.18μm CMOS cyclic ADC | Young-Ju Kim {Young-Ju Kim Dblpbixgiag}; Hee-Cheol Choi {Hee-Cheol Choi Dblpfcxbjcb}; Pil-Seon Yoo {Pil-Seon Yoo Dblpbecxdcij}; Dong-Suk Lee {Dong-Suk Lee Dblpbecxdcih}; Joong-Ho Choi {Joong-Ho Choi Dblpbgxjifd}; Seung-Hoon Lee {Seung-Hoon Lee Dblpchxbgaeyg}
+A 1.8V 12-bit 230-MS/s pipeline ADC in 0.18μm CMOS technology | Thomas Liechti {Thomas Liechti Dblpbecxdebb}; Armin Tajalli {Armin Tajalli Dblpjcxfhei}; Omer Can Akgun {Omer Can Akgun Dblpagxghbh}; Zeynep Toprak Deniz {Zeynep Toprak Deniz Dblpcixgigh}; Yusuf Leblebici {Yusuf Leblebici Dblplxyusufleblebici}
+A flexible 12-bit self-calibrated quad-core current-steering DAC | Georgi I. Radulov {Georgi I. Radulov Dblpfhxcehi}; Patrick J. Quinn {Patrick J. Quinn Dblphexdjbc}; Hans Hegt {Hans Hegt Dblpifxbebc}; Arthur H. M. van Roermund {Arthur H. M. van Roermund Dblpggxceca}
+@session Special Session: Flexible Architectures for Communications | Gerald E Sobelman {Gerald E. Sobelman Dblpsxgeraldesobelman}; Xiaofang Zhou {Xiaofang Zhou Dblpbibxcibbyc}
+Reconfigurable baseband processing platform for communication systems | Xiaofang Zhou {Xiaofang Zhou Dblpbibxcibbyc}; Shuang Zhao {Shuang Zhao Dblpbixejbe}; Wenqing Lu {Wenqing Lu Dblpbbxhfdf}; Chao Lu {Chao Lu Dblpfhxgbjc}; Gerald E. Sobelman {Gerald E. Sobelman Dblpsxgeraldesobelman}
+Enhanced channel selection using digital low-IF in Weaver receiver architecture | Misteltein Pak-Kee Chan {Misteltein Pak-Kee Chan Dblpjjxjcj}; Oliver Chiu-sing Choy {Oliver Chiu-sing Choy Dblpcxoliverchiusingchoy}; Kong-Pang Pun {Kong-Pang Pun Dblpafxbijh}; Cheong-Fat Chan {Cheong-Fat Chan Dblphaxfbgb}; Alex Ka Nang Leung {Ka Nang Leung Dblpgcxfjfd}
+Mapping algorithms of MIMO to a Multi-Pipeline Reconfigurable System | Li Li {Li Li Dblpfdxcbijyd}; Yong-Sheng Yin {Yong-Sheng Yin Dblpabxchib}; Minglun Gao {Minglun Gao Dblpebxieff}
+Scalable interpolation architecture for soft-decision Reed-Solomon decoding | Jiangli Zhu {Jiangli Zhu Dblpjfxcgij}; Xinmiao Zhang {Xinmiao Zhang Dblpiaxdgfh}
+Flexible LDPC decoder architecture for high-throughput applications | Sangmin Kim {Sangmin Kim Dblpibxbicbyd}; Gerald E. Sobelman {Gerald E. Sobelman Dblpsxgeraldesobelman}; Hanho Lee {Hanho Lee Dblpcgxfdj}
+@session Special Session: Advanced ESD Protection Techniques for CMOS Integrated Circuits | Morris Ker {Ming-Dou Ker Dblpgexgdaj}; Elyse Rosenbaum {Elyse Rosenbaum Dblphixdfij}
+Cumulative electrostatic discharge induced degradation of power-rail ESD clamp device in high-voltage CMOS/DMOS technologies | Chung-Ti Hsu {Chung-Ti Hsu Dblpbecxddib}; Shu-Chuan Chen {Shu-Chuan Chen Dblpgexdeda}; Yen-Hsien Chen {Yen-Hsien Chen Dblpbecxdeah}; Yu-Ti Su {Yu-Ti Su Dblpbgxecgg}; Ming-Fang Lai {Ming-Fang Lai Dblpjbxffce}; Che-Hung Chen {Che-Hung Chen Dblpbecxdcjh}; Po-An Chen {Po-An Chen Dblpcfxbbjj}
+UVeriESD: An ESD verification tool for SoC design | Kelvin K. Hsueh {Kelvin K. Hsueh Dblpbecxddef}; Sin-Hao Ke {Sin-Hao Ke Dblpbecxdejc}; Jeffrey Lee {Jeffrey Lee Dblpbecxdefa}; Elyse Rosenbaum {Elyse Rosenbaum Dblphixdfij}
+Active ESD protection design against cross-power-domain ESD stresses in CMOS integrated circuits | Shih-Hung Chen {Shih-Hung Chen Dblphcxghfg}; Chih-Ting Yeh {Chih-Ting Yeh Dblpabxjieh}
+Measurement on snapback holding voltage of high-voltage LDMOS for latch-up consideration | Wen-Yi Chen {Wen-Yi Chen Dblpibxchj}; Ming-Dou Ker {Ming-Dou Ker Dblpgexgdaj}; Yeh-Jen Huang {Yeh-Jen Huang Dblpejxjiab}; Yeh-Ning Jou {Yeh-Ning Jou Dblpbjxjiac}; Geeng-Lih Lin {Geeng-Lih Lin Dblpbaxjiac}
+@session Sensors and MEMS | Amine Bermak {Amine Bermak Dblpifxbbbd}
+A vision sensor with background subtraction processor using mixed analog-digital architecture | Jun Umezawa {Jun Umezawa Dblpbecxddfa}; Hitoshi Kitazawa {Hitoshi Kitazawa Dblpdhxcacg}
+PCA/ICA-based SVM for fall recognition using MEMS motion sensing data | Guangyi Shi {Guangyi Shi Dblphixdjee}; Yuexian Zou {Yuexian Zou Dblpfbxgfbi}; Yufeng Jin {Yufeng Jin Dblpidxdfeh}; Wen Jung Li {Wen Jung Li Dblpbcfxgeag}
+A low-power RF front-end of passive UHF RFID transponders | Changming Ma {Changming Ma Dblpfgxbdch}; Xingjun Wu {Xingjun Wu Dblphaxgfcb}; Chun Zhang {Chun Zhang Dblphhxciggyb}; Zhihua Wang {Zhihua Wang Dblpggxgiacyb}
+PSoC implementing vehicle auxiliary vacuum brake system with Kalman filter | Chia-Chang Tong {Chia-Chang Tong Dblphexjiii}; Yau-Jeng Tsai {Yau-Jeng Tsai Dblpbecxdeci}; Shih-Fan Li {Shih-Fan Li Dblpbecxdegg}; Jhih-Yu Lin {Jhih-Yu Lin Dblpbecxdffb}; Ming-Han Ho {Ming-Han Ho Dblpbecxddji}; Yu-Hao Lin {Yu-Hao Lin Dblphhxjfdg}
+A simple and ultra-low power capacitive pressure micro-sensor sensing system design | Ya-Hsin Hsueh {Ya-Hsin Hsueh Dblphfxbeea}; Jeng-Hsien Lin {Jeng-Hsien Lin Dblpbecxddih}; Meng-Kai Su {Meng-Kai Su Dblpbecxddda}
+@session Special Session: RF/Microwave Filters | Kam-Weng Tam {Kam-Weng Tam Dblpgbxeceb}; Sio-Weng Ting {Sio Weng Ting Dblpbecxdcff}
+Q-band bandpass filter designs in heterodyne receiver for radio astronomy | Yo-Shen Lin {Yo-Shen Lin Dblpfbxhge}; Yu-Shu Hsieh {Yu-Shu Hsieh Dblpbecxddeg}; Yuh-Jing Hwang {Yuh-Jing Hwang Dblpgcxbachj}; Chau-Ching Chiong {Chau-Ching Chiong Dblpiixbacia}
+Multi-spurious suppression for microstrip dual-mode bandpass filter using triple U-shaped defected ground structure | Chon Chio Leong {Chon Chio Leong Dblpbecxdeeh}; Sio Weng Ting {Sio Weng Ting Dblpbecxdcff}; Kam-Weng Tam {Kam-Weng Tam Dblpgbxeceb}
+Compact microstrip square-loop dual-mode bandpass filter design with wideband response | Ting-Shan Lv {Ting-Shan Lv Dblpbecxdegb}; Si-Weng Fok {Si-Weng Fok Dblpfgxbjeg}; Pedro Cheong {Pedro Cheong Dblpbcfxhbij}; Kam-Weng Tam {Kam-Weng Tam Dblpgbxeceb}
+@session Special Session: Power Quality - I | Qi-Rong Jiang; Xiang-Ning Xiao {Xiangning Xiao Dblpbdexffjj}
+Experimental investigation of the operation characteristics of 3-phase 3-wire active power filter | Yang Han {Yang Han Dblphixeaibyc}; Wen-Xiang Song {Wen-Xiang Song Dblpbecxdcgb}; Lin Xu {Lin Xu Dblpeaxbagiyj}; Gang Yao {Gang Yao Dblpibxgjja}; Lidan Zhou {Lidan Zhou Dblpghxjhe}; Muhammad Mansoor Khan {Muhammad Mansoor Khan Dblpfgxedg}; Chen Chen {Chen Chen Dblpgfxeecdyca}
+Study on assessment model of event-type power disturbances | Xiangning Xiao {Xiangning Xiao Dblpbdexffjj}; Shun Tao {Shun Tao Dblpbecxdcjd}
+Research on harmonic penetration between different voltage levels | Tengfei Wang {Tengfei Wang Dblpbecxddfe}; Yongqiang Zhu {Yongqiang Zhu Dblphixebi}; Yonghai Xu {Yonghai Xu Dblpbecxdeac}; Xiangning Xiao {Xiangning Xiao Dblpbdexffjj}
+A decoupling-controlled STATCOM for power quality improvement of impact loads | Chunpeng Zhang {Chunpeng Zhang Dblpbcxdiag}; Qirong Jiang {Qirong Jiang Dblpbecxdcjb}; Luyuan Tong {Luyuan Tong Dblpbecxdffd}
+@session Biomedical Circuits & Systems | Mohamad Sawan {Mohamad Sawan Dblpbixgib}
+A 0.6-V 1.8-μW automatic gain control circuit for digital hearing aid | Yu-Cheng Su {Yu-Cheng Su Dblpdhxehgi}; Shuenn-Yuh Lee {Shuenn-Yuh Lee Dblpjcxgadd}; An-Po Lin {An-Po Lin Dblpbecxdeii}
+A low-power bio-sensor interface with wide measurement range | Yu Chai {Yu Chai Dblpbecxdedb}; Pak Kwong Chan {Pak Kwong Chan Dblpjcxbace}
+An efficiency-enhanced CMOS voltage regulator module for bio-electronic implants | Cihun-Siyong Alex Gong {Cihun-Siyong Alex Gong Dblpbexbadig}; Kai-Wen Yao {Kai-Wen Yao Dblpcexbadig}; Yen-Huan Huang {Yen-Huan Huang Dblpbecxddce}; Muh-Tian Shiue {Muh-Tian Shiue Dblpcbxbbj}
+Patient classification based on pre-hospital heart rate variability | Pavitra Padmanabhan {Pavitra Padmanabhan Dblpbecxdceb}; Zhiping Lin {Zhiping Lin Dblpebxehjyb}; Guang-Bin Huang {Guang-Bin Huang Dblpjfxfjbc}; Marcus Eng Hock Ong {Marcus Eng Hock Ong Dblpdfxjifg}
+Retinal vessel segmentation using histogram matching | Giri Babu Kande {Giri Babu Kande Dblpiaxeagc}; Satya Savithri Tirumala {Satya Savithri Tirumala Dblpjfxfjaa}; P. Venkata Subbaiah {P. Venkata Subbaiah Dblpeixbije}
+@session Data Converters I | Hao San {Hao San Dblpfixfhcc}
+1.5-V 10-Ms/s 8-bit Pipeline ADC in 0.13 μm CMOS using metal fringe capacitor | Fuding Ge {Fuding Ge Dblpdixcgfj}; Scot Kellar {Scot Kellar Dblpbecxddif}; Brent Thomas {Brent Thomas Dblpahxfahc}
+A low power 12-bit 40MS/s pipelined ADC with digital calibration | Huayu Jia {Huayu Jia Dblpbecxddij}; Guican Chen {Guican Chen Dblpejxgiac}; Hong Zhang {Hong Zhang Dblpcexgjbe}
+A two-stage pipelined passive charge-sharing SAR ADC | Alireza Imani {Alireza Imani Dblpbecxdegf}; Mehrdad Sharif Bakhtiar {Mehrdad Sharif Bakhtiar Dblpcjxfjg}
+A 12-bit 150-MSample/s current-steering DAC | Shupeng Zhong {Shupeng Zhong Dblpaixbafba}; Nick Tan {Nick Tan Dblpbecxdfbd}
+A new wideband, high-linear passive Sample and Hold structure suitable for high-speed, high-resolution ADCs | Khosrov Dabbagh-Sadeghipour {Khosrov Dabbagh-Sadeghipour Dblpfaxibhj}
+@session UWB LNA and Transmitter Design | Tszshing Cheung {Tszshing Cheung Dblpfdxgcg}
+A 1V low noise amplifier for WiMAX / UWB applications | Hsiu-Chun Lai {Hsiu-Chun Lai Dblpbecxdehd}; Zhi-Ming Lin {Zhi-Ming Lin Dblpddxcjdd}
+Signal-to-noise ratio improvement of common-gate CMOS LNA for Ultra-Wide-Band | Teppei Hayashi {Teppei Hayashi Dblpbecxdchh}; Hiroki Sato {Hiroki Sato Dblphhxbha}; Akira Hyogo {Akira Hyogo Dblpfhxfdhg}; Keitaro Sekine {Keitaro Sekine Dblpagxccji}
+A 3-5GHz amplitude and spectrum tunable impulse radio UWB transmitter | Lingli Xia {Lingli Xia Dblpfaxjcec}; Weinan Li {Weinan Li Dblpicxchbe}; Yumei Huang {Yumei Huang Dblpdixedhc}; Zhiliang Hong {Zhiliang Hong Dblpafxjadcyb}
+A 480 Mbps MB-OFDM-based UWB baseband inner transceiver | Wen-Hua Wu {Wen-Hua Wu Dblpjfxbacia}; Yuan-Wei Wu {Yuan-Wei Wu Dblpdhxbbcej}; Hsi-Pin Ma {Hsi-Pin Ma Dblpfhxfchh}
+@session VLSI for Arithmetic | Chiu-Sing Choy {Oliver Chiu-sing Choy Dblpcxoliverchiusingchoy}
+Area-time-power efficient VLSI design for residue-to-binary converter based on moduli set (2n, 2n+1-1, 2n-1) | Su-Hon Lin {Su-Hon Lin Dblpdgxfjgg}; Ming-Hwa Sheu {Ming-Hwa Sheu Dblpjhxejcg}; Chao-Hsiang Wang {Chao-Hsiang Wang Dblpjixbieh}; Yuan-Ching Kuo {Yuan-Ching Kuo Dblpagxjiac}
+Design of square generator with small look-up table | Wei-Chang Tsai {Wei-Chang Tsai Dblphfxdecc}; Ming-Der Shieh {Ming-Der Shieh Dblpcbxejdi}; Wen-Ching Lin {Wen-Ching Lin Dblpdgxchbf}; Chin-Long Wey {Chin-Long Wey Dblpehxfhj}
+High-speed and low-power serial accumulator for serial/parallel multiplier | Manas Ranjan Meher {Manas Ranjan Meher Dblpjixjecj}; Ching-Chuen Jong {Ching-Chuen Jong Dblpffxdcfa}; Chip-Hong Chang {Chip-Hong Chang Dblpjfxbdh}
+Low-latency VLSI architecture of a 3-input floating-point adder | Andre Guntoro {Andre Guntoro Dblpjfxgdjd}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Fast point operation architecture for Elliptic Curve Cryptography | Qingwei Li {Qingwei Li Dblpbfxcifg}; Zhongfeng Wang {Zhongfeng Wang Dblpghxfacayb}; Xingcheng Liu {Xingcheng Liu Dblpbexbiah}
+@session Adaptive Signal Processing | Shing Chow Chan {Shing-Chow Chan Dblpgaxgifj}
+A new family of robust sequential partial update least mean M-estimate adaptive filtering algorithms | Yi Zhou {Yi Zhou Dblpabxbjabybe}; Shing-Chow Chan {Shing-Chow Chan Dblpgaxgifj}; Ka-Leung Ho {Ka-Leung Ho Dblpedxdhfj}
+Mean square error analysis of the PG algorithm for adaptive IIR notch filter with constrained poles and zeros using power spectral density method | Rachu Punchalard {Rachu Punchalard Dblpaixbjef}; Jeerasuda Koseeyaporn {Jeerasuda Koseeyaporn Dblpdjxfced}; Paramote Wardkein {Paramote Wardkein Dblpegxgjii}
+A new noise-constrained normalized least mean squares adaptive filtering algorithm | Shing-Chow Chan {Shing-Chow Chan Dblpgaxgifj}; Zhiguo Zhang {Zhiguo Zhang Dblpcbxbdac}; Yi Zhou {Yi Zhou Dblpabxbjabybe}; Yong Hu {Yong Hu Dblpejxcjafyd}
+A variable parameter improved proportionate normalized LMS algorithm | Ligang Liu {Ligang Liu Dblpahxbidayd}; Masahiro Fukumoto {Masahiro Fukumoto Dblpgaxcjbf}; Shiyong Zhang {Shiyong Zhang Dblpafxgjc}
+On the convergence analysis of the transform domain normalized LMS and related M-estimate algorithms | Shing-Chow Chan {Shing-Chow Chan Dblpgaxgifj}; Yi Zhou {Yi Zhou Dblpabxbjabybe}
+@session Special Session: Human Machine Interaction Intelligent System - I | Qianhua He {Qianhua He Dblpacxejie}; Lianwen Jin {Lianwen Jin Dblpfexdccb}
+Fractional Fourier transform based auditory feature for language identification | Wei-Qiang Zhang {Wei-Qiang Zhang Dblphcxggheyb}; Liang He {Liang He Dblpecxjgdyd}; Tao Hou {Tao Hou Dblpddxbafgh}; Jia Liu {Jia Liu Dblpejxbcefyb}
+Modified quadratic discrimination function for non-normal distribution and its application in speech emotion recognition | Yan Zhao {Yan Zhao Dblpiixfdcaydh}; Li Zhao {Li Zhao Dblpjhxehaiyd}; Cairong Zou {Cairong Zou Dblphaxhbb}; Yinhua Yu {Yinhua Yu Dblpbdjxicbe}; Chengwei Huang {Chengwei Huang Dblpebxbaaei}; Qingyun Wang {Qingyun Wang Dblpfdxddbaye}
+Gesture recognition based on 3D accelerometer for cell phones interaction | Zhenyu He {Zhenyu He Dblpfhxgceayg}; Lianwen Jin {Lianwen Jin Dblpfexdccb}; Li-Xin Zhen {Li-Xin Zhen Dblpadxbeae}; Jiancheng Huang {Jiancheng Huang Dblpidxcdf}
+Channel compensation technology in differential GSV-SVM speaker verification system | Liang He {Liang He Dblpecxjgdyd}; Wei-Qiang Zhang {Wei-Qiang Zhang Dblphcxggheyb}; Yuxiang Shan {Yuxiang Shan Dblpfgxihie}; Jia Liu {Jia Liu Dblpejxbcefyb}
+Cluster validation for subspace clustering on high dimensional data | Lifei Chen {Lifei Chen Dblpcaxebij}; Qingshan Jiang {Qingshan Jiang Dblpbixdgah}; Shengrui Wang {Shengrui Wang Dblpwxshengruiwang}
+@session Special Session: Power Quality - II | Qi-Rong Jiang; Xiang-Ning Xiao {Xiangning Xiao Dblpbdexffjj}
+Nonlinear decoupled control of back-to-back voltage source converter | Gangui Yan {Gangui Yan Dblpgdxbafjf}; Gui-qiang Jiang {Gui-qiang Jiang Dblpbecxddca}; Mu Gang {Mu Gang Dblpbecxddbd}; Junhui Li {Junhui Li Dblpaixfaa}; Tao Chen {Tao Chen Dblpgjxfba}; Ya-feng Huang {Ya-feng Huang Dblpbecxddgf}; Jian Wang {Jian Wang Dblpdjxeej}
+Evaluation of disaster level caused by power quality problems | Yongqiang Zhu {Yongqiang Zhu Dblphixebi}; Yingying Liu {Yingying Liu Dblpecxibe}; Yonghai Xu {Yonghai Xu Dblpbecxdeac}; Xiangning Xiao {Xiangning Xiao Dblpbdexffjj}
+An optimal control strategy for power capacity based on railway power static conditioner | Yingdong Wei {Yingdong Wei Dblpbecxdcdf}; Qirong Jiang {Qirong Jiang Dblpbecxdcjb}; Xiujuan Zhang {Xiujuan Zhang Dblpgcxhhib}
+Dynamic secondary arc analysis and simulation research under different line model | Lixia Zhou {Lixia Zhou Dblpbdxceb}; Zhongdong Yin {Zhongdong Yin Dblpcbxjfed}; Xiangning Xiao {Xiangning Xiao Dblpbdexffjj}; Yueting Tan {Yueting Tan Dblpbecxdfag}
+@session Life Science & Health Care Systems | Pau-Choo Chung {Pau-Choo Chung Dblpadxddhb}; Mingchui Dong {Mingchui Dong Dblpbehxjdgi}
+Power saving mobile monitoring system on architectures | Chiung-Hsing Chen {Chiung-Hsing Chen Dblpaixigih}
+An ANT network bi-directional wireless homecare system | Ya-Hsin Hsueh {Ya-Hsin Hsueh Dblphfxbeea}; Kuan-Wei Chen {Kuan-Wei Chen Dblpcdxdegf}
+Automatic ECG interpretation via morphological feature extraction and SVM inference nets | Wai Kei Lei {Wai Kei Lei Dblpjaxidhi}; Ming-Chui Dong {Ming-Chui Dong Dblphdxfbeb}; Jun Shi {Jun Shi Dblpdbxgcg}; Bin Bin Fu {Bin Bin Fu Dblpdfxbbdhi}
+Modeling malware propagation in complex networks based on cellular automata | Yurong Song {Yurong Song Dblpaixegjb}; Guoping Jiang {Guo-Ping Jiang Dblpfdxejed}; Yiran Gu {Yiran Gu Dblpfjxgijh}
+A mobile intelligent sphygmogram analyzer | Bin Bin Fu {Bin Bin Fu Dblpdfxbbdhi}; Ming-Chui Dong {Ming-Chui Dong Dblphdxfbeb}; Bing Nan Li {Bing Nan Li Dblpcixcgeh}; Wai Kei Lei {Wai Kei Lei Dblpjaxidhi}
+@session Data Converters II | Brian Bin-Da Liu {Bin-Da Liu Dblpfhxgbbj}
+SAR ADC algorithm with redundancy | Tomohiko Ogawa {Tomohiko Ogawa Dblpjjxihif}; Haruo Kobayashi {Haruo Kobayashi Dblpfdxghjeyb}; Masao Hotta {Masao Hotta Dblpadxddbj}; Yosuke Takahashi {Yosuke Takahashi Dblpcfxfebe}; Hao San {Hao San Dblpfixfhcc}; Nobukazu Takai {Nobukazu Takai Dblpfexdefh}
+A low kick back noise latched comparator for high speed folding and interpolating ADC | Yu Qi {Yu Qi Dblpcgxfaid}; Guohe Zhang {Guohe Zhang Dblpbchxjfgi}; Zhibiao Shao {Zhibiao Shao Dblpiexhahf}; Bo Wang {Bo Wang Dblphcxgibb}
+A pseudo-differential comparator-based pipelined ADC with common mode feedforward technique | Li Ding {Li Ding Dblpfixefed}; Sio Chan {Sio Chan Dblpbecxdejd}; Kim-Fai Wong {Kim-Fai Wong Dblpfcxbafdf}; Sai-Weng Sin {Sai-Weng Sin Dblpgcxgeae}; Seng-Pan U {Seng-Pan U Dblpdjxghac}; Rui Paulo da Silva Martins {Rui Paulo Martins Dblpmxruipaulomartins}
+An ultra-low-power sensor interface built around a reconfigurable incremental sigma-delta modulator for sensor networks employing electromagnetic backscatter | Nicolas Gay {Nicolas Gay Dblpbecxdehg}; Qiuyun Fu {Qiuyun Fu Dblpbecxdddg}; Ralf Hildebrandt {Ralf Hildebrandt Dblpgixebaf}; Christian Bansleben {Christian Bansleben Dblpbecxdcdj}; Michael Heiss {Michael Heiss Dblpijxcfeb}; Wolf-Joachim Fischer {Wolf-Joachim Fischer Dblpebxbabhe}
+An ultra low-power Successive Approximation ADC using an offset-biased auto-zero comparator | Yulia Susanti {Yulia Susanti Dblpbecxdcee}; Pak Kwong Chan {Pak Kwong Chan Dblpjcxbace}; Vincent Keng Sian Ong {Vincent Keng Sian Ong Dblpbdjxafij}
+@session RF Mixers & Power Amplifiers | Zhiliang Hong {Zhiliang Hong Dblpafxjadcyb}
+A 0.13μm CMOS UWB receiver front-end using passive mixer | Weinan Li {Weinan Li Dblpicxchbe}; Lingli Xia {Lingli Xia Dblpfaxjcec}; Yumei Huang {Yumei Huang Dblpdixedhc}; Zhiliang Hong {Zhiliang Hong Dblpafxjadcyb}
+A 18.9dB conversion gain folded mixer for WiMAX system | Zhong-Cheng Su {Zhong-Cheng Su Dblpicxifge}; Zhi-Ming Lin {Zhi-Ming Lin Dblpddxcjdd}
+New architecture for envelope-tracking power amplifier for base station | Akihiro Kanbe {Akihiro Kanbe Dblpbecxddec}; Masato Kaneta {Masato Kaneta Dblpeexhbch}; Fuminori Yui {Fuminori Yui Dblpbecxdfce}; Haruo Kobayashi {Haruo Kobayashi Dblpfdxghjeyb}; Nobukazu Takai {Nobukazu Takai Dblpfexdefh}; Tatsuhiro Shimura {Tatsuhiro Shimura Dblpbecxdfdj}; Hitoshi Hirata {Hitoshi Hirata Dblpbecxdeic}; Kentarou Yamagishi {Kentarou Yamagishi Dblpbcjxgfja}
+60 GHz 130-nm CMOS second harmonic power amplifiers | Johan Wernehag {Johan Wernehag Dblpbcjxiiei}; Henrik Sjöland {Henrik Sjöland Dblpicxcbdj}
+A concurrent dual-band mixer with on-wafer balun for multi-standard applications | Ruey-Lue Wang {Ruey-Lue Wang Dblpedxchch}; Yan-Kuin Su {Yan-Kuin Su Dblpaaxgef}; Chien-Hsuan Liu {Chien-Hsuan Liu Dblpafxdcjd}; San-Chi Hung {San-Chi Hung Dblpbecxddcc}; Pi-Jung Yang {Pi-Jung Yang Dblpbecxdfaj}; Yi-Shu Lin {Yi-Shu Lin Dblpbecxddig}
+@session VLSI for DSP | Peter Bauer {Peter H. Bauer Dblpjixgedb}
+A novel pipeline architecture for H.264/AVC CABAC decoder | Yuan-Teng Chang {Yuan-Teng Chang Dblpefxibbg}
+A high throughput in-loop de-blocking filter supporting H.264/AVC BP/MP/HP video coding | Cheng-An Chien {Cheng-An Chien Dblpahxbaic}; Hsiu-Cheng Chang {Hsiu-Cheng Chang Dblpbjxccce}; Jiun-In Guo {Jiun-In Guo Dblpddxdafj}
+Area and throughput trade-offs in design of arithmetic encoder for JPEG2000 | Baofeng Li {Baofeng Li Dblpdhxdibi}; Yong Dou {Yong Dou Dblphgxdaf}; Yuanwu Lei {Yuanwu Lei Dblpijxbbeh}
+A new VLSI 2-D diagonal-symmetry filter architecture design | Pei-Yu Chen {Pei-Yu Chen Dblpihxfhhg}; Lan-Da Van {Lan-Da Van Dblpjgxhaea}; Hari C. Reddy {Hari C. Reddy Dblpcexdja}; Chin-Teng Lin {Chin-Teng Lin Dblpdexbeeh}
+Improving the design of parallel-pipeline cyclic decoders towards fault-secure versions | Houssein Jaber {Houssein Jaber Dblpaexieg}; Fabrice Monteiro {Fabrice Monteiro Dblpjexeih}; Abbas Dandache {Abbas Dandache Dblpjexecih}
+@session Image Processing | Bing Zeng {Bing Zeng Dblpcgxdgdgyb}
+A personal identification method based on finger's outline | Kaset Sirisantisamrid {Kaset Sirisantisamrid Dblpcfxdbih}; Kitti Tirasesth {Kitti Tirasesth Dblphgxgfgj}; Shuhei Iwanaga {Shuhei Iwanaga Dblpbecxddga}; Takenobu Matsuura {Takenobu Matsuura Dblpbixbhab}
+Super-resolution image by curve fitting in the threshold decomposition domain | Tsz-Chun Ho {Tsz-Chun Ho Dblpfcxbagea}; Bing Zeng {Bing Zeng Dblpcgxdgdg}
+A new iterative reconstruction scheme for signal reconstruction | Honglin Huang {Honglin Huang Dblpggxegah}; Anamitra Makur {Anamitra Makur Dblpaixciei}
+Short response Hilbert transform for edge detection | Soo-Chang Pei {Soo-Chang Pei Dblppxsoochangpei}; Jian-Jiun Ding {Jian-Jiun Ding Dblpjgxfadi}; Jiun-De Huang {Jiun-De Huang Dblpffxiieb}; Guo-Cyuan Guo {Guo-Cyuan Guo Dblpbecxdfac}
+Energy efficient lossless image compression with prediction-based transform | Savithra Eratne {Savithra Eratne Dblpbbxeiae}; Sebastian Puthenpurayil {Sebastian Puthenpurayil Dblpehxbgjf}; Eugene John {Eugene John Dblpcaxbfbh}
+@session Special Session: Advanced Design Methodologies for Nanoscale Integration | Volkan Kursun {Volkan Kursun Dblphaxdff}; Shuji Tsukiyama {Shuji Tsukiyama Dblpidxfcbh}
+Multi-Vth FinFET sequential circuits with independent-gate bias and work-function engineering for reduced power consumption | Sherif A. Tawfik {Sherif A. Tawfik Dblpcexfjji}; Volkan Kursun {Volkan Kursun Dblphaxdff}
+A new statistical timing analyzer propagating delay and slew distributions simultaneously | Shingo Takahashi {Shingo Takahashi Dblpedxeeaf}; Shuji Tsukiyama {Shuji Tsukiyama Dblpidxfcbh}
+A design method for skew tolerant latch design | Yuichi Nakamura {Yuichi Nakamura Dblpdebxhbebyc}
+Nanoholes microscopy | Tamer A. Elkhatib {Tamer A. Elkhatib Dblpbecxdeab}; Khaled N. Salama {Khaled N. Salama Dblpahxdjfg}
+@session Power Systems & Power Electronics Circuits | Chi-Kong Wong {Chi-Kong Wong Dblpbfaxehbh}
+Stochastic estimation trip frequency of sensitive equipment due to voltage sag | Xianyong Xiao {Xianyong Xiao Dblphcxfah}; Xuna Liu {Xuna Liu Dblpbecxddcj}; Honggeng Yang {Honggeng Yang Dblpagxcjfa}
+Support vector machines based on Lyapunov exponents in power load forecasting model | Dongxiao Niu {Dongxiao Niu Dblpjixbajf}; Yongli Wang {Yongli Wang Dblpghxcifb}; Zhihong Gu {Zhihong Gu Dblphfxfge}
+Overview of radiation effects and design constraints off fully custom SMPS | Mauro Santos {Mauro Santos Dblpbdixaech}; Carlos Pires {Carlos Pires Dblpbecxdchd}; Jorge Guilherme {Jorge Guilherme Dblpbjxccbf}; Nuno Horta {Nuno Horta Dblpeaxgdij}
+Adjustable low consumption circuit for monitorization of power source voltages in a SoC | Rodrigo Duarte {Rodrigo Duarte Dblpbecxdccf}; Júlio Paisana {Júlio Paisana Dblpfcxgcb}; Marcelino B. Santos {Marcelino B. Santos Dblphaxcdfj}; Floriberto A. Lima {Floriberto A. Lima Dblpbcjxaefi}
+@session Neural Systems | Amine Bermak {Amine Bermak Dblpifxbbbd}
+Recurrent type ANFIS using local search technique for time series prediction | Hiroki Tamura {Hiroki Tamura Dblpgjxdhaj}; Koichi Tanno {Koichi Tanno Dblpbixfbie}; Hisashi Tanaka {Hisashi Tanaka Dblpdfxieh}; Catherine Vairappan {Catherine Vairappan Dblpgaxja}; Zheng Tang {Zheng Tang Dblpajxgefj}
+An extreme learning machine approach for training Time Variant Neural Networks | Cristiano Cingolani {Cristiano Cingolani Dblpbecxdeid}; Stefano Squartini {Stefano Squartini Dblpgcxggig}; Francesco Piazza {Francesco Piazza Dblpedxefji}
+An efficient Elastic Net method for edge linking of images | Junyan Yi {Junyan Yi Dblpjaxfjd}; Gang Yang {Gang Yang Dblpdgxegfiyb}; Yuki Todo {Yuki Todo Dblpbddxbcji}; Zheng Tang {Zheng Tang Dblpajxgefj}
+Design of CNN cell with low-power variable-gm OTA and its application | Hisashi Tanaka {Hisashi Tanaka Dblpdfxieh}; Koichi Tanno {Koichi Tanno Dblpbixfbie}; Hiroki Tamura {Hiroki Tamura Dblpgjxdhaj}; Kenji Murao {Kenji Murao Dblpfdxdhhi}
+A novel CMOS switched-current mode sequential shift forward inference circuit for fuzzy logic controller | Ngai Kong {Ngai Kong Dblpbecxdedf}; Seng-Pan U {Seng-Pan U Dblpdjxghac}; Rui Paulo Martins {Rui Paulo Martins Dblpmxruipaulomartins}
+@session Circuit Design for Biomedical Devices | Feng Wang
+A Li-ion battery charging design for biomedical implants | Chi-Chun Huang {Chi-Chun Huang Dblpdcxdach}; Shou-Fu Yen {Shou-Fu Yen Dblpbecxdcci}; Chua-Chin Wang {Chua-Chin Wang Dblpahxgbb}
+Architecture for Heart Rate measurement | Hao Jiang {Hao Jiang Dblpdixgaej}; Zheying Li {Zheying Li Dblpcdxccgi}; Le Hao {Le Hao Dblpbecxdfdc}
+@session Sensors & MEMS | Feng Wang
+A novel current-mode readout circuit for ISFET sensor | Chunhua Wang {Chunhua Wang Dblpcgxicaayb}; Yan Zhao {Yan Zhao Dblpiixfdca}
+A 1V CMOS active pixel sensor with enhanced dynamic range | Ro-Min Weng {Ro-Min Weng Dblpcaxdfee}; Chen-Lun Yen {Chen-Lun Yen Dblpbecxdfej}; Chun-Yu Liu {Chun-Yu Liu Dblpdicxcbec}
+A novel WSN based intelligent training system for children's sensory integration | Shaohua Liu {Shaohua Liu Dblpjcxcfheyc}; Junsheng Yu {Junsheng Yu Dblpjfxbbji}; Yinglong Ma {Yinglong Ma Dblpfixdfjbyb}; Qi Dang {Qi Dang Dblpbecxdebe}; Yilang Cen {Yilang Cen Dblpbecxddfi}; Hua Wang {Hua Wang Dblpddxdfdfyc}; Di Wu {Di Wu Dblpfcxdci}
+@session DSP Theory, method and applications | H. K. Kwan {Hon Keung Kwan Dblpgexici}
+A low jitter DLL-based pulsewidth control loop with wide duty cycle adjustment | Ro-Min Weng {Ro-Min Weng Dblpcaxdfee}; Chun-Yu Liu {Chun-Yu Liu Dblpdicxcbec}; Yun-Chih Lu {Yun-Chih Lu Dblpicxjiac}
+Space-time multiuser detection with alternating soft interference cancellation in highly loaded CDMA systems | Hoang-Yang Lu {Hoang-Yang Lu Dblphexeif}; Wen-Hsien Fang {Wen-Hsien Fang Dblpagxdffa}
+Design of variable fractional-delay 2-D FIR digital filters by weighted least-squares approach | Jong-Jy Shyu {Jong-Jy Shyu Dblpibxeiah}; Soo-Chang Pei {Soo-Chang Pei Dblppxsoochangpei}; Yun-Da Huang {Yun-Da Huang Dblpicxiifi}
+Real-time implementation of Wave Field Synthesis for sound reproduction systems | Laura Romoli {Laura Romoli Dblpcaxihgb}; Paolo Peretti {Paolo Peretti Dblphcxihgb}; Stefania Cecchi {Stefania Cecchi Dblpacxdfde}; Lorenzo Palestini {Lorenzo Palestini Dblpeixihfj}; Francesco Piazza {Francesco Piazza Dblpedxefji}
+A robust iterative inverse filtering approach for speech dereverberation in presence of disturbances | Rudy Rotili {Rudy Rotili Dblpdbxidgc}; Simone Cifani {Simone Cifani Dblpdjxhada}; Emanuele Principi {Emanuele Principi Dblpcfxdhic}; Stefano Squartini {Stefano Squartini Dblpgcxggig}; Francesco Piazza {Francesco Piazza Dblpedxefji}
+An integrative algorithm for predicting protein coding regions | Shuo Guo {Shuo Guo Dblpjixif}; Yi-Sheng Zhu {Yi-Sheng Zhu Dblpdgxfaidyb}
+Cordic architecture for Hough Transform applications | Tsung-Han Tsai {Tsung-Han Tsai Dblpdexehbb}; Chia-Hao Yeh {Chia-Hao Yeh Dblpbecxdfff}; Yu-Jung Huang {Yu-Jung Huang Dblpfhxdjej}
+Adaptive intra mode bit skip in intra coding | Dae-Yeon Kim {Dae-Yeon Kim Dblpfhxfhdj}; Ki-Hun Han {Ki-Hun Han Dblpjjxcagc}; Yung Lyul Lee {Yung Lyul Lee Dblpjixidi}
+Radar echo envelope extraction using Teager energy operator and wavelet transform | Yuanqin Wang {Yuanqin Wang Dblpbecxddfd}; Ruoyu Zhang {Ruoyu Zhang Dblpibxiafe}; Jiacai Hong {Jiacai Hong Dblpbecxddeh}; Jing Sun {Jing Sun Dblpbibxciia}
+An application of DSP to automatic PMD compensation in optical fiber communication systems | Guangqing Fang {Guangqing Fang Dblpbecxdehf}; Xiaoguang Zhang {Xiaoguang Zhang Dblpccxdegiyb}
+High-performance floating-point VLSI architecture of lifting-based forward and inverse wavelet transforms | Andre Guntoro {Andre Guntoro Dblpjfxgdjd}; Massoud Momeni {Massoud Momeni Dblphgxghdj}; Hans-Peter Keil {Hans-Peter Keil Dblphixhcgh}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Design of discrete coefficient frequency-response-masking FIR digital filters | Chengyou Wang {Chengyou Wang Dblpcdxcgfb}; Hon Keung Kwan {Hon Keung Kwan Dblpgexici}
+Digital signal processing in electrical capacitance tomography | Huaxiang Wang {Huaxiang Wang Dblpbexcgdf}; Ziqiang Cui {Ziqiang Cui Dblphjxefjj}; Yanbin Xu {Yanbin Xu Dblpefxijbd}; Lifeng Zhang {Lifeng Zhang Dblpjexeaih}; Yongbo He {Yongbo He Dblpbecxdece}
+Stability analysis of a generalised 2D digital Roesser type systems via lagrange method | Guido Izuta {Guido Izuta Dblpfdxfiac}
+@session Blind Signal Processing & Neural Network | Qianhua He {Qianhua He Dblpacxejie}; Lianwen Jin {Lianwen Jin Dblpfexdccb}
+Single-channel blind separation of Two QPSK signals using per-survivor processing | Shilong Tu {Shilong Tu Dblpbecxdcfa}; Hui Zheng {Hui Zheng Dblpcdxcche}; Na Gu {Na Gu Dblpbdixeeca}
+A newly high-speed equalizer for QAM signals | Meng Zhang {Meng Zhang Dblpaexgjabyba}; Zhixiang Jiang {Zhixiang Jiang Dblpbecxdfaf}; Zichuang Li {Zichuang Li Dblpbecxddie}; Cheng Huang {Cheng Huang Dblpidxfijiyf}; Liang Dai {Liang Dai Dblphbxfeag}
+Blind MIMO direct chaotic communication system identification via higher-order statistic | Yun-rui Gong {Yun-rui Gong Dblpijxfjbh}; Di He {Di He Dblphexbieyc}; Chen He {Chen He Dblpjfxgiaiyb}; Lingge Jiang {Lingge Jiang Dblpaixbdih}
+A decision-directed receiver for CDMA MIMO systems over multipath fading channel | Tsui-Tsai Lin {Tsui-Tsai Lin Dblpidxbgcc}
+Power plant construction project safety management evaluation with fuzzy neural network model | Dongxiao Niu {Dongxiao Niu Dblpjixbajf}; Yongli Wang {Yongli Wang Dblpghxcifb}; Xiaoyong Ma {Xiaoyong Ma Dblpdhxhgej}
+@session Special Session: Human Machine Interaction Intelligent System - II | Qianhua He {Qianhua He Dblpacxejie}
+A new method of multichannel loudness compensation for hearing aids | Qingyun Wang {Qingyun Wang Dblpfdxddbaye}; Li Zhao {Li Zhao Dblpjhxehaiyd}; Jie Qiao {Jie Qiao Dblpaaxhhcd}; Cairong Zou {Cairong Zou Dblphaxhbb}
+DTCWT-based dynamic texture features for visual speech recognition | Xiaohui Feng {Xiaohui Feng Dblpbecxdchg}; Weining Wang {Weining Wang Dblpjhxgaagyd}
+Curved segmentation path generation for unconstrained handwritten Chinese text lines | Nanxi Li {Nanxi Li Dblpcdxihea}; Xue Gao {Xue Gao Dblpecxgdfa}; Lianwen Jin {Lianwen Jin Dblpfexdccb}
+@session Multimedia Systems II | Lai-Man Po {Lai-Man Po Dblphhxedbh}
+An IA-Brush interactive painting system | Jiun-Ren Ding {Jiun-Ren Ding Dblpbcbxjedh}
+VoIP frame bundling for WiMAX downlink | Xiangning Fan {Xiangning Fan Dblphdxfbjb}; Dengkui Zhu {Dengkui Zhu Dblpbcdxjbgi}
+Efficient bit-rate estimation technique for CABAC | Shuming Chen {Shuming Chen Dblpafxcfed}; Shuwei Sun {Shuwei Sun Dblpfjxciig}
+A new image coding quality assessment | Xuehui Wei {Xuehui Wei Dblpdjxidhg}; Lunli Li {Lunli Li Dblpbecxddja}; Gang Chen {Gang Chen Dblpghxgdid}
+Efficient pre-clipping and clipping algorithms for 3D graphics geometry computation | Shen-Fu Hsiao {Shen-Fu Hsiao Dblpjaxbfgg}; Yuan-Nan Chang {Yuan-Nan Chang Dblpbecxdejg}; Tze-Ching Tien {Tze-Ching Tien Dblpbecxdefh}; Kun-Chih Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf}
+@session Keynote III | Franco Maloberti {Franco Maloberti Dblpcbxejgi}
+@keynote Video Coding - A Look at Future Challenges | Nam Ling {Nam Ling Dblpffxdgab}
+@session Voltage Regulators & References I | Guo-Ming Sung {Guo-Ming Sung Dblpchxdaji}
+Sub-1V capacitor-free low-power-consumption LDO with digital controlled loop | Jiann-Jong Chen {Jiann-Jong Chen Dblphgxfhcg}; Ming-Shian Lin {Ming-Shian Lin Dblpbcjxjbfc}; Ho-Cheng Lin {Ho-Cheng Lin Dblphbxddcf}; Yuh-Shyan Hwang {Yuh-Shyan Hwang Dblpabxeifc}
+Low-quiescent-current fast-response current-feedback shunt regulator | Jiann-Jong Chen {Jiann-Jong Chen Dblphgxfhcg}; Ming-Shian Lin {Ming-Shian Lin Dblpbcjxjbfc}; Che-Min Kung {Che-Min Kung Dblpbcixejej}; Yuh-Shyan Hwang {Yuh-Shyan Hwang Dblpabxeifc}
+Li-ion battery management chip for multi-cell battery pack | Yidie Ye {Yidie Ye Dblpbecxdfbh}; Chen Chen {Chen Chen Dblpgfxeecd}; Jin Jin {Jin Jin Dblphexeeid}; Lenian He {Lenian He Dblpbaxficb}
+A design of CMOS bandgap reference with low thermal drift and low offset | Fang-Jie Luo {Fang-Jie Luo Dblpbecxdefe}; Hong-Hui Deng {Hong-Hui Deng Dblpbecxddhj}; Ming-Lun Gao {Ming-Lun Gao Dblpbecxdcia}
+On the design of a power conversion circuit | Mei Jiao {Mei Jiao Dblpbecxdcca}; Yong-Sheng Yin {Yong-Sheng Yin Dblpabxchib}; Shangquan Liang {Shangquan Liang Dblpecxgici}; Honghui Deng {Honghui Deng Dblpcixdfge}
+@session RF Frequency Synthesizers & VCOs | Tai-Cheng Lee {Tai-Cheng Lee Dblphexbcaf}
+A CMOS 434/868 MHz FSK/OOK transmitter with integrated fractional-N PLL | Feng Zhao {Feng Zhao Dblpbibxchde}; Xiaoping Gao {Xiaoping Gao Dblpjgxgbe}; Huajiang Zhang {Huajiang Zhang Dblpbecxdegh}; Kangmin Hu {Kangmin Hu Dblpaexjiad}; Zhiliang Hong {Zhiliang Hong Dblpafxjadc}
+5 GHz phase locked loop with auto band selection | Ko-Chi Kuo {Ko-Chi Kuo Dblpdbxfjfh}; Ming-Jing Chen {Ming-Jing Chen Dblpddxdcjd}
+A 25-GHz differential LC-VCO in 90-nm CMOS | Markus Törmänen {Markus Törmänen Dblpfdxbadfa}; Henrik Sjöland {Henrik Sjöland Dblpicxcbdj}
+A 5GHz wide tuning range LC-VCO in sub-micrometer CMOS technology | Ricardo Doldán Lorenzo {Ricardo Doldán Dblpcaxjeci}; Antonio Jose Ginés Arteaga {Antonio Jose Ginés Arteaga Dblpbbxiad}; Adoración Rueda {Adoración Rueda Dblpicxffhe}; Eduardo J. Peralías {Eduardo J. Peralías Dblpghxcded}
+@session Modeling, Simulation & Synthesis | Nozomu Togawa {Nozomu Togawa Dblpjexbejh}
+SSTA considering switching process induced correlations | Zeqin Wu {Zeqin Wu Dblpaexhjbd}; Philippe Maurine {Philippe Maurine Dblpdcxcieg}; Nadine Azémard {Nadine Azémard Dblpaxnadineazemard}; Gilles R. Ducharme {Gilles R. Ducharme Dblpfaxiacd}
+Interconnect thermal simulation with higher order spatial accuracy | Yijiang Shen {Yijiang Shen Dblpbfxfbcc}; Ngai Wong {Ngai Wong Dblpiixdgfg}; Edmund Y. Lam {Edmund Y. Lam Dblpihxfifc}
+A novel leakage-estimation method for input-vector control | Hans-Peter Keil {Hans-Peter Keil Dblphixhcgh}; Massoud Momeni {Massoud Momeni Dblphgxghdj}; Andre Guntoro {Andre Guntoro Dblpjfxgdjd}; Alberto García Ortiz {Alberto García Ortiz Dblpiaxddie}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Three-level AND-OR-XOR network synthesis: A GA based approach | Sambhu Nath Pradhan {Sambhu Nath Pradhan Dblpcaxgcgb}; M. Tilak Kumar {M. Tilak Kumar Dblpgdxcihc}; Santanu Chattopadhyay {Santanu Chattopadhyay Dblphdxeibf}
+HW/SW co-simulation platforms for VLSI design | Xiang Ling {Xiang Ling Dblpcgxfdcjyc}; Zhongqi Li {Zhongqi Li Dblpdfhxicbg}; Jianhao Hu {Jianhao Hu Dblpahxgicb}; Shihong Wu {Shihong Wu Dblpbecxdeif}
+@session Communications Signal Processing | Yik Chung Wu {Yik-Chung Wu Dblpidxddgb}
+Frequency synchronization for OFDM systems over doubly-selective channels | Jianwu Chen {Jianwu Chen Dblpadxgdha}; Yik-Chung Wu {Yik-Chung Wu Dblpidxddgb}; Tung-Sang Ng {Tung-Sang Ng Dblpafxgcch}
+SDR Based Multi-Mode DBF for micro-satellite SAR | Jeich Mar {Jeich Mar Dblpcixebc}; You-Rong Lin {You-Rong Lin Dblpifxehja}
+Transmit/Receive beamformer design and resource allocation in multiuser MIMO-OFDM systems | Shing-Chow Chan {Shing-Chow Chan Dblpgaxgifj}; Shaohua Zhao {Shaohua Zhao Dblphaxcfah}
+Localization and time synchronization in wireless sensor networks: A unified approach | Jun Zheng {Jun Zheng Dblpjdxdeij}; Yik-Chung Wu {Yik-Chung Wu Dblpidxddgb}
+A cross decision feedback gsc-based capon multiuser receiver for space-time block coded CDMA systems | Wan-Shing Yang {Wan-Shing Yang Dblpdfxdbhd}; Kuan-Yu Chen {Kuan-Yu Chen Dblpdfxgdbd}; Wen-Hsien Fang {Wen-Hsien Fang Dblpagxdffa}; Hoang-Yang Lu {Hoang-Yang Lu Dblphexeif}
+@session Special Session: General Computation Based on Contemporary Graphics Processing Unit | Pheng-Ann Heng {Pheng-Ann Heng Dblpfcxciij}; Enhua Wu {Enhua Wu Dblpcaxgfjc}
+Parallel visualization of multiple translucent isosurfaces | Yongming Xie {Yongming Xie Dblpbhxcjaj}; Guangyu Wang {Guangyu Wang Dblpfdxdf}; Tien-Tsin Wong {Tien-Tsin Wong Dblpgjxcca}; Pheng-Ann Heng {Pheng-Ann Heng Dblpfcxciij}
+GPU accelerated fast FEM deformation simulation | Youquan Liu {Youquan Liu Dblpjbxgjbe}; Shaohui Jiao {Shaohui Jiao Dblpaaxhfff}; Wen Wu {Wen Wu Dblpjcxdicyb}; Suvranu De {Suvranu De Dblpcexbgae}
+Image spatial diffusion on GPUs | Lihua Zhu {Lihua Zhu Dblpahxbfjc}; Charles Wang {Charles Wang Dblphjxedab}; Guangfei Zhu {Guangfei Zhu Dblpbecxdeha}; Bo Han {Bo Han Dblpcebxaehc}; Heng Wang {Heng Wang Dblpgbxfgbi}; Peijie Huang {Peijie Huang Dblpcexbacd}; Enhua Wu {Enhua Wu Dblpcaxgfjc}
+Real-time simulation of large-scale dynamic forest with GPU | Long Zhang {Long Zhang Dblpeixciahyb}; Yubo Zhang {Yubo Zhang Dblpdfxdeje}; Wei Chen {Wei Chen Dblpcxweichenb}; Qunsheng Peng {Qunsheng Peng Dblpchxgchbyb}
+Emerging technology about GPGPU | Enhua Wu {Enhua Wu Dblpcaxgfjc}; Youquan Liu {Youquan Liu Dblpjbxgjbe}
+@session Special Session: Power System Monitoring, Protection & Control Based on WAMS - I | Yingduo Han {Yingduo Han Dblpbbfxijcf}
+Locating observers and controllers for severely disturbed power system using mode matrices | Fang Yang {Fang Yang Dblpjaxbbff}; Yuanzhang Sun {Yuanzhang Sun Dblpbdxcijg}; Lin Cheng {Lin Cheng Dblpdbxgcda}; Jianyun Zhang {Jianyun Zhang Dblpbbixbafj}
+Field experiments of wide area damping controllers for multiple HVDC links | Chao Lu {Chao Lu Dblpfhxgbjcyj}; Yingduo Han {Yingduo Han Dblpbbfxijcf}; Xiaochen Wu {Xiaochen Wu Dblpgaxgggb}; Peng Li {Peng Li Dblpidxgdfd}; Jingtao Wu {Jingtao Wu Dblpbaxjfif}; Jinghai Shi {Jinghai Shi Dblpbecxdcdd}
+Power system transient instability detection algorithm based on real time measurement | Baohui Zhang {Baohui Zhang Dblpfcxcjdh}; Huan Xie {Huan Xie Dblpbdxjjej}; Guang-liang Yu {Guang-liang Yu Dblpbecxddic}; Peng Li {Peng Li Dblpidxgdfd}; Zhiqian Bo {Zhiqian Bo Dblpbdjxegga}; Andrew Klimek {Andrew Klimek Dblpbecxdfba}
+Fast assessment of regional voltage stability based on WAMS | Jinli Zhao {Jinli Zhao Dblpajxbacbg}; Yuan Zeng {Yuan Zeng Dblpbcaxgjeayc}; Wei Wei {Wei Wei Dblpcexebaf}; Hongjie Jia {Hongjie Jia Dblpbcexidhh}
+PMU standard of China | Jingtao Wu {Jingtao Wu Dblpbaxjfif}; Ji Zhou {Ji Zhou Dblpedxfhfh}; Daonong Zhang {Daonong Zhang Dblpbecxdedd}; Zhaojia Wang {Zhaojia Wang Dblpbecxddhi}; Shiming Xu {Shiming Xu Dblpabxbehe}
+@session Special Session: Circuits & Systems for Implantable Biomedical Applications | Zhihua Wang {Zhihua Wang Dblpggxgiacyb}
+A very-high output impedance current mirror for very-low voltage biomedical analog circuits | Louis-François Tanguay {Louis-François Tanguay Dblpcdbxefgc}; Mohamad Sawan {Mohamad Sawan Dblpbixgib}; Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}
+A moving binary search SAR-ADC for low power biomedical data acquisition system | Wen-Sin Liew {Wen-Sin Liew Dblpddxbachc}; Libin Yao {Libin Yao Dblpdcxehbj}; Yong Lian {Yong Lian Dblpbgxccee}
+Low power integrated circuits for wireless neural recording applications | Xu Zhang {Xu Zhang Dblpjixfggayba}; Weihua Pei {Weihua Pei Dblpdcxideg}; Qiang Gui {Qiang Gui Dblpjcxidfa}; Hongda Chen {Hongda Chen Dblpdhxefdfyc}
+Function-based memory partitioning on low power digital signal processor for cochlear implants | Songping Mai {Songping Mai Dblphcxhadc}; Chun Zhang {Chun Zhang Dblphhxciggyb}; Zhihua Wang {Zhihua Wang Dblpggxgiacyb}
+Microelectronic channel bridge and signal regeneration of injured spinal cords | Zhi-Gong Wang {Zhi-Gong Wang Dblpcgxhach}; Xiao-Song Gu {Xiao-Song Gu Dblpbecxdfcj}; Xiao-Ying Lü {Xiao-Ying Lü Dblpifxbaahh}; Zheng-Lin Jiang {Zheng-Lin Jiang Dblpiexbaahh}; Wenyuan Li {Wenyuan Li Dblpejxdcd}; Guang-Ming Lu {Guang-Ming Lu Dblpaixiehj}; Yu-Feng Wang {Yu-Feng Wang Dblpbecxdfbj}; Hui-Ling Wang {Hui-Ling Wang Dblpghxbbagd}; Zhenyu Zhang {Zhenyu Zhang Dblpabxbiee}; Hong-Mei Shen {Hong-Mei Shen Dblpbecxdfcc}; Yang Wu {Yang Wu Dblpfgxbeci}; Wei-Xing Shen {Wei-Xing Shen Dblpbecxdffa}; Jing-Yang Zhang {Jing-Yang Zhang Dblpbecxdecg}; Dong Chen {Dong Chen Dblpeexddhb}
+@session Voltage Regulators & References II | Ching-Chuen Jong {Ching-Chuen Jong Dblpffxdcfa}
+A low supply-dependence fully-MOSFET voltage reference for low-voltage and low-power | Jun Shu {Jun Shu Dblpfexidi}; Min Cai {Min Cai Dblpihxffej}
+A sub-1 volt CMOS bandgap reference with high power supply rejection | Sameer Somvanshi {Sameer Somvanshi Dblpcaxjhc}
+A topological comparison of PWM and hysteresis controls in switching audio amplifiers | Gaël Pillonnet {Gaël Pillonnet Dblpcbxjecj}; Remy Cellier {Remy Cellier Dblpfcxjiad}; Emmanuel Allier {Emmanuel Allier Dblphjxecfg}; Nacer Abouchi {Nacer Abouchi Dblpiixibia}; Angelo Nagari {Angelo Nagari Dblpajxedia}
+A high performance peak detector sample and hold circuit for detecting power supply noise | Hwang-Cherng Chow {Hwang-Cherng Chow Dblpdaxiej}; Zhi-Hau Hor {Zhi-Hau Hor Dblpbecxdeia}
+Design of a 1.8V on-chip voltage generator for applications in low voltage transceiver | Richard Jin Guan Saw {Richard Jin Guan Saw Dblpbecxdegj}; Sudhanshu Shekhar Jamuar {Sudhanshu Shekhar Jamuar Dblpjfxiief}
+@session Wireline Communication Circuits | Tszshing Cheung {Tszshing Cheung Dblpfdxgcg}
+A 1.25Gbps all-digital clock and data recovery circuit with binary frequency acquisition | Chi-Shuang Oulee {Chi-Shuang Oulee Dblpbecxdebi}; Rong-Jyi Yang {Rong-Jyi Yang Dblpehxbfie}
+A 10-Gb/s fully balanced differential output transimpedance amplifier in 0.18-μm CMOS technology for SDH/SONET application | Balasubramaniam Shammugasamy {Balasubramaniam Shammugasamy Dblpbecxdffi}; Tun Zainal Azni Zulkifli {Tun Zainal Azni Zulkifli Dblpbecxddjc}
+A 5Gb/s adaptive equalizer using filter switching | Tsutomu Tomioka {Tsutomu Tomioka Dblpbecxddcd}; Takahiro Fujita {Takahiro Fujita Dblpgdxebbj}; Kozue Sasaki {Kozue Sasaki Dblpigxihii}; Hiroki Sato {Hiroki Sato Dblphhxbha}; Akira Hyogo {Akira Hyogo Dblpfhxfdhg}; Keitaro Sekine {Keitaro Sekine Dblpagxccji}
+A 1.0 volt thermal noise-canceling CMOS transimpedance-based amplifier | Skawrat Wangtaphan {Skawrat Wangtaphan Dblpbecxdegi}; Apirak Suadet {Apirak Suadet Dblpbecxdcdg}; Sukarasut Meksiri {Sukarasut Meksiri Dblpbecxdcda}; Varakorn Kasemsuwan {Varakorn Kasemsuwan Dblpabxedec}
+@session Designs on Configurable Logic | Francis C.M. Lau {Francis Chung-Ming Lau Dblplxfrancischungminglau}
+Design and implementation of the configuration circuit for FDP FPGA | Yabin Wang {Yabin Wang Dblpdixcebi}; Jing Xie {Jing Xie Dblpfgxcdhd}; Jinmei Lai {Jinmei Lai Dblpfaxcibdyb}; Jiarong Tong {Jiarong Tong Dblpjixfacg}
+FIR filter design on Flexible Engine/Generic ALU array and its dedicated synthesis algorithm | Ryo Tamura {Ryo Tamura Dblpbecxdced}; Masayuki Honma {Masayuki Honma Dblpbecxdcbf}; Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Masao Yanagisawa {Masao Yanagisawa Dblphhxddjg}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}; Makoto Satoh {Makoto Satoh Dblpbexdied}
+Dynamically reconfigurable architecture for multi-rate compatible regular LDPC decoding | Akiyuki Nagashima {Akiyuki Nagashima Dblpbecxdedh}; Yuta Imai {Yuta Imai Dblpjhxbachc}; Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Masao Yanagisawa {Masao Yanagisawa Dblphhxddjg}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}
+An FPGA implementation of a DWT with 5/3 filter using semi-programmable hardware | Akira Yamawaki {Akira Yamawaki Dblpgdxfgjayc}; Kazuharu Morita {Kazuharu Morita Dblpbecxdccc}; Masahiko Iwane {Masahiko Iwane Dblpdgxdjca}
+A reconfigurable arbiter for SOC applications | Ching-Chien Yuan {Ching-Chien Yuan Dblpbcgxbgad}; Yu-Jung Huang {Yu-Jung Huang Dblpfhxdjej}; Shih-Jhe Lin {Shih-Jhe Lin Dblpbecxddfh}; Kai-Hsiang Huang {Kai-Hsiang Huang Dblpedxiefa}
+@session DSP Circuits | Shing Chow Chan {Shing-Chow Chan Dblpgaxgifj}
+Arithmetic reduction of adder leakage in nanoscale CMOS | Peter Nilsson {Peter Nilsson Dblpiaxfihe}
+A novel configurable no dead-zone digital phase detector design | Min Wang {Min Wang Dblpbibxcgjf}; Zhiping Wen {Zhiping Wen Dblpbbxcedc}; Lei Chen {Lei Chen Dblpcxleichenaaba}; Yanlong Zhang {Yanlong Zhang Dblpabxhfb}
+A high speed single photon counting module | Yixin Guo {Yixin Guo Dblpicxjibf}; Zhi-biao Shao {Zhi-biao Shao Dblpbecxddbg}; Hui-Bin Tao {Hui-Bin Tao Dblpbecxdehh}; Ting Li {Ting Li Dblpgdxbdadye}
+A low-power area-efficient SRAM with enhanced read stability in 0.18-μm CMOS | Cihun-Siyong Alex Gong {Cihun-Siyong Alex Gong Dblpbexbadig}; Ci-Tong Hong {Ci-Tong Hong Dblpjjxbadig}; Kai-Wen Yao {Kai-Wen Yao Dblpcexbadig}; Muh-Tian Shiue {Muh-Tian Shiue Dblpcbxbbj}
+FPGA-based embedded system design | Fuming Sun {Fuming Sun Dblpaaxcffb}; Xiaoying Li {Xiaoying Li Dblpffxbfid}; Qin Wang {Qin Wang Dblpdfxbgeh}; Chunlin Tang {Chunlin Tang Dblpbaxhgje}
+@session Special Session: Robotic Control Circuits & Systems I | Yangmin Li {Yangmin Li Dblpbcxjee}
+Configuration representation of a link-type self-reconfigurable mobile robot | Jinguo Liu {Jinguo Liu Dblpjfxgdbc}; Shugen Ma {Shugen Ma Dblpegxfhch}; Yuechao Wang {Yuechao Wang Dblpcixehhi}; Bin Li {Bin Li Dblpijxghgeyb}; Cong Wang {Cong Wang Dblpbixchhb}
+Intelligent human-machine cooperative robot for orthopaedic surgery | Ping-Lang Yen {Ping-Lang Yen Dblpbixcjag}; Syh-Shiuh Yeh {Syh-Shiuh Yeh Dblpicxcegc}
+Inverse dynamics of 3-RRRT parallel manipulator | Xinhua Zhao {Xinhua Zhao Dblpcixeeje}; Bin Li {Bin Li Dblpijxghgeyj}
+Decreasing end-effector deformation of the flexible manipulator through local motion planning | Yushu Bian {Yushu Bian Dblpbecxddbf}; Chao Yun {Chao Yun Dblpfgxfcfi}; Zhihui Gao {Zhihui Gao Dblpbecxddbc}
+Experimental studies on a micromanipulator for micro/nano manipulation | Qingsong Xu {Qingsong Xu Dblpebxgehdyc}; Yangmin Li {Yangmin Li Dblpbcxjee}
+@session Special Session: Power System Monitoring, Protection & Control Based on WAMS - II | Yingduo Han {Yingduo Han Dblpbbfxijcf}
+Analysis of time delay effects on wide area damping control | Jingbo He {Jingbo He Dblpbecxdejj}; Chao Lu {Chao Lu Dblpfhxgbjcyj}; Xiaoming Jin {Xiaoming Jin Dblpcgxffjd}; Peng Li {Peng Li Dblpidxgdfd}
+Determination of wide-area PSS locations and feedback signals using improved residue matrices | Ye Yuan {Ye Yuan Dblpddxgdbf}; Yuanzhang Sun {Yuanzhang Sun Dblpbdxcijg}; Lin Cheng {Lin Cheng Dblpdbxgcda}
+Interface control based on power flow tracing and generator re-dispatching | Xiaodan Yu {Xiaodan Yu Dblpabxbbdeb}; Hongjie Jia {Hongjie Jia Dblpbcexidhh}; Jing Zhao {Jing Zhao Dblpgjxfiic}; Wei Wei {Wei Wei Dblpcexebaf}; Yan Li {Yan Li Dblpihxgga}; Yuan Zeng {Yuan Zeng Dblpbcaxgjea}
+A novel inter-area oscillation damping design based on wide area measurements | Zhuxin Li {Zhuxin Li Dblpbecxdehb}; Bonian Shi {Bonian Shi Dblpbecxdega}; Yingduo Han {Yingduo Han Dblpbbfxijcf}
+WAMS based dynamic state estimator during power system transient process | Tianshu Bi {Tianshu Bi Dblpdfxjbjb}; Xiaohui Qin {Xiaohui Qin Dblpbecxddjfyc}; Qixun Yang {Qixun Yang Dblpchxbahcj}
+@session Blind Signal Processing I | Edmund Lam {Edmund Y. Lam Dblpihxfifc}
+Array blind calibration criterions for low-angle tracking | Bu-hong Wang {Bu-hong Wang Dblpbecxdeae}; Xiao-Min Cao {Xiao-Min Cao Dblpidxiihc}
+Variable step-size speech blind separation employing Laplacian normal mixture distribution model | Xueying Zhang {Xueying Zhang Dblphexdaj}; Zhenhua Zhi {Zhenhua Zhi Dblpbecxdfga}; Xiaomei Zhang {Xiaomei Zhang Dblpjixfgaj}
+Throughput analysise of cooperative multiple packet reception based on NDMA | Wei Ji {Wei Ji Dblpfcxdcca}; Baoyu Zheng {Baoyu Zheng Dblphgxfchc}
+Adaptive blind equalization of SIMO FIR second order Volterra channels | Korrai Deergha Rao {Korrai Deergha Rao Dblpcdxefci}
+Non-negative matrix factorization for images with Laplacian noise | Edmund Y. Lam {Edmund Y. Lam Dblpihxfifc}
+@session Amplifiers | Sudhanshu Shekhar Jamuar {Sudhanshu Shekhar Jamuar Dblpjfxiief}
+An untrimmed CMOS amplifier with high CMRR and low offset for sensor applications | Xiaoling Zhang {Xiaoling Zhang Dblpiaxijfbyd}; Pak Kwong Chan {Pak Kwong Chan Dblpjcxbace}
+A nonlinearity error calibration technique based on an opamp distortion modeling | Armin Jalili {Armin Jalili Dblpgexjafb}; Sayed Masoud Sayedi {Sayed Masoud Sayedi Dblpahxihh}
+Highly-linear CMOS OTA with compensation of mobility reduction | Koichi Tanno {Koichi Tanno Dblpbixfbie}; Daisuke Ide {Daisuke Ide Dblpjfxbehb}; Kazumasa Nishimura {Kazumasa Nishimura Dblpbecxddbi}; Hisashi Tanaka {Hisashi Tanaka Dblpdfxieh}; Hiroki Tamura {Hiroki Tamura Dblpgjxdhaj}
+An improved source follower with wide swing and low output impedance | Suming Lai {Suming Lai Dblpbaxjhda}; Hong Zhang {Hong Zhang Dblpcexgjbe}; Guican Chen {Guican Chen Dblpejxgiac}; Jianchao Xu {Jianchao Xu Dblpbecxdcjj}
+A low power consumption, high speed Op-amp for a 10-bit 100MSPS parallel pipeline ADC | Shangquan Liang {Shangquan Liang Dblpecxgici}; Yong-Sheng Yin {Yong-Sheng Yin Dblpabxchib}; Honghui Deng {Honghui Deng Dblpcixdfge}; Yu-Kun Song {Yu-Kun Song Dblpegxfeg}; Minglun Gao {Minglun Gao Dblpebxieff}
+@session MIMO System Design | Peter Bauer {Peter H. Bauer Dblpjixgedb}
+Optimal power allocation for channel estimation in MIMO-OFCDM systems | Yiqing Zhou {Yiqing Zhou Dblphfxbiafyb}; Tung-Sang Ng {Tung-Sang Ng Dblpafxgcch}
+A new M-estimator for performance analysis of cellular digital mobile radio systems including diversity technique | Tipparti Anil Kumar {Tipparti Anil Kumar Dblpbdjxjbjd}; Korrai Deergha Rao {Korrai Deergha Rao Dblpcdxefci}
+Gram-Schmidt-based QR decomposition for MIMO detection: VLSI implementation and comparison | Peter Luethi {Peter Luethi Dblpgjxgddi}; Christoph Studer {Christoph Studer Dblpfbxdeah}; Sebastian Duetsch {Sebastian Duetsch Dblpbecxddaj}; Eugen Zgraggen {Eugen Zgraggen Dblpbecxdebg}; Hubert Kaeslin {Hubert Kaeslin Dblpghxdjga}; Norbert Felber {Norbert Felber Dblphdxehdi}; Wolfgang Fichtner {Wolfgang Fichtner Dblpfxwolfgangfichtner}
+A high performance four-parallel 128/64-point radix-24 FFT/IFFT processor for MIMO-OFDM systems | Hang Liu {Hang Liu Dblpedxggja}; Hanho Lee {Hanho Lee Dblpcgxfdj}
+@session Low Power Designs | Songping Mai {Songping Mai Dblphcxhadc}
+Low power multiplexer tree design using dynamic propagation path control | Nan-Shing Li {Nan-Shing Li Dblpbecxdech}; Juinn-Dar Huang {Juinn-Dar Huang Dblpedxefd}; Han-Jung Huang {Han-Jung Huang Dblpbecxddbb}
+Body-bootstrapped-buffer circuit for CMOS static power reduction | Liang-Yu Loy {Liang-Yu Loy Dblpbecxdfcd}; Weija Zhang {Weija Zhang Dblpecxjbcd}; Zhi-Hui Kong {Zhi-Hui Kong Dblpjhxbebf}; Wang Ling Goh {Wang Ling Goh Dblpccxeabi}; Kiat Seng Yeo {Kiat Seng Yeo Dblpfbxgaed}
+A power-gating scheme for CAL circuits using single-phase power-clock | Weiqiang Zhang {Weiqiang Zhang Dblphcxgghe}; Li Su {Li Su Dblpafxdgf}; Jinghong Fu {Jinghong Fu Dblpffxhhab}; Jianping Hu {Jianping Hu Dblpifxbjbh}
+An all digital spread spectrum clock generator with programmable spread ratio for SoC applications | Duo Sheng {Duo Sheng Dblpcixbccj}; Ching-Che Chung {Ching-Che Chung Dblpbhxejdd}; Chen-Yi Lee {Chen-Yi Lee Dblpijxbeib}
+Cycle-time-aware sequential way-access set-associative cache for low energy consumption | Chih-Hui Ting {Chih-Hui Ting Dblpbecxdeaj}; Juinn-Dar Huang {Juinn-Dar Huang Dblpedxefd}; Yu-Hsiang Kao {Yu-Hsiang Kao Dblpjbxieae}
+@session Digital Filter Design & Realization | Chien-Cheng Tseng {Chien-Cheng Tseng Dblpfcxfbge}
+Design of fractional delay FIR filter using discrete cosine transform | Chien-Cheng Tseng {Chien-Cheng Tseng Dblpfcxfbge}; Su-Ling Lee {Su-Ling Lee Dblpccxffja}
+Design of IIR fractional differentiator With Peano kernel | Soo-Chang Pei {Soo-Chang Pei Dblppxsoochangpei}; Peng-Hua Wang {Peng-Hua Wang Dblpdexgjaf}; Chia-Huei Lin {Chia-Huei Lin Dblpffxgcgc}
+Unconstrained IIR filter design method using argument principle based stability criterion | Aimin Jiang {Aimin Jiang Dblpbbxcbgb}; Hon Keung Kwan {Hon Keung Kwan Dblpgexici}
+A realization of digital filter banks for reconstruction of uniformly sampled signals from nonuniform samples | Fumio Itami {Fumio Itami Dblpifxecgg}; Eiji Watanabe {Eiji Watanabe Dblpedxbbhi}; Akinori Nishihara {Akinori Nishihara Dblpfgxcfch}
+A novel structure for 2nd order digital filters | Gang Li {Gang Li Dblpgcxcgffyba}; Chaogeng Huang {Chaogeng Huang Dblpabxhhcf}; Jingyu Hua {Jingyu Hua Dblpbixdfdh}; Bin Huang {Bin Huang Dblpdjxfcha}
+@session Special Session: Selected Topics in Mobile Communcation | Hanho Lee {Hanho Lee Dblpcgxfdj}
+Efficient IFFT design using mapping method | In-Gul Jang {In-Gul Jang Dblpbdxjiej}; Yong-Eun Kim {Yong-Eun Kim Dblpjixehdi}; Yi-Nan Xu {Yi-Nan Xu Dblpdbxhcej}; Jin-Gyun Chung {Jin-Gyun Chung Dblphbxedbf}
+40-Gb/s two-parallel Reed-Solomon based Forward Error Correction architecture for optical communications | Seungbeom Lee {Seungbeom Lee Dblphbxcca}; Hanho Lee {Hanho Lee Dblpcgxfdj}; Chang-Seok Choi {Chang-Seok Choi Dblpjgxibf}; Jongyoon Shin {Jongyoon Shin Dblpdgxgehc}; Je-Soo Ko {Je-Soo Ko Dblpdexbjg}
+Adaptive Cholesky based MMSE equalizer in GSM | Soojin Kim {Soojin Kim Dblpadxjieh}; Jinyoung Lee {Jinyoung Lee Dblphhxcida}; Younglok Kim {Younglok Kim Dblpiexjbj}
+Hardware efficient frequency estimator based on data-aided algorithm for digital video broadcasting system | Chang Duk Ryu {Chang Duk Ryu Dblpbecxdeaa}; Jang Woong Park {Jang Woong Park Dblpaixgebd}; Myung Hoon Sunwoo {Myung Hoon Sunwoo Dblpjgxgif}; Pansoo Kim {Pansoo Kim Dblpfixegei}; Dae-Ig Chang {Dae-Ig Chang Dblpfaxdbga}
+Skew variation compensating technique for clock mesh networks | Gunok Jung {Gunok Jung Dblpeixeigj}; Sahun Hong {Sahun Hong Dblpbecxdcfc}; Donggyu Lee {Donggyu Lee Dblpbecxddag}; Jin-Soo Park {Jin-Soo Park Dblpghxgbe}; Sangdon Yi {Sangdon Yi Dblpbecxdchi}; Yohan Kwon {Yohan Kwon Dblpbchxiaic}; Ukrae Cho {Ukrae Cho Dblpabxjfeh}; Sung-Bae Park {Sung-Bae Park Dblpccxeigi}
+@session Integrated DC-DC Converters | Wing-Hung Ki {Wing-Hung Ki Dblpeaxei}; Yat-Hei Lam {Yat-Hei Lam Dblpgexccbb}
+Dynamic current limitation circuit for white LED driver | Xuecheng Zou {Xuecheng Zou Dblpjaxdfja}; Kai Yu {Kai Yu Dblpbjhxbdccyi}; Zhaoxia Zheng {Zhaoxia Zheng Dblphjxiidi}; Xiaofei Chen {Xiaofei Chen Dblpfhxihda}; Zhige Zou {Zhige Zou Dblpbecxdeaf}; Dingbin Liao {Dingbin Liao Dblpbecxdehc}
+Design of single-inductor dual-output switching converters with average current mode control | Weiwei Xu {Weiwei Xu Dblpfgxddcb}; Xiaoting Zhu {Xiaoting Zhu Dblpbcdxhifi}; Zhiliang Hong {Zhiliang Hong Dblpafxjadc}; Dirk Killat {Dirk Killat Dblpaaxbacei}
+Self-tuning PSM controller based on state machine | Ping Luo {Ping Luo Dblpfexejijyf}; Zhaoji Li {Zhaoji Li Dblpcixggfb}; Shaowei Zhen {Shaowei Zhen Dblpedxbafbf}; Bo Zhang {Bo Zhang Dblpdgxccfjych}
+Optimizing the efficiency of DC-DC converters with an analog variable-frequency controller | Jia-Ming Liu {Jia-Ming Liu Dblphbxbahig}; Chun-Jen Yu {Chun-Jen Yu Dblpbecxdcgg}; Yeong-Chau Kuo {Yeong-Chau Kuo Dblphgxbabdd}; Tai-Haur Kuo {Tai-Haur Kuo Dblpaexcbhb}
+High-resolution DPWM generator for digitally controlled DC-DC converters | Ibuki Mori {Ibuki Mori Dblpcgxhbjf}; Keigo Kimura {Keigo Kimura Dblpefxbahhi}; Yoshihisa Yamada {Yoshihisa Yamada Dblpjhxbggb}; Haruo Kobayashi {Haruo Kobayashi Dblpfdxghjeyb}; Yasunori Kobori {Yasunori Kobori Dblpgcxhbjf}; Santhos Ario Wibowo {Santhos Ario Wibowo Dblphcxhbjg}; Kazuya Shimizu {Kazuya Shimizu Dblpbhxbjhc}; Masashi Kono {Masashi Kono Dblpcaxhbji}; Hao San {Hao San Dblpfixfhcc}
+@session Algorithm & Realization for Image Processing | Zhiping Lin {Zhiping Lin Dblpebxehjyb}
+Block-based belief propagation with in-place message updating for stereo vision | Yu-Cheng Tseng {Yu-Cheng Tseng Dblpjexcea}; Nelson Yen-Chung Chang {Nelson Yen-Chung Chang Dblpicxgicd}; Tian-Sheuan Chang {Tian-Sheuan Chang Dblpeaxgiei}
+Omnidirection image restoration based on spherical perspective projection | Baofeng Zhang {Baofeng Zhang Dblpfaxhhgi}; Zhiqiang Qi {Zhiqiang Qi Dblpbecxdfdg}; Junchao Zhu {Junchao Zhu Dblpdcxbaeej}; Zuoliang Cao {Zuoliang Cao Dblpbgxffdh}
+Analysis of color space and similarity measure impact on stereo block matching | Nelson Yen-Chung Chang {Nelson Yen-Chung Chang Dblpicxgicd}; Yu-Cheng Tseng {Yu-Cheng Tseng Dblpjexcea}; Tian-Sheuan Chang {Tian-Sheuan Chang Dblpeaxgiei}
+A virtual character recognition system based on optical detection of red light and its embedded implementation | Kai Ding {Kai Ding Dblpeexcijbyj}; Lianwen Jin {Lianwen Jin Dblpfexdccb}; Hanyu Yan {Hanyu Yan Dblpgcxjbad}
+A CDFG generating method from C program for LSI design | Toshiyuki Kato {Toshiyuki Kato Dblpjdxgcbf}; Takaaki Miyauchi {Takaaki Miyauchi Dblpbecxddjh}; Yoshizo Osumi {Yoshizo Osumi Dblpbecxdfcg}; Hironori Yamauchi {Hironori Yamauchi Dblpdbxfehb}; Hideto Nishikado {Hideto Nishikado Dblpbecxddii}; Takaaki Miyake {Takaaki Miyake Dblpbecxdfae}; Shiro Kobayashi {Shiro Kobayashi Dblpggxeeac}
+@session Filters | Shigetaka Takagi {Shigetaka Takagi Dblpjbxdbij}
+Genetical tuning of a capacitorless current-mode bandpass biquad based on single-stage CMOS OTA | Roungsan Chaisricharoen {Roungsan Chaisricharoen Dblpcexhcej}; Montira Moonngam {Montira Moonngam Dblpbecxdeib}
+Synthesis of optimal OTA-C filter structures with arbitrary transmission zeros via MINLP | Hing-Kit Kwan {Hing-Kit Kwan Dblpafxfdei}; Chung-Man Cheung {Chung-Man Cheung Dblphdxhaad}; Chi-Un Lei {Chi-Un Lei Dblpcexeaaj}; Ngai Wong {Ngai Wong Dblpiixdgfg}; Ka-Leung Ho {Ka-Leung Ho Dblpedxdhfj}
+Delta discrete-time operator-based doubly-terminated two-port: Application to filter design and stability testing | I-Hung Khoo {I-Hung Khoo Dblpfbxfiig}; Hari C. Reddy {Hari C. Reddy Dblpcexdja}; George S. Moschytz {George S. Moschytz Dblpjgxcfia}
+A cascadable current-mode universal biquadratic filter using MO-CCCCTAs | Winai Jaikla {Winai Jaikla Dblpeexbchf}; Montree Siripruchyanun {Montree Siripruchyanun Dblpgjxhfd}
+Multi-bandwidth analog filter design for SDR | Yang Li {Yang Li Dblpdhxebja}; Svante Signell {Svante Signell Dblpbdxdccb}
+@session Low Power Techniques | Tszshing Cheung {Tszshing Cheung Dblpfdxgcg}
+Low energy CMOS true single phase power supply clocking adiabatic differential cascode voltage switch logic circuit | José C. García {José C. García Dblpagxhgeg}; Juan A. Montiel-Nelson {Juan A. Montiel-Nelson Dblpiaxfidh}; Saeid Nooshabadi {Saeid Nooshabadi Dblphbxfib}
+Single-phase power-gating adiabatic flip-flops | Hong Li {Hong Li Dblpjdxgcde}; Lifang Ye {Lifang Ye Dblpdixhhac}; Jinghong Fu {Jinghong Fu Dblpffxhhab}; Jianping Hu {Jianping Hu Dblpifxbjbh}
+A CMOS adiabatic inverter operating with a single clock power supply to reduce non-adiabatic loss | José C. García {José C. García Dblpagxhgeg}; Juan A. Montiel-Nelson {Juan A. Montiel-Nelson Dblpiaxfidh}; Saeid Nooshabadi {Saeid Nooshabadi Dblphbxfib}
+Topology-related effects of Gated-Vdd and Gated-Vss techniques on full-adder leakage and delay at 65nm and 45 nm | Pradeep S. Nair {Pradeep S. Nair Dblpefxfjbb}; Savithra Eratne {Savithra Eratne Dblpbbxeiae}; Eugene John {Eugene John Dblpcaxbfbh}
+A pipelined asynchronous 8051 soft-core implemented with Balsa | Chang-Jiu Chen {Chang-Jiu Chen Dblpjfxebfb}; Wei-Min Cheng {Wei-Min Cheng Dblpfexfche}; Ruei-Fu Tsai {Ruei-Fu Tsai Dblpbecxdcje}; Hung-Yue Tsai {Hung-Yue Tsai Dblpijxgjdb}; Tuan-Chieh Wang {Tuan-Chieh Wang Dblpbecxddci}
+@session Array Signal Processing | Zhou Yi {Zhou Yi Dblpbdixfcac}
+Design of sparse arrays with high sidelobe rejection | Kalyan Mondal {Kalyan Mondal Dblpbixhhab}; Sanjit K. Mitra {Sanjit K. Mitra Dblpbexegaj}
+An FPGA architecture for real-time polyphase 2D FIR double-trapezoidal plane-wave filters | Thushara K. Gunaratne {Thushara K. Gunaratne Dblpcixdjai}; Arjuna Madanayake {Arjuna Madanayake Dblpgixecbh}; Leonard T. Bruton {Leonard T. Bruton Dblpadxdfgb}
+Recursive robust variable loading mvdr beamforming in impulsive noise environment | Yuexian Zou {Yuexian Zou Dblpfbxgfbi}; Shing-Chow Chan {Shing-Chow Chan Dblpgaxgifj}; Wan Bo {Wan Bo Dblpbecxdejf}; Zhao Jing {Zhao Jing Dblpfbxbhb}
+Efficient time varying frequency tracking using recursive estimation | Saman S. Abeysekera {Saman S. Abeysekera Dblphdxffhg}
+Design of broadband beamformers for microphone arrays using variably-weighted least squares | Huawei Chen {Huawei Chen Dblphexecdi}; Wee Ser {Wee Ser Dblpfcxbeed}
+@session Special Session: Statistical Static Timing Analysis & Characterization | Juho Kim {Juho Kim Dblpgexdegc}
+Timing driven force-directed floorplanning with incremental static timing analyzer | Won-Jin Kim {Won-Jin Kim Dblpbdxbbdjf}; Byung-Gyu Ahn {Byung-Gyu Ahn Dblpaaxbdad}; Ki-Seok Chung {Ki-Seok Chung Dblpchxfgcd}; Jong-Wha Chong {Jong-Wha Chong Dblpbixgfbb}; Sung-Hwan Oh {Sung-Hwan Oh Dblpbecxdfab}
+Timing variation-aware high level synthesis: Current results and research challenges | Jongyoon Jung {Jongyoon Jung Dblphhxfeii}; Taewhan Kim {Taewhan Kim Dblpfaxgiec}
+A second-order gate delay modeling method with an efficient sensitivity analysis | Sangwoo Han {Sangwoo Han Dblpbcxfbh}; Yooseong Kim {Yooseong Kim Dblpfaxbaage}; Woosick Choi {Woosick Choi Dblpbecxdecc}; Inho Shin {Inho Shin Dblpbjxbbjh}; Youngdoo Choi {Youngdoo Choi Dblpbecxdcce}
+Efficient cell characterization for SSTA | Naeun Zang {Naeun Zang Dblpcaxbbdjf}; Eunsuk Park {Eunsuk Park Dblpbecxdcfg}; Juho Kim {Juho Kim Dblpgexdegc}
+Incremental statistical static timing analysis with gate timing yield emphasis | Jin Wook Kim {Jin Wook Kim Dblpbjxgbf}; Wook Kim {Wook Kim Dblpibxhaib}; Hyoun Soo Park {Hyoun Soo Park Dblpcdxdgjf}; Young Hwan Kim {Young Hwan Kim Dblphjxbfi}
+@session Power Electronics Circuits | Man-Chung Wong {Man-Chung Wong Dblpjhxghjj}
+A novel space vector modulation method of three-level inverter based on the synthesized middle space vectors | Wen-Xiang Song {Wen-Xiang Song Dblpbecxdcgb}; Yang Han {Yang Han Dblphixeaibyc}; Qian Ai {Qian Ai Dblpbddxhaie}; Chen Chen {Chen Chen Dblpgfxeecdyca}
+A capacitive-coupled transformerless active power filter with coupling current feedback control | Chi-Seng Lam {Chi-Seng Lam Dblpbeaxjecg}; Man-Chung Wong {Man-Chung Wong Dblpjhxghjj}
+Evaluation of quasi-resonant dc-link technique on generalized three-level inverter | Io-Keong Lok {Io-Keong Lok Dblpbecxdfec}; Man-Chung Wong {Man-Chung Wong Dblpjhxghjj}
+Process simulation of Trench Gate and Plate and Trench Drain SOI NLIGBT with TCAD tools | Haipeng Zhang {Haipeng Zhang Dblphexgdedyd}; Lingling Sun {Lingling Sun Dblpfdxbbbj}; Lifei Jiang {Lifei Jiang Dblpbecxddaf}; Lijian Ma {Lijian Ma Dblpbecxddje}; Mi Lin {Mi Lin Dblphixjhdi}
+@session Wireless Sensor Networks | Amine Bermak {Amine Bermak Dblpifxbbbd}; Moorthi Palaniapan {Moorthi Palaniapan Dblpiixbacjb}
+CEERP: Cost-based Energy-Efficient Routing Protocol in wireless sensor networks | Dongsheng Yuan {Dongsheng Yuan Dblpbecxdchf}; Xingcheng Liu {Xingcheng Liu Dblpbexbiah}; Xiaoyu Zhang {Xiaoyu Zhang Dblpbcxfjch}; Haengrae Cho {Haengrae Cho Dblpcxhaengraecho}
+A RSSI-based environmental-adaptive dynamic radiation power management for Wireless Sensor Networks | Joe-Air Jiang {Joe-Air Jiang Dblpfhxfdji}; Cheng-Long Chuang {Cheng-Long Chuang Dblpdfxcb}; Chia-Pang Chen {Chia-Pang Chen Dblpfcxgiad}; Tzu-Shiang Lin {Tzu-Shiang Lin Dblpfgxcdge}
+Information accuracy versus jointly sensing nodes in wireless sensor networks | Kang Cai {Kang Cai Dblphixbbcii}; Gang Wei {Gang Wei Dblpfcxdjab}; Huifang Li {Huifang Li Dblpajxgcdb}
+Study of mobile farmland information monitoring terminal based wireless data transmission technology | Lin Li {Lin Li Dblphdxccfc}; Ming-xia Shen {Ming-xia Shen Dblpfixcajj}; Cui-xia Guo {Cui-xia Guo Dblpbecxdeai}
+@session Mixed-Signal and RF Circuits for Communication | Pak Kwong Chan {Pak Kwong Chan Dblpjcxbace}
+A 0.9-2.2GHz wide-band low-noise amplifier design | Ran Shu {Ran Shu Dblpagxbbded}; Jianhui Wu {Jianhui Wu Dblpfdxgbbi}; Shengli Lu {Shengli Lu Dblpeixibcd}
+Current controlled fully balanced current conveyor | Chunhua Wang {Chunhua Wang Dblpcgxicaayb}; Qiujing Zhang {Qiujing Zhang Dblpbecxdfbi}
+A switch IC implemented by four depletion-mode field effect transistors for dual-band GSM switch diplexer module | Shen-Whan Chen {Shen-Whan Chen Dblpbecxddba}; Iung-Chih Lin {Iung-Chih Lin Dblpbecxddcg}; Shuming Wang {Shuming Wang Dblpcgxbjhe}; Shih-Chiang Lin {Shih-Chiang Lin Dblpbecxdefc}; Zhao-Wei Han {Zhao-Wei Han Dblpbecxdcdi}
+CDTA-based current limiters and applications | Tattaya Pukkalanun {Tattaya Pukkalanun Dblpdjxihji}; Worapong Tangsrirat {Worapong Tangsrirat Dblpfbxcfg}
+Low-voltage digitally controlled current differencing buffered amplifier | Danucha Prasertsom {Danucha Prasertsom Dblpbecxdfdh}; Worapong Tangsrirat {Worapong Tangsrirat Dblpfbxcfg}; Wanlop Surakampontorn {Wanlop Surakampontorn Dblpcdxfgbh}
+Low-jitter PLL by interpolate compensation | Yutaka Nakanishi {Yutaka Nakanishi Dblpbecxdfai}; Fuminori Kobayashi {Fuminori Kobayashi Dblphjxggec}; Hitoshi Kondoh {Hitoshi Kondoh Dblpjfxbafjg}
+@session Circuits & Systems for Communications I | Pui-In Mak {Pui-In Mak Dblpibxgcce}
+Frequency-invariant pattern synthesis for conformal array with space-time-polarization weighting | Bu-hong Wang {Bu-hong Wang Dblpbecxdeae}; Xiao-Min Cao {Xiao-Min Cao Dblpidxiihc}
+The design and algorithm mapping of a heterogeneous multi-core processor for SDR | Xing Fang {Xing Fang Dblpbfxecch}; Shuming Chen {Shuming Chen Dblpafxcfed}
+Unambiguous tracking techniques for Galileo BOC(1, 1) signals | Xiangning Fan {Xiangning Fan Dblphdxfbjb}; Shuancheng Huang {Shuancheng Huang Dblpbecxddff}
+Efficient modulation on the performance of coherent receivers for pseudo-chaotic TH-UWB system | Yun-rui Gong {Yun-rui Gong Dblpijxfjbh}; Di He {Di He Dblphexbieyc}; Chen He {Chen He Dblpjfxgiaiyb}; Lingge Jiang {Lingge Jiang Dblpaixbdih}
+Efficient radius and list updating units design for list sphere decoders | Qingwei Li {Qingwei Li Dblpbfxcifg}; Zhongfeng Wang {Zhongfeng Wang Dblpghxfacayb}; Xingcheng Liu {Xingcheng Liu Dblpbexbiah}
+Electronic Shelf Label System based on public illuminating network | Hong Hong {Hong Hong Dblpdgxfegd}; Yi Ren {Yi Ren Dblphfxgfgi}; Ricai Tian {Ricai Tian Dblpcexbaabf}; Liyi Xiao {Liyi Xiao Dblpgjxeghf}
+Robust solution for synchronous communication among multi clock domains | Jorge Semião {Jorge Semião Dblpecxeibj}; João Varela {João Varela Dblpahxfaed}; Judit Freijedo {Judit Freijedo Dblpdexfbbe}; Juan J. Rodríguez-Andina {Juan J. Rodríguez-Andina Dblpgjxdhai}; Carlos Leong {Carlos Leong Dblpijxcghf}; João Paulo Teixeira {João Paulo Teixeira Dblpbhxgjea}; Isabel C. Teixeira {Isabel C. Teixeira Dblpidxcidf}
+@session Circuits & Systems for Communications II | Pak Kwong Chan {Pak Kwong Chan Dblpjcxbace}
+Efficient architecture for the Tate pairing in characteristic three | Qingwei Li {Qingwei Li Dblpbfxcifg}; Zhongfeng Wang {Zhongfeng Wang Dblpghxfacayb}; Xinmiao Zhang {Xinmiao Zhang Dblpiaxdgfh}; Xingcheng Liu {Xingcheng Liu Dblpbexbiah}
+Study on a detection algorithm for MIMO systems | Yuehua Ding {Yuehua Ding Dblpbjxijha}; Junxun Yin {Junxun Yin Dblpjixchee}
+Traffic analysis of a mobile cellular system based on a scale-free user network and a power-law-distributed mobility model | Wai Man Tam {Wai Man Tam Dblpbfxgajj}; Francis Chung-Ming Lau {Francis Chung-Ming Lau Dblplxfrancischungminglau}; Chi Kong Tse {Chi Kong Tse Dblptxcktse}
+Cellular design for a dense RFID reader environment | Saeed Pourbagheri {Saeed Pourbagheri Dblpbecxdfcf}; Mehrdad Sharif Bakhtiar {Mehrdad Sharif Bakhtiar Dblpcjxfjg}; Mojtaba Atarodi {Mojtaba Atarodi Dblpdixefda}
+A reduced area 1 GSPS FFT design using MRMDF architecture for UWB communication | Tuhin Subhra Chakraborty {Tuhin Subhra Chakraborty Dblpfjxbagba}; Saswat Chakrabarti {Saswat Chakrabarti Dblpbfxdfea}
+On output reorder buffer design of bit reversed pipelined continuous data FFT architecture | Tuhin Subhra Chakraborty {Tuhin Subhra Chakraborty Dblpfjxbagba}; Saswat Chakrabarti {Saswat Chakrabarti Dblpbfxdfea}
+@session Wireless Communication Circuits | Pui-In Mak {Pui-In Mak Dblpibxgcce}
+Fast locking and high accurate current matching phase-locked loop | Silin Liu {Silin Liu Dblpbecxdded}; Yin Shi {Yin Shi Dblpccxcefc}
+A wide band and low PN PLL design for digital tuner | Shizhen Huang {Shizhen Huang Dblpbfxhhdc}; Wei Lin {Wei Lin Dblpjjxcgej}; Fenglin Gao {Fenglin Gao Dblpbecxddhc}
+An electronically controllable dual-mode universal biquad filter using only single CCCCTA | Winai Jaikla {Winai Jaikla Dblpeexbchf}; Pisede Sornklin {Pisede Sornklin Dblpbecxdecb}; Montree Siripruchyanun {Montree Siripruchyanun Dblpgjxhfd}
+@session Data Converters | Sai-Weng Sin {Sai-Weng Sin Dblpgcxgeae}
+High-order delta-sigma modulator with switched-current feedback memory cell | Guo-Ming Sung {Guo-Ming Sung Dblpchxdaji}; Chih-Ping Yu {Chih-Ping Yu Dblpbchxbabd}; Yueh-Hung Hou {Yueh-Hung Hou Dblpbcixcjdc}
+A novel two-channel time-interleaved forth-order sigma-delta modulator topology | Xiao Yang {Xiao Yang Dblpfhxddif}; Guican Chen {Guican Chen Dblpejxgiac}; Jun Cheng {Jun Cheng Dblphixfibg}; Xiaoyun Xu {Xiaoyun Xu Dblpegxiie}
+A tunable SC bandpass delta-sigma modulator for multi-standard applications | Shu-Chuan Huang {Shu-Chuan Huang Dblpifxfdff}; Chia-Te Fu {Chia-Te Fu Dblpbecxdcej}
+A 1-V 90dB DR audio stereo DAC with embedding headphone driver | Kim-Fai Wong {Kim-Fai Wong Dblpfcxbafdf}; Ka-Ian Lei {Ka-Ian Lei Dblpbecxddgc}; Seng-Pan U {Seng-Pan U Dblpdjxghac}; Rui Paulo da Silva Martins {Rui Paulo Martins Dblpmxruipaulomartins}
+A self-timing switch-driving register by precharge-evaluate logic for high-speed SAR ADCs | U. Fat Chio {U. Fat Chio Dblpcixbagg}; He Gong Wei {He Gong Wei Dblpbbxgfdd}; Yan Zhu {Yan Zhu Dblpicxdbghyb}; Sai-Weng Sin {Sai-Weng Sin Dblpgcxgeae}; Seng-Pan U {Seng-Pan U Dblpdjxghac}; Rui Paulo da Silva Martins {Rui Paulo Martins Dblpmxruipaulomartins}
+Current mode track and hold circuit with 50MS/sec speed and 8-bit resolution | Oi-Ying Wong {Oi-Ying Wong Dblpiaxiaji}; Wing-Shan Tam {Wing-Shan Tam Dblphaxiajh}; Chi-Wah Kok {Chi-Wah Kok Dblpdaxcjhi}; Hei Wong {Hei Wong Dblpjjxecij}
+@session Analog Circuits | Fuding Ge {Fuding Ge Dblpdixcgfj}
+A comparison of second-order sigma-delta modulator between switched-capacitor and switched-current techniques | Guo-Ming Sung {Guo-Ming Sung Dblpchxdaji}; Chih-Ping Yu {Chih-Ping Yu Dblpbchxbabd}; Dong-An Yao {Dong-An Yao Dblpbecxdeea}
+A low-voltage high-gain wide-bandwidth class-AB differential difference amplifier | Fuding Ge {Fuding Ge Dblpdixcgfj}; Brent Thomas {Brent Thomas Dblpahxfahc}
+Wide-common-mode-range and high-CMRR CMOS OTA operable in both weak and strong inversion regions | Koichi Tanno {Koichi Tanno Dblpbixfbie}; Hisashi Tanaka {Hisashi Tanaka Dblpdfxieh}; Ryota Miwa {Ryota Miwa Dblphcxihif}; Hiroki Tamura {Hiroki Tamura Dblpgjxdhaj}
+Designing of a neuron MOS current mirror with a transimpedance amplifier | Akio Shimizu {Akio Shimizu Dblpbcfxcegc}; Sumio Fukai {Sumio Fukai Dblpbcfxcfif}; Yohei Ishikawa {Yohei Ishikawa Dblpbcfxcffb}
+A CMOS low-voltage fully differential sample-and-hold circuit | Chi-Chang Lu {Chi-Chang Lu Dblpbaxfefd}; Wei-Xiang Tung {Wei-Xiang Tung Dblphaxjedb}; Chien-Kuo Huang {Chien-Kuo Huang Dblpbecxddia}
+A process- and temperature- insensitive current-controlled delay generator for sampled-data systems | He Gong Wei {He Gong Wei Dblpbbxgfdd}; U. Fat Chio {U. Fat Chio Dblpcixbagg}; Yan Zhu {Yan Zhu Dblpicxdbghyb}; Sai-Weng Sin {Sai-Weng Sin Dblpgcxgeae}; Seng-Pan U {Seng-Pan U Dblpdjxghac}; Rui Paulo da Silva Martins {Rui Paulo Martins Dblpmxruipaulomartins}
+An improved universal CMOS current-mode analog function synthesizer: Performance analysis | Muhammad Taher Abuelma'atti {Muhammad Taher Abuelma'atti Dblpicxcgii}; Nawal Mansour Al-Yahia {Nawal Mansour Al-Yahia Dblpbecxdcge}
+@session Voltage Regulators, References & Amplifiers | Fuding Ge {Fuding Ge Dblpdixcgfj}
+A precise bandgap reference with intrinsic compensation for current-mirror mismatch | Sizhen Li {Sizhen Li Dblpfgxihji}; Xuecheng Zou {Xuecheng Zou Dblpjaxdfja}; Xiaofei Chen {Xiaofei Chen Dblpfhxihda}; Zhige Zou {Zhige Zou Dblpbecxdeaf}; Kai Yu {Kai Yu Dblpbjhxbdccyi}; Hao Zhang {Hao Zhang Dblpffxccha}
+A Sub-1ppm/°C high-order curvature-compensated bandgap reference | Yan Li {Yan Li Dblpihxgga}; Jin Wu {Jin Wu Dblpbixbfdj}; Zhiqi Huang {Zhiqi Huang Dblphbxfehj}; Zongli Gao {Zongli Gao Dblpbecxdeda}
+@session Nonlinear Circuits & Systems | Sai-Weng Sin {Sai-Weng Sin Dblpgcxgeae}
+Feasible implementation of a prediction algorithm for the game of roulette | Michael Small {Michael Small Dblpfcxcbhj}; Chi Kong Tse {Chi Kong Tse Dblptxcktse}
+State-observer-based approach for identification and monitoring of complex dynamical networks | Hao Liu {Hao Liu Dblpajxdcbe}; Guo-Ping Jiang {Guo-Ping Jiang Dblpfdxejed}; Chun-Xia Fan {Chun-Xia Fan Dblpcjxhf}
+On the approximation errors in the frequency test included in the NIST SP800-22 statistical test suite | Fabio Pareschi {Fabio Pareschi Dblpagxhfg}; Riccardo Rovatti {Riccardo Rovatti Dblpbaxfeag}; Gianluca Setti {Gianluca Setti Dblpjjxejig}
+@session Keynote IV | Howard Luong {Howard C. Luong Dblpbgaxfahg}
+@keynote Powder RFID chip technology | Mitsuo Usami {Mitsuo Usami Dblpbixffid}
+@session Sigma-Delta Converters | Yong Ping Xu {Yong Ping Xu Dblpgexcbag}
+A 0.8V SOP-based cascade multibit delta-sigma modulator for wideband applications | Chien-Hung Kuo {Chien-Hung Kuo Dblpacxdcjh}; Kuan-Yi Lee {Kuan-Yi Lee Dblpbecxdagc}; Shuo-Chau Chen {Shuo-Chau Chen Dblpbecxdfcb}
+On the design of band-pass quadrature ΣΔ modulators | Kumar Y. B. Nithin {Kumar Y. B. Nithin Dblpcbhxajib}; Selçuk Talay {Selçuk Talay Dblpifxcaaa}; Franco Maloberti {Franco Maloberti Dblpcbxejgi}
+ΔΣAD modulator for low power application | Hajime Konagaya {Hajime Konagaya Dblpdbxdgfd}; HaiJun Lin {HaiJun Lin Dblpcfdxcehd}; Hao San {Hao San Dblpfixfhcc}; Haruo Kobayashi {Haruo Kobayashi Dblpfdxghjeyb}; Kazumasa Ando {Kazumasa Ando Dblpbcxdhb}; Hiroshi Yoshida {Hiroshi Yoshida Dblpihxdgdb}; Chieto Murayama {Chieto Murayama Dblpacxgjbd}; Yukihiro Nisida {Yukihiro Nisida Dblpbecxdffj}
+An ultra low-power delta-sigma modulator using charge-transfer amplifier technique | Chien-Hung Kuo {Chien-Hung Kuo Dblpacxdcjh}; Kuan-Yi Lee {Kuan-Yi Lee Dblpbecxdagc}; Ming-Feng Wu {Ming-Feng Wu Dblpddxcbie}
+A novel coefficient automatic calculation method for sinc filter in sigma-delta ADCs | Feng Yi {Feng Yi Dblpbgxbfag}; Xiaobo Wu {Xiaobo Wu Dblpcfxfdj}
+@session RF & Optical Circuits | Joao Costa-Freire {João Costa Freire Dblpbdcxgabi}
+Using asynchronous circuits for communications in wireless endoscopic capsule | Xiaoyu Zhang {Xiaoyu Zhang Dblpbcxfjch}; Hanjun Jiang {Hanjun Jiang Dblpeixcjfa}; Zhihua Wang {Zhihua Wang Dblpggxgiacyb}
+Optical front-end receiver configuration for 30 GHz millimeter-wave signal Radio over Fiber system | Hilman Harun {Hilman Harun Dblpbecxddhb}; Sevia Mahdaliza Idrus {Sevia Mahdaliza Idrus Dblpbejxdafg}; Abu Bakar Mohammad {Abu Bakar Mohammad Dblpbdcxieae}; Norliza Mohamed {Norliza Mohamed Dblpbecxdfci}
+A 1.2V 5.14mW quadrature frequency synthesizer in 90nm CMOS technology for 2.4GHz ZigBee applications | Antonio Jose Ginés {Antonio Jose Ginés Arteaga Dblpbbxiad}; Ricardo Doldán {Ricardo Doldán Dblpcaxjeci}; Alberto Villegas {Alberto Villegas Dblpjjxbadej}; Antonio J. Acosta {Antonio J. Acosta Dblpecxdjgf}; Maria Angeles Jalón {Maria Angeles Jalón Dblpdjxiccb}; Diego Vázquez {Diego Vázquez Dblpicxdbbf}; Adoración Rueda {Adoración Rueda Dblpicxffhe}; Eduardo J. Peralías {Eduardo J. Peralías Dblpghxcded}
+Wideband double-UT RFID tag antenna design | Juanjuan Tan {Juanjuan Tan Dblpbecxddhd}; Xiuping Li {Xiuping Li Dblpbecxdddj}
+@session NoC Designs | Chua-Chin Wang {Chua-Chin Wang Dblpahxgbb}
+A scalable distributed memory architecture for Network on Chip | Yuang Zhang {Yuang Zhang Dblpbddxddhj}; Li Li {Li Li Dblpfdxcbijyd}; Shengguang Yang {Shengguang Yang Dblpbecxdfeg}; Lan Dong {Lan Dong Dblpgixbd}; Xiaoxiang Lou {Xiaoxiang Lou Dblpbecxdfah}; Minglun Gao {Minglun Gao Dblpebxieff}
+Design and performance evaluation of a 2D-mesh Network on Chip prototype using FPGA | Luofeng Geng {Luofeng Geng Dblpehxiefe}; Gaoming Du {Gaoming Du Dblpjjxiefe}; Duoli Zhang {Duoli Zhang Dblpffxieff}; Minglun Gao {Minglun Gao Dblpebxieff}; Ning Hou {Ning Hou Dblpjaxiefd}; Yu-Kun Song {Yu-Kun Song Dblpegxfeg}
+RaceCheck: A race logic audit program for ESL-based soc designs | Terence Chan {Terence Chan Dblpidxdchc}
+The design and transport latency analysis of a locality-aware network on chip architecture | Chung-Ping Young {Chung-Ping Young Dblpicxcfhc}; Chung-Chu Chia {Chung-Chu Chia Dblphixbabec}; Yen-Bor Lin {Yen-Bor Lin Dblpbecxdcgh}
+On-Chip-Network cryptosystem: A high throughput and high security architecture | Chung-Ping Young {Chung-Ping Young Dblpicxcfhc}; Chung-Chu Chia {Chung-Chu Chia Dblphixbabec}; Liang-Bi Chen {Liang-Bi Chen Dblpijxceed}; Ing-Jer Huang {Ing-Jer Huang Dblpghxchfi}
+@session Speech & Image Processing | Say Wei Foo {Say Wei Foo Dblpcaxehjf}
+Analysis-by-synthesis method for whisper-speech reconstruction | Farzaneh Ahmadi {Farzaneh Ahmadi Dblpfcxjcdc}; Ian Vince McLoughlin {Ian McLoughlin Dblpfaxbha}; Hamid R. Sharifzadeh {Hamid R. Sharifzadeh Dblpbcxjcdc}
+High pitch source isolation using complex cepstrum in the autocorrelation domain | Bisrat Derebssa {Bisrat Derebssa Dblpcdbxceia}; Tetsuya Shimamura {Tetsuya Shimamura Dblpbdxdhhg}
+Non-blind audio-watermarking using compression-expansion of signals | Saywei Foo {Saywei Foo Dblpbecxdcbi}
+A frequency-based fast block type decision algorithm for intra prediction in H.264/AVC high profile | Tianruo Zhang {Tianruo Zhang Dblpeexdhhj}; Guifen Tian {Guifen Tian Dblpegxfhih}; Satoshi Goto {Satoshi Goto Dblphfxfceg}
+@session Special Session: Resource-Constraint Hardware For Digital Signal Processing | Koushik Maharatna {Koushik Maharatna Dblpabxdgea}; Abbes Amira {Abbes Amira Dblpaxabbesamira}
+A low complexity modulo 2n+1 squarer design | Ramya Muralidharan {Ramya Muralidharan Dblpcaxfdid}; Chip-Hong Chang {Chip-Hong Chang Dblpjfxbdh}; Ching-Chuen Jong {Ching-Chuen Jong Dblpffxdcfa}
+A novel basic unit level rate control algorithm and architecture for H.264/AVC video encoders | Bing-Tsung Wu {Bing-Tsung Wu Dblpehxifee}; Tzu-Chun Chang {Tzu-Chun Chang Dblpdjxhicc}; Jiun-In Guo {Jiun-In Guo Dblpddxdafj}; Ching-Lung Su {Ching-Lung Su Dblpgixehii}
+Hardware development for pervasive healthcare systems: Current status and future directions | Amit Acharyya {Amit Acharyya Dblpfexibia}; Koushik Maharatna {Koushik Maharatna Dblpabxdgea}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
+An efficient architecture for HWT using sparse matrix factorisation and DA principles | Abdul Naser Sazish {Abdul Naser Sazish Dblpibxjech}; Abbes Amira {Abbes Amira Dblpaxabbesamira}
+@session Integrated Power Electronics I | Wing-Hung Ki {Wing-Hung Ki Dblpeaxei}; Yat-Hei Lam {Yat-Hei Lam Dblpgexccbb}
+A new battery management system for li-ion battery packs | Chen Chen {Chen Chen Dblpgfxeecd}; Jin Jin {Jin Jin Dblphexeeid}; Lenian He {Lenian He Dblpbaxficb}
+Design of off-chip capacitor-free CMOS low-dropout voltage regulator | Xin Liu {Xin Liu Dblphgxbica}; Shuai Wang {Shuai Wang Dblpecxbfad}; Shuxu Guo {Shuxu Guo Dblpjexgbhj}; Yuchun Chang {Yuchun Chang Dblphjxbacif}
+A CMOS low-dropout regulator with 3.3 μA quiescent current independent of off-chip capacitor | Yi Wang {Yi Wang Dblpbhxccb}; Chuanrong Cui {Chuanrong Cui Dblpbecxdebd}; Wenchao Gong {Wenchao Gong Dblpbecxdfad}; Zhihua Ning {Zhihua Ning Dblpbecxdebj}; Lenian He {Lenian He Dblpbaxficb}
+Two-stage current-mode multiphase voltage doubler based on PWM control | Yuen-Haw Chang {Yuen-Haw Chang Dblpccxjacd}
+Design strategy for 2-phase switched capacitor charge pump | Oi-Ying Wong {Oi-Ying Wong Dblpiaxiaji}; Wing-Shan Tam {Wing-Shan Tam Dblphaxiajh}; Chi-Wah Kok {Chi-Wah Kok Dblpdaxcjhi}; Hei Wong {Hei Wong Dblpjjxecij}
+@session Video Coding Optimization: H.264/AVC | Jar-Ferr Yang {Jar-Ferr Yang Dblpbcxdcj}
+Cost effective hardware sharing architecture for fast 1-D 8×8 forward and inverse integer transforms of H.264/AVC high profile | Guo-An Su {Guo-An Su Dblpjgxdjae}; Chih-Peng Fan {Chih-Peng Fan Dblpjdxedjg}
+Architecture design of low-power and low-cost CAVLC decoder for H.264/AVC | Han-Jung Huang {Han-Jung Huang Dblpbecxddbb}; Chih-Peng Fan {Chih-Peng Fan Dblpjdxedjg}
+Design of a memory-based VLC decoder for portable video applications | Wei-Chin Lee {Wei-Chin Lee Dblpbecxdcfe}; Yao Li {Yao Li Dblpjgxbd}; Chen-Yi Lee {Chen-Yi Lee Dblpijxbeib}
+Transformed-based mode decision algorithm for H.264/AVC intraprediction | Heng-Yao Lin {Heng-Yao Lin Dblpeaxdffj}; Kuan-Hsien Wu {Kuan-Hsien Wu Dblpcgxjfad}; Bin-Da Liu {Bin-Da Liu Dblpfhxgbbj}; Jar-Ferr Yang {Jar-Ferr Yang Dblpbcxdcj}
+A block type decision algorithm for H.264/AVC intra prediction based on entropy feature | Guifen Tian {Guifen Tian Dblpegxfhih}; Tianruo Zhang {Tianruo Zhang Dblpeexdhhj}; Xianghui Wei {Xianghui Wei Dblphixhfi}; Satoshi Goto {Satoshi Goto Dblphfxfceg}
+@session Communication Circuits | Svante Signell {Svante Signell Dblpbdxdccb}
+An integrated low power one-pin crystal oscillator | Jason Yi Jun Tan {Jason Yi Jun Tan Dblpbecxdcbj}; Kian Ann Ng {Kian Ann Ng Dblpbecxdeag}; Yong Ping Xu {Yong Ping Xu Dblpgexcbag}
+A 2.5Gb/s oversampling clock and data recovery circuit with frequency calibration technique | Kai Pong Wu {Kai Pong Wu Dblpbecxdche}; Ching-Yuan Yang {Ching-Yuan Yang Dblpagxcigg}; Jung-Mao Lin {Jung-Mao Lin Dblpdexeghj}
+A DC-offset-compensated, CT/DT hybrid filter with process-insensitive cutoff and low in-band group-delay variation for WLAN receivers | Ka-Fai Un {Ka-Fai Un Dblphfxjedc}; Pui-In Mak {Pui-In Mak Dblpibxgcce}; Rui Paulo da Silva Martins {Rui Paulo Martins Dblpmxruipaulomartins}
+A 90nm CMOS wide-band voltage-controlled ring oscillator for digital TV-tuner | Kai Yu {Kai Yu Dblpbjhxbdccyi}; Xuecheng Zou {Xuecheng Zou Dblpjaxdfja}; Jianming Lei {Jianming Lei Dblphbxbaefg}; Guoyi Yu {Guoyi Yu Dblpchxieeg}; Sizhen Li {Sizhen Li Dblpfgxihji}; Yunwu Chen {Yunwu Chen Dblpbecxdfdd}
+A novel versatile circuit functioning as both filter and oscillator based on CCCCTAs | Phamorn Silapan {Phamorn Silapan Dblpbecxdffe}; Winai Jaikla {Winai Jaikla Dblpeexbchf}; Montree Siripruchyanun {Montree Siripruchyanun Dblpgjxhfd}
+@session Passive & Active Circuits for RF Systems | Tszshing Cheung {Tszshing Cheung Dblpfdxgcg}
+Design of passive UHF RFID tag in 130nm CMOS technology | Yang Hong {Yang Hong Dblphcxgiih}; Chi Fat Chan {Chi Fat Chan Dblpjbxicha}; Jianping Guo {Jianping Guo Dblphbxbagfye}; Yuen Sum Ng {Yuen Sum Ng Dblpidxicha}; Weiwei Shi {Weiwei Shi Dblpeexichbyb}; Lincoln Lai Kan Leung {Lincoln Lai Kan Leung Dblpdexichb}; Ka Nang Leung {Ka Nang Leung Dblpgcxfjfd}; Chiu-sing Choy {Oliver Chiu-sing Choy Dblpcxoliverchiusingchoy}; Kong-Pang Pun {Kong-Pang Pun Dblpafxbijh}
+Printed circuit antenna for UWB systems | Jintana Nakasuwan {Jintana Nakasuwan Dblpbecxdebc}; Paitoon Rakluea {Paitoon Rakluea Dblpbecxdefi}; Virote Pirajnanchai {Virote Pirajnanchai Dblpgcxjgah}
+Ku band voltage controlled oscillator on SiGe | Jorge Alves Torres {Jorge Alves Torres Dblpciexaajf}; João Costa Freire {João Costa Freire Dblpbdcxgabi}
+A divide-by-3 frequency divider for I/Q generation in a multi-band frequency synthesizer | Saeed Saeedi {Saeed Saeedi Dblpadxejbh}; Mojtaba Atarodi {Mojtaba Atarodi Dblpdixefda}; Mehrdad Sharif Bakhtiar {Mehrdad Sharif Bakhtiar Dblpcjxfjg}
+A 0.8V folded-cascode low noise amplifier for multi-band applications | Ruey-Lue Wang {Ruey-Lue Wang Dblpedxchch}; Shih-Chih Chen {Shih-Chih Chen Dblpgexdfga}; Cheng-Lin Huang {Cheng-Lin Huang Dblpbecxddch}; Chang-Xing Gao {Chang-Xing Gao Dblpbecxdeje}; Yi-Shu Lin {Yi-Shu Lin Dblpbecxddig}
+@session Analog & Mixed-Signal VLSI Designs | 
+A top-down, mixed-level design methodology for CT BP ΔΣ modulator using verilog-A | Hung-Yuan Chu {Hung-Yuan Chu Dblpbecxddjd}; Chun-Hung Yang {Chun-Hung Yang Dblpbhxjiaa}; Chi-Wai Leng {Chi-Wai Leng Dblpjjxjiac}; Chien-Hung Tsai {Chien-Hung Tsai Dblpegxchfi}
+A Wideband three-stage rail-to-rail power amplifier driving large capacitive load | Wing-Shan Tam {Wing-Shan Tam Dblphaxiajh}; Oi-Ying Wong {Oi-Ying Wong Dblpiaxiaji}; Chi-Wah Kok {Chi-Wah Kok Dblpdaxcjhi}; Hei Wong {Hei Wong Dblpjjxecij}; Albert Z. H. Wang {Albert Wang Dblpjgxchje}
+A novel schmitt trigger with low temperature coeficient | Zhige Zou {Zhige Zou Dblpbecxdeaf}; Xuecheng Zou {Xuecheng Zou Dblpjaxdfja}; Dingbin Liao {Dingbin Liao Dblpbecxdehc}; Fan Guo {Fan Guo Dblpffxgggc}; Jianming Lei {Jianming Lei Dblphbxbaefg}; Xiaofei Chen {Xiaofei Chen Dblpfhxihda}
+A full current-mode sense amplifier for low-power SRAM applications | Anh-Tuan Do {Anh-Tuan Do Dblpddxjaha}; Jeremy Yung Shern Low {Jeremy Yung Shern Low Dblpbfxjaha}; Zhi-Hui Kong {Zhi-Hui Kong Dblpjhxbebf}; Kiat Seng Yeo {Kiat Seng Yeo Dblpfbxgaed}; Joshua Yung Low Yung Lih {Joshua Yung Low Yung Lih Dblpbecxddge}
+A programmable duty cycle corrector based on delta-sigma modulated PWM mechanism | Gung-Yu Lin {Gung-Yu Lin Dblpbecxdcib}; Ching-Yuan Yang {Ching-Yuan Yang Dblpagxcigg}; Yu Lee {Yu Lee Dblpiixfaje}; Jun-Hong Weng {Jun-Hong Weng Dblpafxdjha}
+@session DSP Theory and Applications | H. K. Kwan {Hon Keung Kwan Dblpgexici}
+Sufficient conditions for non-negative impulse response of arbitrary-order systems | Yuzhe Liu {Yuzhe Liu Dblpcixbdif}; Peter H. Bauer {Peter H. Bauer Dblpjixgedb}
+Generalized matrix method for efficient residue to decimal conversion | Kazeem Alagbe Gbolagade {Kazeem Alagbe Gbolagade Dblpfdxifhc}; Sorin Dan Cotofana {Sorin Dan Cotofana Dblpcxsorincotofana}
+A low-cost continuous flow parallel memory-based FFT processor for Ultra-Wideband (UWB) applications | Chin-Long Wey {Chin-Long Wey Dblpehxfhj}; Shin-Yo Lin {Shin-Yo Lin Dblpjjxegfh}; Hsu-Sheng Wang {Hsu-Sheng Wang Dblpfexijhe}; Chun-Ming Huang {Chun-Ming Huang Dblpjdxgbfa}
+Efficient designs of flaoting-point CORDIC rotation and vectoring operations | Shen-Fu Hsiao {Shen-Fu Hsiao Dblpjaxbfgg}; Hsin-Mau Lee {Hsin-Mau Lee Dblpbecxdcbh}; Yen-Chun Cheng {Yen-Chun Cheng Dblpbecxdchb}; Ming-Yu Tsai {Ming-Yu Tsai Dblpagxehge}
+Efficient structures for time delay estimation in time-varying environments | Tomi Hila {Tomi Hila Dblpbecxdcgj}; Hon Keung Kwan {Hon Keung Kwan Dblpgexici}
+@session Special Session: Selected Topics in Filtering & Signal Processing | Yuan-Pei Lin {Yuan-Pei Lin Dblpbbxgcgf}; Hari Reddy {Hari C. Reddy Dblpcexdja}
+Efficient fast filter bank with a reduced delay | Jun Wei Lee {Jun Wei Lee Dblpfexeghd}; Yong Ching Lim {Yong Ching Lim Dblphexdehf}
+Precoded MIMO-SC-FDE and blind channel estimation | Ka Chun Kwok {Ka Chun Kwok Dblpegxgcje}; Zhiping Lin {Zhiping Lin Dblpebxehjyb}; Yonghong Zeng {Yonghong Zeng Dblpgfxehih}
+Subband adaptive filtering using approximately alias-free cosine modulated filterbanks | Yin-Shao Chang {Yin-Shao Chang Dblpbecxddgj}; See-May Phoong {See-May Phoong Dblphcxchej}; Yuan-Pei Lin {Yuan-Pei Lin Dblpbbxgcgf}
+Delta operator based design of 1-D and 2-D filters: An overview | I-Hung Khoo {I-Hung Khoo Dblpfbxfiig}; Hari C. Reddy {Hari C. Reddy Dblpcexdja}
+@session Special Session: Multimedia | Bongsoon Kang {Bongsoon Kang Dblpjgxfiaf}
+Intergrated control system of multi-channel audio signals for serial transmission | Sunyong Lee {Sunyong Lee Dblpbecxdfbc}; Taewan Kim {Taewan Kim Dblphjxcefd}; Jisung Byun {Jisung Byun Dblpbecxdeca}; Yunmo Chung {Yunmo Chung Dblpcbxfadd}; Moonvin Song {Moonvin Song Dblphdxfjfd}
+Design of high-performance transform and quantization circuit for unified video CODEC | Seonyoung Lee {Seonyoung Lee Dblpfhxhacc}; Kyeongsoon Cho {Kyeongsoon Cho Dblpebxcace}
+Adaptive rate control for real-time video streaming over the mobile WiMAX | Changhyun Lee {Changhyun Lee Dblpihxcbc}; Kwanwoong Song {Kwanwoong Song Dblpcexejdi}; Younghun Joo {Younghun Joo Dblpdhxbicb}; Yongserk Kim {Yongserk Kim Dblpeaxggb}
+A compact DSP architecture for digital audio | Changwon Ryu {Changwon Ryu Dblpbecxddfb}; Hyungbae Park {Hyungbae Park Dblphdxjafa}; Jusung Park {Jusung Park Dblpadxbahif}; Kangjoo Kim {Kangjoo Kim Dblpbecxdcfi}
+Auto white balance system using adaptive color samples for mobile devices | Wonwoo Jang {Wonwoo Jang Dblphaxdibf}; Kyoungsoo Son {Kyoungsoo Son Dblpdcxddje}; Joohyun Kim {Joohyun Kim Dblpdhxgiacyf}; Bongsoon Kang {Bongsoon Kang Dblpjgxfiaf}
+@session Video Coding Optimization: Motion Estimation | Lai Man Po {Lai-Man Po Dblphhxedbh}
+Multi-direction search algorithm for block-based motion estimation | Lai-Man Po {Lai-Man Po Dblphhxedbh}; Ka-Ho Ng {Ka-Ho Ng Dblpjfxehgf}; Ka-Man Wong {Ka-Man Wong Dblphhxeijd}; Kwok-Wai Cheung {Kwok-Wai Cheung Dblpwxwkwcheungyc}
+A low bandwidth integer motion estimation module for MPEG-2 to H.264 transcoding | Xianghui Wei {Xianghui Wei Dblphixhfi}; Wenming Tang {Wenming Tang Dblpcaxbabej}; Guifen Tian {Guifen Tian Dblpegxfhih}; Satoshi Goto {Satoshi Goto Dblphfxfceg}
+Multi-direction search algorithm for block motion estimation in H.264 encoder | Chiung Chun Lin {Chiung Chun Lin Dblpbecxddfc}; Yinyi Lin {Yinyi Lin Dblphbxbfcd}; Hui-Jane Hsieh {Hui-Jane Hsieh Dblpihxiejj}
+Two-step windowing technique for wide range motion estimation | Meng-Chun Lin {Meng-Chun Lin Dblpeexfaih}; Lan-Rong Dung {Lan-Rong Dung Dblpgaxcdgd}
+Stereoscopic video generation from monoscopic compressed moving videos | Hung-Ming Wang {Hung-Ming Wang Dblpigxdabb}; Yan-Hong Chen {Yan-Hong Chen Dblpbcxhggd}; Jar-Ferr Yang {Jar-Ferr Yang Dblpbcxdcj}
+@session Analog Signal Processing Circuits | Yong Ping Xu {Yong Ping Xu Dblpgexcbag}
+A high-performance current-mode precision full-wave rectifier based on BiCMOS-CCCDBAs | Phamorn Silapan {Phamorn Silapan Dblpbecxdffe}; Winai Jaikla {Winai Jaikla Dblpeexbchf}; Montree Siripruchyanun {Montree Siripruchyanun Dblpgjxhfd}
+Current controlled CCTA based- novel grounded capacitance multiplier with temperature compensation | Phamorn Silapan {Phamorn Silapan Dblpbecxdffe}; Chaiya Tanaphatsiri {Chaiya Tanaphatsiri Dblpbecxdcfj}; Montree Siripruchyanun {Montree Siripruchyanun Dblpgjxhfd}
+A current-mode wheatstone bridge employing only single DO-CDTA | Chaiya Tanaphatsiri {Chaiya Tanaphatsiri Dblpbecxdcfj}; Winai Jaikla {Winai Jaikla Dblpeexbchf}; Montree Siripruchyanun {Montree Siripruchyanun Dblpgjxhfd}
+Low voltage, high performance first and third generation current conveyor in 0.18μm CMOS | Chun-Chieh Chen {Chun-Chieh Chen Dblpaixcahg}; Kai-Yao Lin {Kai-Yao Lin Dblpbecxdcfd}; Nan-Ku Lu {Nan-Ku Lu Dblpbddxebda}
+Novel realization of voltage transfer function with fractional characteristics using CFAs | Ankur Verma {Ankur Verma Dblpbecxdege}; Jobin James {Jobin James Dblpbecxddac}
+@session Codes & Finite Field Arithmetic | Jin-Gyun Chung {Jin-Gyun Chung Dblphbxedbf}
+Scalable and parallel codec architectures for the DVB-S2 FEC system | Marco Alexandre Cravo Gomes {Marco Alexandre Cravo Gomes Dblpidxcceg}; Gabriel Falcão Paiva Fernandes {Gabriel Falcão Paiva Fernandes Dblpadxbdff}; Vítor Manuel Mendes da Silva {Vítor Manuel Mendes da Silva Dblpfjxccdg}; Vitor Ferreira {Vitor Ferreira Dblpicxfgbf}; Alexandre Sengo {Alexandre Sengo Dblpafxdgib}; Luís Silva {Luís Silva Dblpcfxgbee}; Nuno Marques {Nuno Marques Dblpihxdfd}; Miguel Falcão {Miguel Falcão Dblpfbxeiea}
+An improved Montgomery inversion algorithm over GF(2m) targeted for low area scalable inverter on FPGA | Mohamed N. Hassan {Mohamed N. Hassan Dblpfhxhcgi}; Mohammed Benaissa {Mohammed Benaissa Dblpjixefcd}
+GF(2m) multiplier using Polynomial Residue Number System | Junfeng Chu {Junfeng Chu Dblpjhxbaejb}; Mohammed Benaissa {Mohammed Benaissa Dblpjixefcd}
+A new decoder for binary quadratic residue code with irreducible generator polynomial | Ming-Haw Jing {Ming-Haw Jing Dblpcbxbeac}; Yaotsu Chang {Yaotsu Chang Dblpbcxfeff}; Jian-Hong Chen {Jian-Hong Chen Dblpggxfeii}; Zih-Heng Chen {Zih-Heng Chen Dblpbjxcehc}; Jia-Hao Chang {Jia-Hao Chang Dblpifxjfbj}
+An 8B/10B encoder with a modified coding table | Yong-Woo Kim {Yong-Woo Kim Dblpjaxihdj}; Jin-Ku Kang {Jin-Ku Kang Dblpjbxfde}
+@session Special Session: Selected Topics in Circuit Design for High-Performance ASIC | Bin Li {Bin Li Dblpijxghgeyh}
+A new BPSK demodulation circuit for command transmission in wireless implantable neural recording system | Zhaohui Wu {Zhaohui Wu Dblpfexgcfcye}; Zhiming Liang {Zhiming Liang Dblpbecxddei}; Bin Li {Bin Li Dblpijxghgeyh}
+Voltage averaging technique for improving the resolution of two-capacitor DAC | Xiaochen Lu {Xiaochen Lu Dblpbecxddgi}; Xueren Zheng {Xueren Zheng Dblpbecxdcef}; Hanhua Liu {Hanhua Liu Dblpbecxdcde}
+Dynamic TDM virtual circuit implementation for NoC | Yu Wang {Yu Wang Dblpwxyuwangc}; Kai Zhou {Kai Zhou Dblpicxbfbc}; Zhonghai Lu {Zhonghai Lu Dblpfhxfbdf}; Huazhong Yang {Huazhong Yang Dblpjexbbci}
+The irradiation effect of DC-DC power converter under X-ray | Yunfei En {Yunfei En Dblpffxifgg}; Yujuan He {Yujuan He Dblphfxifgd}; Hongwei Luo {Hongwei Luo Dblpfcxdgch}; Qian Shi {Qian Shi Dblpefxceai}; Xianjun Kuang {Xianjun Kuang Dblpbecxdfbg}; Zhijian Pan {Zhijian Pan Dblphcxgdj}
+@session CAD for Circuits | Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}
+A minimum-path mapping algorithm for 2D mesh Network on Chip architecture | Fen Ge {Fen Ge Dblpbfixhfga}; Ning Wu {Ning Wu Dblpgaxegh}
+New approaches to interconnect macromodeling with explicit delay extraction | Zhigang Hao {Zhigang Hao Dblpdfxiiie}; Guoyong Shi {Guoyong Shi Dblpfcxeifg}
+A semi-monotonic routing method for fanin type Ball Grid Array packages | Yoichi Tomioka {Yoichi Tomioka Dblpdfxbdej}; Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}
+Arbitrary convex and concave rectilinear block packing based on O-Tree representation | Kunihiro Fujiyioshi {Kunihiro Fujiyioshi Dblpbecxddbe}; Hidehiko Ukibe {Hidehiko Ukibe Dblpbecxdcjf}
+@session Special Session: Advanced Integrated Circuits & Systems for Communication Applications | Yuhua Cheng {Yuhua Cheng Dblpihxdiia}
+Chip to chip communications for terabit transmission rates | Brian Moore {Brian Moore Dblpgixcfyb}; Chris Sellathamby {Chris Sellathamby Dblpcgxfbgg}; Steven Slupsky {Steven Slupsky Dblpbbxhdfh}; Kris Iniewski {Kris Iniewski Dblpixkrzysztofiniewski}
+High-speed mixed-signal SoC design for basestation application | Wenquan Sui {Wenquan Sui Dblpbecxddgg}; Tongyi Li {Tongyi Li Dblpbecxddej}
+High-speed serial interconnect transceiver: Applications and design | Hui Wang {Hui Wang Dblpdjxhcb}; Yuhua Cheng {Yuhua Cheng Dblpihxdiia}
+Accurate Bit-Error-Rate estimation for efficient high speed I/O testing | Dongwoo Hong {Dongwoo Hong Dblpfbxdhie}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}
+@session Multimedia Systems I | King Ngi Ngan {King Ngi Ngan Dblpnxkingngingan}
+Multi-access memory architecture for image applications with multiple interested regions | Jinbo Xu {Jinbo Xu Dblpefxcjcd}; Yong Dou {Yong Dou Dblphgxdaf}; Jie Zhou {Jie Zhou Dblpaaxfabcyh}
+Parallel implementation of morphological processing by arbitrary kernels on Cell/BE with OpenCV interface | Hiroki Sugano {Hiroki Sugano Dblpebxedab}; Ryusuke Miyamoto {Ryusuke Miyamoto Dblpgdxfhia}
+A location map-free visible and reversible watermarking method with authentication ability | Seungwu Han {Seungwu Han Dblpjbxdgfj}; Masaaki Fujiyoshi {Masaaki Fujiyoshi Dblpeexegab}; Hitoshi Kiya {Hitoshi Kiya Dblpbgxfjga}
+Reversibly sharing and hiding secret using expansion strategy | Chang-Chu Chen {Chang-Chu Chen Dblpjjxcbij}; Chin-Chen Chang {Chin-Chen Chang Dblpcxchinchenchang}
+An architecture of photo core transform in HD photo coding system for embedded systems of various bandwidths | Koichi Hattori {Koichi Hattori Dblpjfxhfef}; Hiroshi Tsutsui {Hiroshi Tsutsui Dblpidxbcgj}; Hiroyuki Ochi {Hiroyuki Ochi Dblpbgxdchd}; Yukihiro Nakamura {Yukihiro Nakamura Dblpjfxgddd}
+@session Nonlinear Circuits | Peng Un Mak {Peng Un Mak Dblpfjxgafe}
+On the use of multi-tone for the measurement of noise power ratio distortion in RF circuits | Cheng Huang {Cheng Huang Dblpidxfijiyf}; Meng Zhang {Meng Zhang Dblpaexgjabyba}; Jianhui Wu {Jianhui Wu Dblpfdxgbbiyb}; Shengli Lu {Shengli Lu Dblpeixibcd}; Longxing Shi {Longxing Shi Dblpijxbhaa}
+Harmonic and IMD frequency components affecting nonlinear distortion with feed back in MOSFET amplifiers | Ali Abuelmaatti {Ali Abuelmaatti Dblpgbxbaijb}; Iain Thayne {Iain Thayne Dblphexgghj}; Muhammad Taher Abuelma'atti {Muhammad Taher Abuelma'atti Dblpicxcgii}
+An adaptive scheme for estimating and correcting RF amplifiers' non-linearities | Pedro Fonseca da Mota {Pedro Fonseca da Mota Dblpihxiccb}; José Machado da Silva {José Machado da Silva Dblphexgdhj}; John Long {John Long Dblpfixeicg}
+Linearization of table-based MOSFET Model parameters for nonlinear quantification | Ali Abuelmaatti {Ali Abuelmaatti Dblpgbxbaijb}; Iain Thayne {Iain Thayne Dblphexgghj}; Muhammad Taher Abuelma'atti {Muhammad Taher Abuelma'atti Dblpicxcgii}
+Behavioral modeling for operational amplifier in sigma-delta modulators with Verilog-A | Yi Wang {Yi Wang Dblpbhxccb}; Yikai Wang {Yikai Wang Dblpifxjfff}; Lenian He {Lenian He Dblpbaxficb}
+@session Mixed-Signal Circuits for Communication | Pak Kwong Chan {Pak Kwong Chan Dblpjcxbace}
+Design of analog mixer for RF frontend | Go Ai Mei {Go Ai Mei Dblpbecxdccd}; Sudhanshu Shekhar Jamuar {Sudhanshu Shekhar Jamuar Dblpjfxiief}
+Signal estimation method for folding ADCs in wideband multistandard SWR receivers | Chunming Zhang {Chunming Zhang Dblpbgxfdjf}; Zhibiao Shao {Zhibiao Shao Dblpiexhahf}
+Impact of circuit nonidealities on the implementation of switched-capacitor resonators | Massoud Momeni {Massoud Momeni Dblphgxghdj}; Andre Guntoro {Andre Guntoro Dblpjfxgdjd}; Hans-Peter Keil {Hans-Peter Keil Dblphixhcgh}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Electrical-level synthesis of pipeline ADCs | Jesús Ruiz-Amaya {Jesús Ruiz-Amaya Dblpeexbfff}; Manuel Delgado-Restituto {Manuel Delgado-Restituto Dblphexfiaf}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}
+A ROM-less DDFS using a nonlinear DAC with an error compensation current array | Chua-Chin Wang {Chua-Chin Wang Dblpahxgbb}; Chia-Hao Hsu {Chia-Hao Hsu Dblpfdxibi}; Tuo-Yu Yao {Tuo-Yu Yao Dblpccxjiab}; Jian-Ming Huang {Jian-Ming Huang Dblpcjxfgac}
+@session LDPC Design | Chen-Yi Lee {Chen-Yi Lee Dblpijxbeib}
+Low-complexity shift-LDPC decoder for high-speed communication systems | Chuan Zhang {Chuan Zhang Dblpcdxbhiiyb}; Li Li {Li Li Dblpfdxcbijyd}; Jun Lin {Jun Lin Dblpffxbccgyb}; Zhongfeng Wang {Zhongfeng Wang Dblpghxfacayb}
+Efficient decoder design for high-throughput LDPC decoding | Zhiqiang Cui {Zhiqiang Cui Dblpicxfjd}; Zhongfeng Wang {Zhongfeng Wang Dblpghxfacayb}; Xinmiao Zhang {Xinmiao Zhang Dblpiaxdgfh}; Qingwei Jia {Qingwei Jia Dblpbdexbfge}
+An O(qlogq) log-domain decoder for non-binary LDPC over GF(q) | Chun-Hao Liao {Chun-Hao Liao Dblpcaxcdfe}; Chien-Yi Wang {Chien-Yi Wang Dblpbcxgheb}; Chun-Hao Liu {Chun-Hao Liu Dblpfjxbbafc}; Tzi-Dar Chiueh {Tzi-Dar Chiueh Dblpghxggib}
+Efficient encoding for dual-diagonal structured LDPC codes based on parity bit prediction and correction | Chia-Yu Lin {Chia-Yu Lin Dblpaixdjh}; Chih-Chun Wei {Chih-Chun Wei Dblpfjxjbab}; Mong-Kai Ku {Mong-Kai Ku Dblpiexbcdb}
+An IP generator for quasi-cyclic LDPC convolutional code decoders | Chun-Hao Liao {Chun-Hao Liao Dblpcaxcdfe}; Jun-Wei Lin {Jun-Wei Lin Dblpihxfeae}; Yen-Shuo Chang {Yen-Shuo Chang Dblpafxbahfd}; Ching-Hao Yu {Ching-Hao Yu Dblpbecxdccg}; Chun-Hao Liu {Chun-Hao Liu Dblpfjxbbafc}; Tzi-Dar Chiueh {Tzi-Dar Chiueh Dblpghxggib}
+@session Microprocessor Designs | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+Low power 32-bit UniRISC with Power Block Manager | Yi-Mao Hsiao {Yi-Mao Hsiao Dblpidxifeg}; Te-Jung Lo {Te-Jung Lo Dblpcgxgbba}; Yuan-Sun Chu {Yuan-Sun Chu Dblpbixbai}; Shi-Wu Lo {Shi-Wu Lo Dblpfdxfjeg}
+Design of simple and high speed VLSI core for the protection of mass storages | Ming-Haw Jing {Ming-Haw Jing Dblpcbxbeac}; Zih-Heng Chen {Zih-Heng Chen Dblpbjxcehc}; Jian-Hong Chen {Jian-Hong Chen Dblpggxfeii}; Cheng-Yi Wu {Cheng-Yi Wu Dblpfexbbbac}
+Design and implementation of co-design toolset for tcore processor | Jizeng Wei {Jizeng Wei Dblpefxhhac}; Wei Guo {Wei Guo Dblphbxggabyf}; Jizhou Sun {Jizhou Sun Dblpfgxchg}; Zaifeng Shi {Zaifeng Shi Dblpeexhhac}
+Processor frequency assignment in three-dimensional MPSoCs under thermal constraints by polynomial programming | Guangyao Zhao {Guangyao Zhao Dblpbecxdeeg}; Hing-Kit Kwan {Hing-Kit Kwan Dblpafxfdei}; Chi-Un Lei {Chi-Un Lei Dblpcexeaaj}; Ngai Wong {Ngai Wong Dblpiixdgfg}
+VLSI implementation and optimization design of Reed-Solomon decoder in QAM demodulation chip | Meng Zhang {Meng Zhang Dblpaexgjab}; Xing Gao {Xing Gao Dblpihxeigg}; Zhisheng Dai {Zhisheng Dai Dblpbecxddad}; Tingting Tao {Tingting Tao Dblpbcgxcedi}; Zhongju Yin {Zhongju Yin Dblpbecxdcdb}; Shengli Lu {Shengli Lu Dblpeixibcd}
+@session Physical Design | Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}
+Wire density driven top-down global placement for CMP variation control | Changdao Dong {Changdao Dong Dblpdexbaage}; Qiang Zhou {Qiang Zhou Dblpedxdbicyb}; Yici Cai {Yici Cai Dblpajxchhf}; Xianlong Hong {Xianlong Hong Dblpejxdfeb}
+Minimization of delay insertion in clock period improvement in general-synchronous framework | Yukihide Kohira {Yukihide Kohira Dblpggxhij}; Shuhei Tani {Shuhei Tani Dblpddxhbje}; Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}
+Timing-driven multi-layer Steiner tree construction with obstacle avoidance | Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}; Zhi-Wei Chen {Zhi-Wei Chen Dblpihxfjjc}
+Timing-constrained yield-driven redundant via insertion | Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}; Zhi-Wei Chen {Zhi-Wei Chen Dblpihxfjjc}; Bo-Yi Chiang {Bo-Yi Chiang Dblpdexbidi}; Yu-Min Lee {Yu-Min Lee Dblpdbxcehe}
+Electromigration-aware rectilinear Steiner tree construction for analog circuits | Jin-Tai Yan {Jin-Tai Yan Dblpdixddej}; Zhi-Wei Chen {Zhi-Wei Chen Dblpihxfjjc}
+@session Special Session: High-performance Mixed-signal IC Design for Communication SoC | Joongho Choi {Joongho Choi Dblpehxefi}
+Current-mode gigabit optical receivers in submicron CMOS technologies | Boo-Young Choi {Boo-Young Choi Dblpgcxbfgh}; Jung-Won Han {Jung-Won Han Dblpffxehba}; Jisook Yun {Jisook Yun Dblpcixbacjc}; Mikyung Seo {Mikyung Seo Dblpbhxbacih}; Sung Min Park {Sung Min Park Dblpcixbfhyb}
+A 4GHz direct digital frequency synthesizer utilizing a nonlinear sine-weighted DAC in 90nm CMOS | Hong Chang Yeoh {Hong Chang Yeoh Dblpjgxbahaj}; Kwang-Hyun Baek {Kwang-Hyun Baek Dblpghxcag}
+Current-sensing technique for current-mode DC-DC buck converter with offset-voltage compensation | Jungeui Park {Jungeui Park Dblpbecxdcja}; Jungsoo Choi {Jungsoo Choi Dblpbbjxdjhf}; Wooju Jeong {Wooju Jeong Dblpbecxddhf}; Sangduk Yu {Sangduk Yu Dblpadxgicc}; Kichang Jang {Kichang Jang Dblphexdgic}; Youngchan Choi {Youngchan Choi Dblpbecxdfee}; Joongho Choi {Joongho Choi Dblpehxefi}
+A implementation of fully integrated frequency synthesizer For ISM band transceiver | Younwoong Chung {Younwoong Chung Dblpbecxdcha}; Jinwook Burm {Jinwook Burm Dblpaaxihjb}
+A design of sub-band generator for MB-OFDM UWB application in 0.13 μm RF CMOS process | Joon-Sung Park {Joon-Sung Park Dblpfexihjc}; YoungGun Pu {YoungGun Pu Dblpcgxgieb}; Young-Shin Kim {Young-Shin Kim Dblpeixfjbe}; Chul Nam {Chul Nam Dblpcixgdjd}; Kang-Yoon Lee {Kang-Yoon Lee Dblpjfxeiij}
+@session Nanoelectronics & Gigascale Systems | Volkan Kursun {Volkan Kursun Dblphaxdff}
+Characterization of structures maskless-etched by low-energy FIB | Peerasak Chantngarm {Peerasak Chantngarm Dblpbecxdfbe}
+Asymmetric dual-gate multi-fin keeper bias options and optimization for low power and robust FinFET domino logic | Sherif A. Tawfik {Sherif A. Tawfik Dblpcexfjji}; Volkan Kursun {Volkan Kursun Dblphaxdff}
+An ultrahigh-speed full adder using resonant-tunneling logic gates | Takao Waho {Takao Waho Dblpddxedid}; Hiroki Okuyama {Hiroki Okuyama Dblphexfdfc}; Tomohiko Ebata {Tomohiko Ebata Dblphdxjecj}; Ryousuke Kato {Ryousuke Kato Dblpbecxdffg}
+A novel optical mesh network-on-chip for gigascale systems-on-chip | Huaxi Gu {Huaxi Gu Dblpejxbdgg}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}; Zheng Wang {Zheng Wang Dblpbibxcide}
+A tight-binding model of the benzene-molecular system | Li Na {Li Na Dblpihxifjh}; Cai Min {Cai Min Dblphcxecba}
+@session Advanced Video Compression & Processing Techniques | Nam Ling {Nam Ling Dblpffxdgab}
+A content-aware packets priority ordering and marking scheme for H.264 video over diffserv network | Gang Sun {Gang Sun Dblpbbxdid}; Wei Xing {Wei Xing Dblpcdaxjjgh}; Dongming Lu {Dongming Lu Dblpiaxdbaj}
+Adaptive partition size temporal error concealment for H.264 | Jie Li {Jie Li Dblpbhxchad}; King Ngi Ngan {King Ngi Ngan Dblpnxkingngingan}
+Pooled zero vector coding for enhanced compression of motion vectors | Bongsoo Jung {Bongsoo Jung Dblpgbxfhhe}; Byeungwoo Jeon {Byeungwoo Jeon Dblpggxgaij}
+An adaptive interpolation scheme for inter-layer prediction | You Weiwei {You Weiwei Dblpbecxdcga}; Liang Fan {Liang Fan Dblpdbxggia}; Wang Yuangen {Wang Yuangen Dblpbecxdfch}
+@session VLSI Systems & Applications - I | Wang-Ling Goh {Wang Ling Goh Dblpccxeabi}
+Efficient built-in self-test for video coding cores: A case study on motion estimation computing array | Yu-Sheng Huang {Yu-Sheng Huang Dblpedxehjd}; Chen-Kai Chen {Chen-Kai Chen Dblpbecxdeja}; Chun-Lung Hsu {Chun-Lung Hsu Dblpibxcabh}
+LFSR based hybrid pattern scheme achieving low power dissipation and high fault coverage | Syed Zahidul Islam {Syed Zahidul Islam Dblpchxcbha}; Mohd. Alauddin Mohd. Ali {Mohd. Alauddin Mohd. Ali Dblpfbxceaf}
+SimSoC: A SystemC TLM integrated ISS for full system simulation | Claude Helmstetter {Claude Helmstetter Dblpahxegjg}; Vania Joloboff {Vania Joloboff Dblpcixbjjj}
+A proposed FPGA-based parallel architecture for matrix multiplication | Syed Manzoor Qasim {Syed Manzoor Qasim Dblphaxgghh}; Shuja Ahmad Abbasi {Shuja Ahmad Abbasi Dblpiexcjda}; Bandar Almashary {Bandar Almashary Dblpbecxdfda}
+BIST approach for testing configurable logic and memory resources in FPGAs | Zhiquan Zhang {Zhiquan Zhang Dblpebxcff}; Zhiping Wen {Zhiping Wen Dblpbbxcedc}; Lei Chen {Lei Chen Dblpcxleichenaaba}; Tao Zhou {Tao Zhou Dblpjixeefa}; Fan Zhang {Fan Zhang Dblpcbxdgcg}
+A fully-differential subthreshold SRAM cell with auto-compensation | Mu-Tien Chang {Mu-Tien Chang Dblphdxgjei}; Wei Hwang {Wei Hwang Dblpbfxbjji}
+A technique of automatic monitor generation based on FSM | Duoli Zhang {Duoli Zhang Dblpffxieff}; Yu-Kun Song {Yu-Kun Song Dblpegxfeg}; Gaoming Du {Gaoming Du Dblpjjxiefe}; Yuanjie Zhai {Yuanjie Zhai Dblpbecxddjb}
+Unknown response masking with minimized observable response loss and mask data | Youhua Shi {Youhua Shi Dblpfjxcfh}; Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Masao Yanagisawa {Masao Yanagisawa Dblphhxddjg}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}
+@session VLSI Systems & Applications - II | Wang-Ling Goh {Wang Ling Goh Dblpccxeabi}
+A chaos-based image encryption ASIC using reconfigurable logic | Yiwei Zhang {Yiwei Zhang Dblpigxbgjf}; Zexiang Liu {Zexiang Liu Dblpchxhhhf}; Xinjian Zheng {Xinjian Zheng Dblpcfxfajf}
+Compressor tree based processing element optimization in propagate partial SAD architecture | Yiqing Huang {Yiqing Huang Dblpdjxgfeiyc}; Qin Liu {Qin Liu Dblpagxcbcdyc}; Takeshi Ikenaga {Takeshi Ikenaga Dblpbaxbff}
+An asynchronous fixed-coefficient FIR filter implemented with flexible a-Si TFT technology | Jiun-Ying Bai {Jiun-Ying Bai Dblpbecxdcid}; Han-Ru Chen {Han-Ru Chen Dblpgdxcdjh}; Shao-Yi Chien {Shao-Yi Chien Dblpjjxehhd}
+Fast sweeping methods for checking passivity of descriptor systems | Yansong Liu {Yansong Liu Dblpjixibi}; Ngai Wong {Ngai Wong Dblpiixdgfg}
+A new modulo-N based digital clock synthesizer with an adjustable duty-cycle | Chen-Feng Chen {Chen-Feng Chen Dblpdbxbaefc}; Jiun-Jia Huang {Jiun-Jia Huang Dblpbecxdefg}; Yawgeng A. Chau {Yawgeng A. Chau Dblpjexbaab}
+Implementation of reconfigurable SHA-2 hardware core | Todor Mladenov {Todor Mladenov Dblpghxjedb}; Saeid Nooshabadi {Saeid Nooshabadi Dblphbxfib}
+High throughput 32-bit AES implementation in FPGA | Chi-Jeng Chang {Chi-Jeng Chang Dblpcgxfdb}; Chi-Wu Huang {Chi-Wu Huang Dblphjxdgcb}; Kuo-Huang Chang {Kuo-Huang Chang Dblpdjxjiac}; Yi-Cheng Chen {Yi-Cheng Chen Dblpfexgbge}; Chung-Cheng Hsieh {Chung-Cheng Hsieh Dblpjjxiacb}
+A novel dynamic reconfigurable VLSI architecture for H.264 transforms | Wei Cao {Wei Cao Dblpfexgcgfyc}; Hui Hou {Hui Hou Dblpiixhfga}; Jinmei Lai {Jinmei Lai Dblpfaxcibdyb}; Jiarong Tong {Jiarong Tong Dblpjixfacg}; Hao Min {Hao Min Dblpjdxcadj}
+@session Visual Signal Processing and Communications | Wang-Ling Goh {Wang Ling Goh Dblpccxeabi}
+Efficient content based image retrieval through sector histogram | Nguyen Huu Quynh {Nguyen Huu Quynh Dblpbcxdija}; Ngo Quoc Tao {Ngo Quoc Tao Dblpibxbeidyb}; Ngo Truong Giang {Ngo Truong Giang Dblpbaxebac}
+Construction of short-length LDPC codes with low error floor | Xia Zheng {Xia Zheng Dblpcaxfag}; Francis Chung-Ming Lau {Francis Chung-Ming Lau Dblplxfrancischungminglau}; Chi Kong Tse {Chi Kong Tse Dblptxcktse}; Yejun He {Yejun He Dblpagxigi}
+3D map building based on projection of virtual height line | Huahua Chen {Huahua Chen Dblpdbxcbae}; Minhui Dong {Minhui Dong Dblpbecxdeed}
+@session Special Session: Robotic Control Circuits & Systems - II | Wang-Ling Goh {Wang Ling Goh Dblpccxeabi}
+A survey on the structures of current mobile humanoid robots | Jingguo Wang {Jingguo Wang Dblpagxfjbh}; Yangmin Li {Yangmin Li Dblpbcxjee}
+A general model of a kind of parallel manipulator for active control based on KANE's dynamics | Yuan Yun {Yuan Yun Dblpddxgdhg}; Yangmin Li {Yangmin Li Dblpbcxjee}
+Sliding mode control for trajectory tracking on mobile manipulators | Weimin Ge {Weimin Ge Dblpedxgcg}; Duofang Ye {Duofang Ye Dblpbecxdcea}; Wenping Jiang {Wenping Jiang Dblpdfxjfj}; Xiaojie Sun {Xiaojie Sun Dblpcjxifj}
+@session Special Session: Power Quality - III | Qi-Rong Jiang; Xiang-Ning Xiao {Xiangning Xiao Dblpbdexffjj}
+Sufficient conditions and error analysis on radial equivalent circuit of multi-winding isolating transformers used in power electronic devices | Yongqiang Zhu {Yongqiang Zhu Dblphixebi}; MinXiao Han {MinXiao Han Dblpbecxddgb}; Zhongdong Yin {Zhongdong Yin Dblpcbxjfed}
+A novel approach to eliminate zero-sequence harmonics current | Qipeng Song {Qipeng Song Dblpbecxdecd}; Zhongdong Yin {Zhongdong Yin Dblpcbxjfed}; Chengxi Dai {Chengxi Dai Dblpbecxdeig}; Changyin Zhang {Changyin Zhang Dblpbecxdcgc}; Weidong Shang {Weidong Shang Dblpbecxdceg}; Zhonghua Huang {Zhonghua Huang Dblphhxcfdj}
+Lessening zero sequence effects in dynamic voltage restorers | Zhi Zhang {Zhi Zhang Dblpdgxffje}; Zhongdong Yin {Zhongdong Yin Dblpcbxjfed}; Changyin Zhang {Changyin Zhang Dblpbecxdcgc}; Weidong Shang {Weidong Shang Dblpbecxdceg}; Zhonghua Huang {Zhonghua Huang Dblphhxcfdj}
+@session Integrated Power Electronics - II | Wing-Hung Ki {Wing-Hung Ki Dblpeaxei}
+Controlled slew rate enhancement circuit for error amplifier in high frequency DC-DC converters | Chunming Zhang {Chunming Zhang Dblpbgxfdjf}; Zhibiao Shao {Zhibiao Shao Dblpiexhahf}
+Clock control strategy of four-phase Dickson charge pump for power efficiency improvement | Kai Yu {Kai Yu Dblpbjhxbdccyi}; Xuecheng Zou {Xuecheng Zou Dblpjaxdfja}; Dongsheng Liu {Dongsheng Liu Dblpahxgddhyb}; Guoyi Yu {Guoyi Yu Dblpchxieeg}; Jianming Lei {Jianming Lei Dblphbxbaefg}; Yue Chen {Yue Chen Dblphjxfibf}
+Analysis of coupled inductors for low-ripple fast-response buck converter | Santhos Ario Wibowo {Santhos Ario Wibowo Dblphcxhbjg}; Ting Zhang {Ting Zhang Dblpagxfjbj}; Masashi Kono {Masashi Kono Dblpcaxhbji}; Tetsuya Taura {Tetsuya Taura Dblphaxhbji}; Yasunori Kobori {Yasunori Kobori Dblpgcxhbjf}; Haruo Kobayashi {Haruo Kobayashi Dblpfdxghjeyb}
+Integrated controller for a 100 MHz DC-DC switching converter | Yang Lu {Yang Lu Dblpbgxgdbh}; Sindhu Suresh {Sindhu Suresh Dblpbcfxiabb}; Dariusz Czarkowski {Dariusz Czarkowski Dblpdgxfjag}
+Comprehensive power analysis and efficiency optimum design for step-up DC-DC converters | Xin Liu {Xin Liu Dblphgxbica}; Feng Lu {Feng Lu Dblpjhxgeid}; Dong Qiao {Dong Qiao Dblpbecxdcch}; Shuxu Guo {Shuxu Guo Dblpjexgbhj}; Yuchun Chang {Yuchun Chang Dblphjxbacif}
+Design method for monolithic DC-DC converters based on the losses optimization of the power stage | Vítor Costa {Vítor Costa Dblpfhxbfbeyb}; Pedro M. Santos {Pedro M. Santos Dblpegxbbdai}; Beatriz Vieira Borges {Beatriz Vieira Borges Dblpbcfxgjha}
+Design of a green mode PWM control IC | Hung-Da Hsu {Hung-Da Hsu Dblpbecxdeef}; Tsorng-Juu Liang {Tsorng-Juu Liang Dblpjdxjech}; Bin-Da Liu {Bin-Da Liu Dblpfhxgbbj}; Kai-Hui Chen {Kai-Hui Chen Dblpjdxjedc}
+@session Power System & Power Electronics Circuits | Ning-Yi Dai {NingYi Dai Dblpbfgxjbgj}
+SDPQ classification based on maximum similarity principle of S-transform MTFM | Xianyong Xiao {Xianyong Xiao Dblphcxfah}; Wan Li {Wan Li Dblpdixfieg}; Honggeng Yang {Honggeng Yang Dblpagxcjfa}
+Design of a 10 kVA HTS transformer prototype | Jianxun Jin {Jianxun Jin Dblpbecxdedg}; Xiaoyuan Chen {Xiaoyuan Chen Dblpdbxecdg}
+HTS DC power transmission analysis | Jianxun Jin {Jianxun Jin Dblpbecxdedg}; Huang Qi {Huang Qi Dblphexhheb}
+HTS inductive magnetic energy storage with power control technology | Jianxun Jin {Jianxun Jin Dblpbecxdedg}; Xiaoyuan Chen {Xiaoyuan Chen Dblpdbxecdg}
+Decentralized coordinated robust adaptive control for AC/DC interconnected power systems based on WAMS | Xingyuan Li {Xingyuan Li Dblpfbxgiaa}; Quan Yan {Quan Yan Dblpbecxddae}; Yuying Hu {Yuying Hu Dblpbecxdfbb}
+Visualization tool for transient stability monitoring of bulk power systems based on DSR | Yuan Zeng {Yuan Zeng Dblpbcaxgjea}; Wei Wei {Wei Wei Dblpcexebaf}; Jinli Zhao {Jinli Zhao Dblpajxbacbg}; Hongjie Jia {Hongjie Jia Dblpbcexidhh}

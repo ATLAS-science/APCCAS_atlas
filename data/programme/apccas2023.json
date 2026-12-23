@@ -1,0 +1,477 @@
+{
+ "year": 2023,
+ "source": "https://www.proceedings.com/74574.html",
+ "read": "2026-12-23",
+ "note": "the contents pages of the proceedings: numbered sessions without names or chairs",
+ "sessions": [
+  {
+   "title": "Session 1A",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Double Cross-Coupled Delay Cell for High-Frequency Differential Ring VCOs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 17 GHz Output PLL-Based Frequency Doubler with -60dBc Fundamental Spur",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Settling Time Reduction in a Phase-Locked Loop using Pre-emphasis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 1-6 GHz, Sub-mW Self-Aligned Quadrature Phase Clock Generator in 1.2 V, 65 nm CMOS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy Efficient DSHE based Analogue Multiply Accumulate Computing Crossbar Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigation of Voltage Fault Injection Attacks on NN Inference Utilizing NVM Based Weight Storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Bio-Inspired CMOS Circuit for the Excitation and Inhibition of Neuronal Oscillators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1C",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA Implementation of Inversion in Galois Field Over GF(2m) with FLT and ITA Using Quad Blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA Based Accelerator of the Bi-Directional Wavefront Algorithm for Pairwise Sequence Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ternary Systolic Array Architecture for Matrix Multiplication in CNFET-Memristor Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 1-kb Sub-1 fJ/b Per Access CAM Design Using 40-nm CMOS Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "True Random Number Generator Implemented in ReRAM Crossbar Based on Static Stochasticity of ReRAMs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Digital to Pulse Converter for Analog in Memory Compute Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bit-Flip Attack Detection for Secure Sparse Matrix Computations on FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Passive RF Resonant Receiver with Voltage Gain for Wireless Power Transfer System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "tinyRadar for Gesture Recognition: A Low-power System for Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Novel Label Flipping Dataset Poisoning Attack Against ML-Based HT Detection Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LOKI: A Secure FPGA Prototyping of IoT IP with Lightweight Logic Locking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power Efficient Hardware Fingerprint: Exploiting Process-Variations in A Quasi-Planar 14nm FinFET",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4C",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power-Efficient Approximate Multipliers Leveraging Hybrid CMOS-Memristor Paradigm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ABB Assisted Area Efficient Vernier Delay Line Time-to-Digital Converter for Low Voltage Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Standard Cell Design Methodology by Exploiting Body Biasing and Poly Biasing in FDSOI for NTV Regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning Based Prefetch-Control Mechanism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Comparative Analysis of SPAD Models for Low-Light Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation and Comparative Analysis of Flexible Micro-Heater Circuits for Lab-on-a-chip Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-Impedance 3-MOSFET Pseudo-Resistor for Instrumentation Amplifiers of Biomedical Sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Learning Based Portable Respiratory Sound Classification System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5C",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Self-Biased Subthreshold CMOS Voltage Reference with Temperature Compensation Circuit for IoT Self-Powered Sensor Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 197 dBc/Hz FoMT 24.8-28.97 GHz Class-F VCO Using Single-Turn Multi-Tap Inductor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Switched-RC N-path filters with Finite Switch Resistance and Switched $G_{m}-C$ filters using the Adjoint Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Loss, Compact Wideband True-Time-Delay Line for Sub-6GHz Applications Using N - Path Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modified Gm-Free Assisted Opamp Technique in Continuous Time Delta Sigma Modulators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low Precision Floating Point Spectral Feature Extraction Engine for Closed-Loop Neuromodulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise Efficient Three-Channel Amplifier for MEMS Cantilever Readout",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sensor Node with Position Validation towards Camptocormia Measurement at Home",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of FFT Using Low-Precision Floating Point for Rapid High Precision MEMS Readouts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient CORDIC Architectures for FFT Based All Digital Resonator Frequency Estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Novel Low-Power Shift-Register Controller for Digital Low-Dropout Regulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 95-nA Quiescent-Current Fast-Transient Output-Capacitor-Less LDO with Enhanced Load Regulation for IoT Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Architecture with Nullified Parasitic Capacitance for Accurate FuSa Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sub-nanosecond Delay High Voltage Level Shifter in 0.18μm HV-CMOS Technology for Cryo-Cooler Electronics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Transient-Enhanced Capacitor-Less LDO With 30-MHz Bandwidth and High Slew Rate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large Network of Wide- Range Analog Voltage Observers for Debug & Testability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Dilution of a Fluid from its Related Arbitrary Stock Solutions using MEDA Biochips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An 8-Channel TDM Spectral Feature Extraction for Neuromodulation SoC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7C",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "V2Va: An Efficient Verilog-to-Verilog-A Translator for Accelerated Mixed-Signal Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Node Level Algorithm Diversity for Distributed Compressed Sensing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architectural Exploration of Heterogeneous FPGAs for Performance Enhancement of ML Benchmarks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiplexer & Memory Efficient Bit-Reversal Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A1RL: Approximate 1-Row-LUT-Based Low-Power Signed Multipliers for DSP and Machine Learning Applications on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Double Gate JLT Based New TIGFET for Dynamic C2MOS Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modelling the Effect of Output-Dependent Integrator Gain on the Unadjusted Error of Inverter Based 1stOrder $\\Sigma\\Delta$ ADC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.6V 10-bit 20kHz Capacitor Splitting Bypass Window SAR ADC for Biomedical Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programmable Binary Weighted Time-Domain Vector Matrix Multiplier for In-Memory Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "2-Level Miller Detection-Based High Side Gate Driver Design for Power MOSFETs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 2.6-GHz I/O Buffer for DDR4 & DDR5 SDRAMs in 16-nm FinFET CMOS Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Precision Open-Loop Time Amplifier Using Current Regulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Robust Overdesign Prevention Circuit Technique Under Widely Varying Ambient Conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Radial Basis Function Based Surrogate-Assisted Metaheuristic Approach for Variability Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Edge FPN Reduction in CMOS Image Sensor Using CNN with Attention Mechanism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CAWPR: Contention Aware Write Preemptive Management Policy for Hybrid Last Level Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harnessing Hybrid Clock Tree Topology to Boost PPA in Highly Utilized Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Cryogenic Voltage Regulator with Integrated Voltage Reference in 22 nm FDSOI Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Throughput Hardware Acceleration for Image Generation using HLS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Intelligent CMOS Image Sensor System Using Edge Information for Image Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ECG Artifacts Suppression Using the NLSRA-Based Cascaded Fixed Point Interference Canceller",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A MATE-GDBF Algorithm for Irregular Punctured LDPC Codes and Its Decoder Implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy Harvester Powered Fully Digital ECG Front End Acquisition with Integrated TDC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NDIE: A Near DRAM Inference Engine Exploiting DIMM's Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "All Digital Minimum Energy Point Detection for Ultra Low Power CMOS Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Hardware Design of Parameterized Posit Multiplier and Posit Adder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Zero-Phase Digital Filter Using Recurrent Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Characterization of Quantum Cellular Automata (QCA) Based Optimized Circuits for Emerging Technologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a Wideband 8-20 GHz Receiver Front-End with Reduced Local Oscillator Phase-Error in 4-Path Mixer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mismatch Tolerant Negative Conductance Load Tuning for High Gain OTAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On a Piecewise Linear Function Approximation for Quantum Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.9V Current-Mode Bandgap Reference with Wideband PSRR Better than 70dB from -40°C to 75°C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Innovative Write Circuitry for Enhancing a 3nm L1 Cache Performance Across Wide DVFS Range",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

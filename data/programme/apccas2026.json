@@ -1,0 +1,2486 @@
+{
+ "year": 2026,
+ "source": "https://epapers2.org/apccas2026/ESR/session_index.php and https://apccas2026.org/",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Satellite workshop RF Frontiers: Design Innovations for Emerging Applications and Future Technologies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Reflectionless Filtering Circuits for Power-Efficient RF Front-End Chains",
+     "authors": [
+      "Li Yang"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "When PMIC Meets RFIC: Power Management for Next-Generation RF Systems",
+     "authors": [
+      "Ke-Horng Chen {Ke-Horng Chen Dblpaaxfjai}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "From First Principles to Artificial Intelligence: Advancing RF and Millimetre-Wave Integrated Circuit Design",
+     "authors": [
+      "Xi Zhu {Xi Zhu Dblpbfxgihhyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "AI-Assisted Design of RF and Millimetre-Wave Passive Circuits",
+     "authors": [
+      "Tianqi Chen"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bridging the Gap Between Design and Simulation of Analog/RF ICs: The ACM Model",
+     "authors": [
+      "Deni Germano Alves Neto {Deni Germano Alves Neto Dblpdagxjfib}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Network Quantization for Efficient AI Systems: Algorithm-Hardware Co-design",
+     "authors": [
+      "Heming Sun {Heming Sun Dblpbbjxabjb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Low-Power Frequency Reference: Architectures, Design, and Stability Trends",
+     "authors": [
+      "Ka-Meng Lei {Ka-Meng Lei Dblpbfixjbce}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Towards Batteryless IoTs: Power Management Interface Circuits for Kinetic Energy Harvesting",
+     "authors": [
+      "Madhav Pathak {Madhav Pathak Dblpcifxgffb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Architecting Low-Power PLLs: Multi-Loop Strategies for IoT and Automotive Applications",
+     "authors": [
+      "Yann Deval {Yann Deval Dblpadxfhah}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Return-on-Investment Battery Charger Converters in Energy Harvesting: Circuit Theories and Practical Designs",
+     "authors": [
+      "Toru Tanzawa {Toru Tanzawa Dblpchxfeie}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: From Hopfield Networks to Fully Coupled Ising Machine LSIs: Optimization Computation Architectures for the Edge AI Era",
+     "authors": [
+      "Takayuki Kawahara {Takayuki Kawahara Dblpegxebae}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Energy-Efficient and Trustworthy CMOS Image Sensing SoCs Based on Sensor-AI and Sensor-PUF Co-Designed Architectures",
+     "authors": [
+      "Xiaojin Zhao {Xiaojin Zhao Dblpgbxjedc}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Towards AI and Next-Generation Computing through Quantum Computers: A Circuits and Systems Perspective",
+     "authors": [
+      "Takefumi Miyoshi {Takefumi Miyoshi Dblpbcxdije}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Brainmorphic Computing and Hardware 1",
+   "chairs": [
+    "Yoshihiko Horio {Yoshihiko Horio Dblpicxbgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward Next Generation Brain-Style AI Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Embodied Vision: Linking Dynamic Encoding, Structural Verification, and Physical Implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slow Electronics Evolution for Brainmorphic Computing: Leaky-Integrating Strontium Titanate FETs and Reservoir Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analog CMOS Implementations of Hardware Neurons for Slow Electronics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In-Memory Computing with Volatile Proton Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Latency AER Communication Module for Scalable Analog CMOS Spiking Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sports CAS",
+   "chairs": [
+    "Kohei Miyase {Kohei Miyase Dblpcfxdghf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Development of a Low-Cost Multi-Camera System for Automated Video Stitching in Long Jump Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework of Dynamic Viewpoint Optimization for Automated Sports Broadcasting Using AI-Based Player Motion Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Baseball Bat Swing Phase Detection by Using Acceleration Sensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Relation between Mental Characteristics and Performance with Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Cost Framework for Longitudinal Athlete Monitoring Using Questionnaire-Based Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Medical-Engineering Collaboration for Chronic Pain Management Using Medical Fitness and Virtual Reality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bio-GeronCAS",
+   "chairs": [
+    "Nur Ahmadi {Nur Ahmadi Dblpbhhxfbhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Network-on-Chip Semantic Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Cognitive Frailty Detection on STM32 Using Self-Attention CNNS: INT4 Versus INT8 TensorFlow Lite Micro Deployment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unified Systolic Array for GAN-Based EEG Artifact Removal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Channel Amplifier for EEG Signal Acquisition Using GLayout Automation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power Hardware Accelerator for Recurrent Spiking Neural Network-Based Brain-Machine Interface Decoding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Nonlinear CAS - Oscillators, Amplifiers and Emerging Techniques",
+   "chairs": [
+    "Kuduck Kwon {Kuduck Kwon Dblpifxbacje}",
+    "Chi-Tsun Cheng {Chi-Tsun Cheng Dblpecxgbei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effect of a Clean Reference Source on Phase Noise in Mutual Inductance-Coupled Multiphase CMOS LC Oscillators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An X-Band GaN MMIC Doherty Power Amplifier with Injection-Free Active Harmonic Load Modulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "De Bruijn Transform: A Randomized Orthogonal Transform Based on Hadamard Matrices and Its Application to Image Steganography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HRCG: A ReRAM-Based Conjugate Gradient Solver Through Hybrid Analog Coarse and Digital Refinement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simple Memristor Compact Model Modified to Capture the Synaptic Behaviour and an Energy Efficient Pulsing Scheme for SNN Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Leakage-Inductance Transformer Realization Via Negative Inductance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analog Signal Processing 1",
+   "chairs": [
+    "Xiuqin Wei {Xiuqin Wei Dblpfhxjedc}",
+    "Hiroki Sato {Hiroki Sato Dblphhxbhayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 44-GHz Logarithmic Power Detector with 62 dB Dynamic Range and −56 dBm Sensitivity in 130-nm SiGe BiCMOS Using Open-Source EDA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 32-kHz Periodically Calibrated Real-Time Clock Generator with an Embedded Temperature Sensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An 86 dB-SNDR 125 kHz-BW Noise-Shaping SAR ADC in 90-nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 13-bit 5-MS/s SAR ADC Utilizing Dual-Mode Linearity-Improvement Schemes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Standard-Cell-Based Comparator With DAC-Assisted Offset Cancellation Operating Down to 0.25 V for Energy Harvesting Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PMOS-Based Power-Rail ESD Clamp Circuit with Low Standby Leakage and High False-Trigger Immunity During Fast Power-On Operation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerators for VLSI Systems",
+   "chairs": [
+    "Yuan-Hao Huang {Yuan-Hao Huang Dblpgjxfijg}",
+    "Shanq-Jang Ruan {Shanq-Jang Ruan Dblpggxjcg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Evaluation of FPGA Accelerated Simulated Quantum Annealing for Large-Scale AGV Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Stack Access Locality in RISC-V-Based Gpgpu Via Lsu-Side Address Remapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SRP-SBA: A Specialized Register-Based Pipelined Hardware Accelerator for Batched Scaled Bundle Adjustment on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Throughput FPGA Based DoA Estimation Using GCC-PHAT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Compact and Scalable Divergence-Handling Unit for FPGA-Based SIMT Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ViM-Unity: A Unified Datapath Accelerator for Efficient Vision Mamba",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brainmorphic Computing and Hardware 2",
+   "chairs": [
+    "Takeaki Yajima {Takeaki Yajima Dblpdchxhcea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prototype Hardware Emulator for Spiking Neural Networks with Spatiotemporal Learning Rule",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Introduction to Recent Progress of Material Physical Reservoir Devices for Highly Efficiency AI Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thin Film Devices for Neuromorphic Computing - An FeFET-Capacitor Structure and Its Application to Spiking Neuromorphic Systems -",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memristor Deposited Using Mist-CVD for Neuromorphic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Representation Learning in CNNs: Insights From Label Granularity and Adaptive Activations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometric Conditions for Island Class Structures in Dimension-Deficient Deep Classifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Underwater CAS",
+   "chairs": [
+    "Tian Song {Tian Song Dblpegxffayf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spiking Neural Network-Based Underwater Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "White-Balance-Driven Weighted Fusion for Pseudo Ground Truth Underwater Image Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Variance-Reduced Monte Carlo Model Incorporating Oceanic Turbulence for Underwater Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymmetric Knowledge Distillation for Real-Time Robust Underwater Depth Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Preprocessing Framework for Quantitative Prediction of Copper Content in Aquatic Products",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Physics Stepwise Restoration for Underwater Image Enhancement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wearable Healthcare Devices",
+   "chairs": [
+    "Minkyu Je {Minkyu Je Dblpfdxdbab}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Key Challenges and Opportunities in Wearable Healthcare Devices",
+     "authors": [
+      "Minkyu Je {Minkyu Je Dblpfdxdbab}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Wireless Low-Impedance EEG Monitoring System Using Temperature-Responsive Polymer-Coated Hair-Bypassing Microneedle Electrodes",
+     "authors": [
+      "Youngjun Oh",
+      "Jae-Woong Jeong"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "An Embedded EEG-BCI Robotic System for Stroke Rehabilitation: Efficiency of Riemannian Geometry-Based EEG Decoding",
+     "authors": [
+      "Jongrak Kim",
+      "Seong Hyeon Jo",
+      "Hyung-Soon Park {Hyung-Soon Park Dblpeaxgfdi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Multimodal Biopotential and Bio-Impedance Sensing ICs for Wearable Devices",
+     "authors": [
+      "Yoontae Jung {Yoontae Jung Dblpccexbegb}",
+      "Ji-Hoon Suh {Ji-Hoon Suh Dblpcbfxgbfa}",
+      "Minkyu Je {Minkyu Je Dblpfdxdbab}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "A soft, Light-Weight Multimodal Chest Patch for Wireless Cardiopulmonary Monitoring",
+     "authors": [
+      "Minh Trang Nguyen",
+      "Jae-Woong Jeong"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Development of a Lightweight Ankle-Foot Orthosis for Initial Swing Phase Assistance in Stroke Patients",
+     "authors": [
+      "Dahyun Koh {Dahyun Koh Dblpedexhdcg}",
+      "Seong Jun Park",
+      "Cheol Hoon Park {Cheol Hoon Park Dblpbjxeiij}",
+      "Hyung-Soon Park {Hyung-Soon Park Dblpeaxgfdi}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Project for Establishing Next-Generation X-nics Semiconductor Innovation Hub & Agile-X Chip Design Contest",
+   "chairs": [
+    "Hideharu Amano {Hideharu Amano Dblpfjxbffi}",
+    "Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Agile-X: Agile Chip Design and Fabrication Platform",
+     "authors": [
+      "Makoto Ikeda {Makoto Ikeda Dblpcjxbffc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Integrated Green-Nix",
+     "authors": [
+      "Hitoshi Wakabayashi {Hitoshi Wakabayashi Dblpbejxfbda}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Innovative Spintronics X Semiconductor Research Hub",
+     "authors": [
+      "Tetsuo Endoh {Tetsuo Endoh Dblpcixfaff}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "paper",
+     "title": "A Large-Scale AI-FPGA Hackathon with AWS F2 Instances",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Agile-X Chip Design Contest Overview",
+     "authors": [
+      "Hideharu Amano {Hideharu Amano Dblpfjxbffi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Agile-X Chip Design Contest Winner Presentation",
+     "authors": [
+      "Hideharu Amano {Hideharu Amano Dblpfjxbffi}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Analog Signal Processing 2",
+   "chairs": [
+    "Nobukazu Takai {Nobukazu Takai Dblpfexdefh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Passive Photodiode Array Readout Circuit with Adaptive Charge Stabilization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 12-bit Column-Parallel Two-Step TDC-Assisted SAR ADC with Foreground Calibration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 72 dB DR Dual Capacitor Programmable Gain TIA with $20.47 \\text{nA}_{\\text{rms}}$ IRN for dToF LiDAR AFE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.3-V Three-Stage CMOS OTA with Enhanced Stability Using Feedforward Body-Driven Nested Miller Compensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 2.7-μW 1.2-V Rail-To-Rail Class-AB Buffer for Large-Signal Linearity Improvement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Bit-Weight Capacitor Mismatch Calibration Strategy for High Resolution SAR ADC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Purpose Circuits and Its Applications",
+   "chairs": [
+    "Shinichi Nishizawa {Shinichi Nishizawa Dblpgixjgbb}",
+    "Nur Ahmadi {Nur Ahmadi Dblpbhhxfbhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware-Efficient Round-Based AES via Composite-Field Circuit-Architecture Co-Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing RV32/RV64 Trade-offs for FreeRTOS Latency on 8-Stage RISC-V Soft Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Objective Stage-Wise Quantization Optimization for 1024-Point Radix-2 2 SDF FFT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully Parallel Stochastic 3D Ising Machine with Level-Wise Bitstream Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cellular Nanoscale Networks and Memristor Array Computing (poster session)",
+   "chairs": [
+    "Kyeong-Sik Min {Kyeong-Sik Min Dblpejxcfjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Variation-Resilient Triple-Cell Readout Scheme with Address-Aware Parasitic Matching for Large-Scale RRAM Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fully Memristive Spiking Neural Network with Forward-Forward Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems for Communications 2 (poster session)",
+   "chairs": [
+    "Jongsun Park {Jongsun Park Dblpdgxgeacyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Approximate Radix-4 Booth Multiplication for Time-Interleaved ADC-Based FFE Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.9-3.6 Gb/s PVT Insensitive and Adaptive Loop Bandwidth CDR with 100 kHz ±10% SSC Modulation Depth and Ground Bounce Tolerant for Intra-Panel Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Detection Scheme and Implementation for FQSM MIMO Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Sub-nW On-Chip Thick-Oxide CMOS Oscillator Featuring Duty Cycle Control for Energy-Efficient Ultra-Low-Power Clock Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-Oriented CGLA Mapping of a Memory-Polynomial Digital Predistortion Kernel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolving Spatial Blindness: A 50 Neural Network Architecture Benchmark for Inductor EM Surrogates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Jitter All-Digital DLL with Multi-Level Bang-Bang Phase Detector for Fast Lock Acquisition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MLP-Based Channel Equalization on FPGA Using Floating-Point Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 24-Gb/s Single-Reference PAM-3 Receiver Using NMOS-Enhanced TIA-Based Level Shifting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine-Learning Circuits and Systems 1 (poster session)",
+   "chairs": [
+    "Kohei Miyase {Kohei Miyase Dblpcfxdghf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Importance-Aware Mixed-Precision Transformer ACcelerator Integrated with Token Pruning Scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Layer-Selective ECC Allocation for BF16 KV Cache Reliability in LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Deadline-Driven CNN Accelerator Based on Residual Quantization and Dynamic Skipping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "F-SHARP: FSRCNN-Oriented Sparse and Hardware-Aware Resource-Optimized Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning Agent with a Gated-Memory Unit for Efficient One-Shot NAS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Practical Intelligent CPU Cooling: Simulation-Driven Adaptive Fan Control with State-Machine Regularized Online RL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An 8-Core RISC-V Neural Network Accelerator with Programmable Mixed-Precision ISAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource-Efficient GAN-Based Generator for Voice Conversion Using Batch Normalization Folding and Serialized MACs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SpikingGAN: A Spiking Implementation of Generative Adversarial Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multimedia Systems and Applications (poster session)",
+   "chairs": [
+    "Jongsun Park {Jongsun Park Dblpdgxgeacyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Warden: Region-Aware Watermarking for Robust Traceability and Anti-Fine-Tuning Defense",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Age-Invariant Face Recognition Based on Hybrid Local–Global Modeling With 3D Attention",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Nonlinear CAS - Emerging Circuit Techniques and Applications (poster session)",
+   "chairs": [
+    "Kuduck Kwon {Kuduck Kwon Dblpifxbacje}",
+    "Chi-Tsun Cheng {Chi-Tsun Cheng Dblpecxgbei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-Voltage Low-Power High-Accuracy CMOS Analog Hyperbolic Tangent Function Synthesizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Robust Image Encoding Based on a Novel 4D Multi-Scroll Chaotic System with DS-CDMA Technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Evaluation of High-Frequency Power Supply for Dielectric Barrier Discharge Using Load-Independent Class-E Inverter",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Advanced Sensing Technologies and Applications (poster session)",
+   "chairs": [
+    "Junichiro Kadomoto {Junichiro Kadomoto Dblpbgaxbggf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dual-Purpose Spinning Current Circuit for Simultaneous Offset Cancellation and EMI Attack Detection in Hall-Effect Current Sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heat-Transfer-Based Temperature Correction Model for Small Sensor Nodes in Smart Museum",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Low-Power, High-Resolution, and High-Speed Dynamic Vision Sensor for Event Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Vision-Based Artificial Intelligence of Things With Gesture Recognition for Smoke-Free Worship",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Metadata-Guided Direct Sparse LiDAR Streaming Architecture for Profile-Adaptive CPU-Accelerator Co-Designed ACC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brainmorphic Computing and Hardware 3",
+   "chairs": [
+    "Yoshihiko Horio {Yoshihiko Horio Dblpicxbgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward Real-Time Adaptive Predictive Control for Robots Using a Biologically Realistic Cerebellar Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slow Current Contributions to Long-Lasting Spontaneous Burst Activity in Spiking Neural Network Model of Cultured Neuronal Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Method for Estimating Causal Relationships from Time Series Using Reservoir Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hallucination-Like Responses During Silent Input in an Integrated Model of Spiking Neurons and Predictive Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reservoir Computing Utilizing Edge Dynamics in Coupled Chaotic Circuits Containing Memristors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Neuromodulation in Modular Echo State Networks via Activity-Dependent Gain Control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Technology for Digital Circuit Techniques",
+   "chairs": [
+    "Youngmin Kim {Youngmin Kim Dblpgbxjgaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Compact 1.2 V Low-Voltage Oxide TFT-Based D-FF on Flexible Substrate",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Readout Circuits, Computing Systems, and Computing Platforms in Artificial Intelligence Robotics",
+   "chairs": [
+    "Shuenn-Yuh Lee {Shuenn-Yuh Lee Dblpjcxgadd}",
+    "Lih-Yih Chiou {Lih-Yih Chiou Dblpeaxfhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Fully Integrated High-Dynamic-Range CMOS Hall Sensor Readout System for Robotic Motion Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I-Whisper: Integer-Only Quantization for Whisper Inference and Deployment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Neural Processing Unit for CNN and Transformer Workloads with a Microsoft Floating Point-Based Compute Core",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified CPU-NPU Co-Designed Architecture for Lightweight Transformer Models on Edge Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 2T-2M STT-MRAM CIM Architecture with Selectable Half-Unit Repair and Time-Domain Quantization for CNNs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization Algorithms in Nonlinear Dynamical Systems",
+   "chairs": [
+    "Hidehiro Nakano {Hidehiro Nakano Dblpfjxgegj}",
+    "Haruna Matsushita {Haruna Matsushita Dblpbexgicg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effects of Swarm Size, Evaluation Budget, and Problem Dimensionality on Parameter Sensitivity in Nonlinear Map Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimation of Unstable Periodic Points in Unknown Chaotic Dynamical Systems Using Optimization Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing Bifurcation Diagrams Incorporating Unstable Periodic Points in One-Dimensional Maps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Parameter Control in GPSA Based on Nonlinear Mapping of Particle Fitness: A Preliminary Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Circuit Comparison of Stochastic PSO and Deterministic OSNN Across Floating-Point Formats",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biomedical and Life Science Circuits and Systems 1",
+   "chairs": [
+    "Patrick Fath {Patrick Fath Dblpcjfxhihc}",
+    "Shigeru Yamashita {Shigeru Yamashita Dblpiexihi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prediction of Optimal Exercise Intensity from Blood Pressure Measurement Device Data During Warm-Up Exercise",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-Efficient Lightweight CNN for Breast Cancer Classification Using Ultrasound Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An On-Chip Streaming Fixed-Point Vision Processing Pipeline for Epiretinal Prostheses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Calibration-Assisted Area-Efficient 12-Bit Biphasic Current Stimulator IC for Scalable Multi-Channel Neural Interfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Design Automation and Solvers",
+   "chairs": [
+    "Chung-An Shen {Chung-An Shen Dblpafxidaj}",
+    "Lan-Da Van {Lan-Da Van Dblpjgxhaea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parameterized MAC IP Generator for Extremely Low-Precision Floating-Point Arithmetic on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SpiceModelIR: Cross-Simulator SPICE Translation via Semantic IR and Intelligent Parameter Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 22nm 32Mb Embedded High Speed STT-MRAM Macro with Soft-Error-Resilient Configuration Bits for Automotive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Region-Adaptive Approximate DCT Architecture for Low-Power Image Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient MIC(0)-PCG Solver for Variational Retinex Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Space Exploration of Hardware-Accelerated ISO/IEC Standard Chaskey-12 Lightweight MAC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agile-X Chip Design Contest (poster session)",
+   "chairs": [
+    "Hideharu Amano {Hideharu Amano Dblpfjxbffi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Open-Source Hand-Drawn Design of a 4-Bit Ripple-Carry Adder Using AX180 Minimal Fab",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 6-Bit Hyperdimensional Computing Coprocessor on Agile-1L Gate Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of LED Display Controller with Dynamic PWM and Scroll Control for Agile-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GrayscaleConversion and Binarization Conversion for Agile-X",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Secure Commit Firewall for Firmware Update on the Agile-X Gate Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Agile-X Silicon Test Chip for Investigating Single-Event Under Ion Irradiation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a Binary Neural Network Template-Matching Classifier for Agile-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Int2FP: A Bidirectional 8-Bit INT/FP Converter with SoC Integration and Verification via Chisel and Chipyard",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analog Signal Processing 3 (poster session)",
+   "chairs": [
+    "Hirokazu Yoshizawa {Hirokazu Yoshizawa Dblpicxggfb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance-Driven Multi-Objective Evolutionary Optimization of CMOS OTA Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Replica-Based Systematic Design Method for Bias Voltage and CMFB Circuit for Fully Differential Folded Cascode Op-Amps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fractional-Order Capacitor Values in Single-Ended and Fully-Differential Filters Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of an 8-bit Mixed-Signal Conversion Interface for Modular SoC Platforms in the Sky 130 Open-Source CMOS Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 5-GHz Fractional Output Divider with a Segmented-TDC-Based DTC Background Calibration Achieving −245.5-dB Worst-Case Jitter FoM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 191.9-Dbc/Hz FoM Wideband Class-F VCO with Head-Tail 2Nd-Harmonic Shaping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Ripple Charge Pump with Pump Current Modulation for Rail-to-Rail Amplifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine-Learning Circuits and Systems 2 (poster session)",
+   "chairs": [
+    "Hasitha Muthumala Waidyasooriya {Hasitha Muthumala Waidyasooriya Dblpfjxcdaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SP-Ring and TP-Ring: Two Novel Parallelism Strategies for Chiplet-Based LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Based Deep Neural Network Accelerator with Bit-Level Sparsity Using Radix-4 Booth Encoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-Driven 3D-DRAM Near-Memory Acceleration for Edge LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disease Prediction Using Sum-of-Products Expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STAMP: A Spatial-Temporal Adaptive Mixed-Precision Systolic Array for GEMM Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Delayed-Rounding Carry-Save FMAC for High-Frequency MXFP8 Block Dot Products",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SymCIM: A Distribution-Aware CIM Macro for Event-Driven CNN Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unified CNN–MVM Compute-in-Memory Block Using a Systolic C-2C Ladder Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analog-Digital Hybrid Compute-in-Memory Macro Based on Dual-Mode SOT-MRAM Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "VLSI Systems and Applications 1 (poster session)",
+   "chairs": [
+    "Chung-An Shen {Chung-An Shen Dblpafxidaj}",
+    "Chris Gwo Giun Lee {Gwo Giun Lee Dblpdhxbhjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-Complexity Tensor Train Decomposition Using Lanczos-Based Adapted SVD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fixed-Topology Graph Convolution for Efficient GDBN Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-Oriented Architecture for the DC Block in DCVC-RT with Dyadic Scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FORGE: A Fabric-Oriented Reviewable Generation Environment for Auditable LLM-Aided SoC Integration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Throughput ASCON Architecture with Time-Division I/O for Concurrent AEAD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified NTT/INTT Accelerator Utilizing an MDC-Based Memory Block for ML-KEM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CRP Extraction Methods for an Arbiter PUF Embedded in a Delay Testable Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Instruction Packing with Dedicated Opcode and Operand Register Files for Low-Power Instruction Fetch",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "AgriFood",
+   "chairs": [
+    "Samsuzana Abd Aziz {Samsuzana Abd Aziz Dblpbiaxghde}",
+    "Hazreen Haizi Harith {Hazreen H. Harith Dblpdbgxcbbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IoT-Enabled Electronic Systems in Agrifood: Design and Field Challenges in Aquaculture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interpretable Quantitative Motion Descriptors for White-Leg Shrimp Behaviour Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Decision Support System to Mitigate Climate Change for Adaptive Aquaculture Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Technology for Analog Circuit Techniques",
+   "chairs": [
+    "Yong Sin Kim {Yong Sin Kim Dblpccxccge}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Advanced AI Technologies for Medical Imaging and Healthcare Applications",
+   "chairs": [
+    "Yuichi Tanji {Yuichi Tanji Dblpbixccbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SCINTILLA-SNN: A Spiking Multi-Scale Selective Aggregation Network for Perineural Invasion Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explainable Machine Learning Classification of Chronic Primary and Chronic Secondary Pain Under ICD-11",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Seed Generation for Graph Cut-Based Tongue Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CT Reconstruction via CNN Denoising and Model Order Reduction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recent Advances in VLSI Design Automation Across the Design Stack",
+   "chairs": [
+    "Yasuhiro Takashima {Yasuhiro Takashima Dblpbdxchhf}",
+    "Yoichi Tomioka {Yoichi Tomioka Dblpdfxbdej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Radiation-Induced Soft Error Detection Using Internal Signal Correlation in Neural Network Ensemble Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Open-Source Implementation of Cell Library Characterizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Layer-Indexed ILP Formulation for the Set-Pair Routing Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gap-Channel Routing for Cost-Effective Chip Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mask Optimization for Lithography Using Mathematical Programming and Ising-Model Formulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biomedical and Life Science Circuits and Systems 2",
+   "chairs": [
+    "Laxmeesha Somappa {Laxmeesha Somappa Dblpcfhxigaa}",
+    "Mohammad Wajid"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Miniaturized AC-Coupled Instrumentation Amplifier with Positive-Feedback Gain Boosting for High-Density Neural Interfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.4 V Fully Differential Gain-Boosted OTA for High- $Q$ Ultra-Low Voltage $G_{m}-\\mathrm{C}$ Biquad Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trading Dynamic Range for Power and Area in a True DC-Coupled $\\Delta \\Sigma$ Biopotential Input Stage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 4 Channel, 2nd Order Noise Shaping SAR ADC with Partial Pre-charging Input Impedance Boosting and Mismatch Error Shaping for Bio-signals Acquisition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "1.8V LDO with 71.713 mV Dropout and 0.336 µ A Quiescent Current for Implantable Pacemaker SoC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Neural Systems and Applications",
+   "chairs": [
+    "Jimmy Kun-Chih Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf}",
+    "Heming Sun {Heming Sun Dblpbbjxabjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Precision Stochastic Computing-Based Spiking Neural Networks via Bit-Reversal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Compact Digital Compute-In-Memory Macro Based on Ferroelectric 8T Non-Volatile SRAM for Normally-Off Edge Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordinate-Based CNN-GRU Model for Efficient and High-Accuracy Sign Language Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transistor-Level Design and SPICE Validation of an Analog Spiking Neural Network in 28 nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SANA: A Temporal Sparsity-Aware Neuromorphic Accelerator for Inference with Adaptive Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Complex Networks and Networked Systems: Theory and Applications",
+   "chairs": [
+    "Chi-Tsun Cheng {Chi-Tsun Cheng Dblpecxgbei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synchronization Phenomena in Nonlinear Circuits with Inter-Circuit Structural and Coupling Changes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complex-Pole Dynamics in Transformer Value Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigation of Frequency Components of Mixed-Mode Oscillations in Coupled Bonhoeffer-Van der Pol Oscillators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Influential Nodes Under Weighted Diffusion Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ant Colony Optimization via Simulated Annealing for UAV Path Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Research on EV Charging Station Selection Based on DDQN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Business Process Configurations as Complex Networks: a SysML v2-Based Framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Information Security",
+   "chairs": [
+    "Yi Wang",
+    "Akashdeep Saha {Akashdeep Saha Dblpcejxafhi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Robust GNNs for Hardware Security: A Survey on Adversarial Attacks and Explainability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LPRT: Logic-Preserving Robustness Training for GNN-Based Netlist Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CAN-Based Continuous Driver Identification with Lightweight Temporal Modeling and Rolling Voting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PUF-Based Structural Weight Encryption and Runtime Locking for Edge-CNN IP Protection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logic Locking Through the Lens of Obfuscation: A Survey",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASCON-KECCAK AEAD: High-Security Authenticated Encryption on FPGA and ASIC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protected but Not Anonymous: Semantic Exposure in Hardware IP Protection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Advanced Circuits and Systems Design for Next Generation Wireless Communications",
+   "chairs": [
+    "Chung-Tse Michael Wu {Chung-Tse Michael Wu Dblpbjixfggg}",
+    "Donald Y. C. Lie {Donald Y. C. Lie Dblpidxfeij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design of Intelligent Control Circuits for Multi-Agent RL-Based Reconfigurable Intelligent Surfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "240-GHz Sub-THz Direct-Conversion Fundamental Mixer-Last I/Q Transmitter in 40-nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A D-Band Power Amplifier by Adopting $G_{\\max}$-Core Technique in 40-nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 4-Way Symmetrically Combined W-Band PA Designed Using 40-nm GaN-on-SiC HEMTs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct Digital RF Transceiver Technologies and their Applications in 6G Era",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Binary Time-Modulated Phased Array for Secure Next-Generation Wireless Communications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low Latency 91.02 Gb/s oFEC Decoder for LEO Satellite Communications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Trustworthy and Energy-Efficient AI Hardware: Cross-Layer Design from Circuits to Systems",
+   "chairs": [
+    "Aman Sinha {Aman Sinha Dblpccxdgagyi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Effect of Multivalued Masks in Dynamic Memristor Reservoir Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STIB-BN: A Temporal In-Place Accumulation Architecture for Efficient tdBN Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Sparse Event-Driven Processor for Synaptic Delay-Based Spiking Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-Training Quantization for Improving Adversarial Robustness of Vision Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-Band Resilient PLL-Based Clock Generator with State-Aware Debounce Control and DAC-Assisted Biasing for Trustworthy AI Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Charge-Sharing-Based Ternary 17T1C SRAM for Energy-Efficient CIM Realization with MAC Operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DEC-INV: A Decomposition-Aware Approximate MAC Architecture for Timing-Resilient and Energy-Efficient CNN Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Memory Acceleration of Molecular Docking via Cross-Layer Co-Design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Next Generation Circuits & Systems: Redesigning Engineering Education in the Age of AI",
+   "chairs": [
+    "Chinmay Chakraborty {Chinmay Chakraborty Dblphbxhech}",
+    "Ljiljana Trajkovic {Ljiljana Trajković Dblpdcxchgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Future AI in Circuits and Systems Engineering Education",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overview of a New Course on Generative Artificial Intelligence with Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating Artificial Intelligence into Circuits and Systems Engineering Education: Challenges and Opportunities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Importance and Challenges in Teaching Random Variables with Examples of Correlation and Independence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Much Ado About RC: A Humble Circuit at the Nexus of Modern AI and Engineering Education",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Redesigning Communication Systems Education for AI-Native 6G Engineers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Evaluation Function for Estimating the Lover-Level of Male and Female Characters in Shojo Manga Using Generative AI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems for Communications 1",
+   "chairs": [
+    "Junghwan Han {Junghwan Han Dblpbbxdide}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dual-Band Standing Wave Oscillator with MOSFET Switch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Single-Ended PAM-4 Transmitter with DC/AC-Decoupled Data Bus Inversion for Next-Generation HBM Interfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 2 × 16Gb/s Single-Ended Encoder-Based Crosstalk Cancellation Transceiver With Mismatch Optimized AFE in 28-nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Analytical and Circuit Design Study of Mixer Nonlinearity and PLL Phase Noise Effects on Out-of-Band Emissions in Direct-Conversion Transmitters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frequency Detection Method with Binary-Search Acquisition for Wide-Range Referenceless CDR",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Highly Linear Inductor-Less Wideband Single-to-Differential LNTA in $22-\\text{nm}$ FDSOI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 20-Gb/s 0.45-pJ/b Receiver with Timing-Relaxed DFE and DC-Gain-Preserving Inverter-Based CTLE for High-Speed Memory Interfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power Sub-Harmonic Mixer-First Receiver Using Capacitive Stacking and Cascaded Windmill-Divider LO Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Jinwook Burm {Jinwook Burm Dblpaaxihjb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Future of Integrated Circuit Architectures",
+     "authors": [
+      "Maciej J. Ogorzalek {Maciej Ogorzalek Dblpcaxgeed}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "Robert Chen-Hao Chang {Robert Chen-Hao Chang Dblpaaxihij}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Co-Optimizing Advanced Logic & Packaging: Driving the Next Era of AI Infrastructure",
+     "authors": [
+      "Takuya Yasui {Takuya Yasui Dblpbaxcbb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems for Visible Light, Optical Wireless, and Underwater Optical Wireless Communications 1",
+   "chairs": [
+    "Shintaro Arai {Shintaro Arai Dblpbbxgghe}",
+    "Byung Wook Kim {Byung Wook Kim Dblpajxfggh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-Driven Design of a Layered Optical Antenna for Broadband Optical Wireless Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transmitter Detection and Tracking Using X-Crossing for Rolling Shutter Optical Camera Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spatial Modulation Using Two Coprime Integers for Optical Camera Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A LiDAR-Based Integrated Sensing and Communication Method Using DPSK",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two-Dimensional Performance Analysis and Power Allocation for Multi-LED Rotating Light-Trail ISC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Complex Neural Dynamics across Neuroscience Models and Hardware 1",
+   "chairs": [
+    "Kenta Shimba {Kenta Shimba Dblpbhbxjica}",
+    "Yoko Uwate {Yoko Uwate Dblpcaxfhga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Dimensionality Analysis on Dendritic Representation of a Hippocampal Pyramidal Cell Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bifurcation Analysis of a Piecewise-Constant Neuron Model and its Firing Characteristics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hardware-Based Gene Regulatory Network Simulator Using Ergodic Sequential Logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recurrence Plots of Developmental Neural Dynamics in iPS Cell-Derived Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy-Efficient and Reliable Circuits and Systems for AI and Secure Computing 1",
+   "chairs": [
+    "Hanho Lee {Hanho Lee Dblpcgxfdj}",
+    "Young-Woo Lee {Young-woo Lee Dblpihxjag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Efficient Unified Hardware Architecture for FALCON PQC Signature Verification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Floating-Inverter-Amplifier-based Switched-Capacitor LDO with Dynamic Gate Control for Fast Load-Transient Response",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise-Aware Optimization for Low-Quantum-Cost and Error-Resilient Quantum Arithmetic Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Lightweight Fault-Tolerant Spiking-Register Architecture for Reliable SNN Accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compute-In-Sensor & Memory, Edge AI Applications",
+   "chairs": [
+    "Pei-Yun Tsai {Pei-Yun Tsai Dblpjaxhecdyb}",
+    "Chung-Tse Michael Wu {Chung-Tse Michael Wu Dblpbjixfggg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Real-Time Computational CMOS Image Sensor with Time-Stretched Single-Slope ADC and Multiply-Accumulate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive SAR ADC Resolution Control for RRAM-based Compute-in-Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NUWA: Reconfigurable Near-Memory Computing Accelerator with Adaptive Hierarchical Pipeline Architecture for Energy-Efficient Lightweight CNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Expert IC Defect Classification With Uncertainty-Aware Decision Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight and Multi-Scale Dilated CNN with Z-Score LMS Preprocessing for Wearable Heart Rate Monitoring",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multimedia and Visual Signal Processing",
+   "chairs": [
+    "Youngjoo Lee {Youngjoo Lee Dblpcexdeggyc}",
+    "Heming Sun {Heming Sun Dblpbbjxabjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Selective Infrastructure Intervention for Occluded Permissive Left Turns at Signalized Intersections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recognition Accuracy Analysis for Japanese Emotional Speech",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Rate Control for Neural Video Coding via Dual-State Recursive Least Squares",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learned Video Compression with Temporal Buffer Recompression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient 8-Bit SRAM Computing-in-Memory Macro for Edge Image Linear Transformations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Sessions Poster",
+   "chairs": [
+    "Hiroo Sekiya {Hiroo Sekiya Dblpifxfec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ProsMAE: Multi-Source MAE Pretraining for ISUP Grade Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Order-Aware 2.5D Multiple Instance Learning for Preoperative MRI-Based Perineural Invasion Risk Assessment in Intrahepatic Cholangiocarcinoma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-Performance Bootstrap-Assisted Regenerative Inverter Using Flexible Oxide TFTs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.4-0.6V Fully Synthesizable NAND/INV-Based Analog LDO for Ultra-Low Power IoT Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power, Biorealistic Memristor-Based Neuron for Neuromorphic Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.35V, 1.33nW Fully Synthesizable NAND-Based Analog CCII − for Ultra-Low Power IoT Interfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Live Demos",
+   "chairs": [
+    "Ittetsu Taniguchi {Ittetsu Taniguchi Dblpjaxjgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Live Demonstration: Prototype Evaluation System for CAM-Based Massive-Parallel SIMD Matrix Core",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live Demonstration: Animal Ear-Like Hazardous Sound Detection Device",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live Demonstration: Spy-Photo Prevention System Using High-Frequency Sound Beacon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live Demonstration: Neuromorphic Tri-Axial Sensor (NTAS)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live Demonstration: Real-Time Audio Decomposition with the NASIC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biomedical and Life Science Circuits and Systems 3 (poster session)",
+   "chairs": [
+    "Ming-Dou Ker {Ming-Dou Ker Dblpgexgdaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dental Implant Detection Using Ternary Spiking Neural Network with FPGA Hardware Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.192-μW 12-Bit Residual-Calibrated SAR ADC for Neural Recording in 180-nm CMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power PPG Readout IC with Fast DC Cancellation Using DLDO-Based Photodiode Biasing for Scalable Multi-Channel Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fractional-Order Cole-Cole Parameters Extraction Using Only Two Dominant Frequencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-Channel Reconfigurable Charge-Pump Bipolar Pulser Architecture for Ultrasound Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implantable Wirelessly-Powered Biphasic Current Stimulator with Real-Time Power Detection for Neuro-Modulation Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Real-Time Closed-Loop Neuromodulation Architecture with Adaptive Burst Detection and Pulse-Synchronous Updating",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "VLSI Systems and Applications 2 (poster session)",
+   "chairs": [
+    "Shinichi Nishizawa {Shinichi Nishizawa Dblpgixjgbb}",
+    "Nur Ahmadi {Nur Ahmadi Dblpbhhxfbhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable Multi-FPGA Architecture for Large-Scale Multi-Robot Path Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient FP8 CORDIC-Based Hyperbolic Tangent Implementation with Convergence Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Overhead PC-Based Cache Bypass Predictor for Edge AI RISC-V SoCs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAGE-16: A 16-DSP Reconfigurable Fabric for Edge Vision and Attitude Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Co-Designed MPU and Arbiter for Hardware Security in Multi-Core RISC-V",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An HBM-Compatible High-Speed 3D-Stacked FeRam Featuring Hierarchical Array Topology and Fatigue-Tolerant Asynchronous Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delay-Driven GNR Routing Tree with CNT-Vias for Nano-Scale Interconnects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing the Maximum Congestion of Vertical Channels in Gap Channels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems Education and Outreach (poster session)",
+   "chairs": [
+    "Akira Tsuchiya {Akira Tsuchiya Dblpgcxcjii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CEC: The Circuit Education Cloud Based on Server-Multi-FPGA Platform with AI Engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective Learning Approaches for VLSI Design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization-Driven Architecture Design (poster session)",
+   "chairs": [
+    "Akira Tsuchiya {Akira Tsuchiya Dblpgcxcjii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse Digital Lowpass Differentiator Design via QUBO and Quantum Annealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Quantum Swap Test Method for Implementing Digital FIR Filter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Group-Generate Carry-Bypass Adder: A Physically Scalable and Efficient Topology for Ultra-Wide Datapaths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully Multiplierless $\\Sigma \\Delta$ Decimation Filter with Optimized Tail-End Compensation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power and Energy Circuits and Systems 2 (poster session)",
+   "chairs": [
+    "Mahfuzul Islam {Islam A. K. M. Mahfuzul Dblpbcdxigda}",
+    "Po-Hung Chen {Po-Hung Chen Dblpddxechd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Drain-Dependence-Assisted Single-Branch Subthreshold Voltage Reference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Modeling Platform for Fully Synthesizable Digital LDO with Calibrated Low-Offset Comparator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Digital Buck Converter with Online Two-Step Compensator Auto-Tuning Mechanism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Backpropagation-Based PDN Optimization for Maximizing Voltage Margin",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems for Visible Light, Optical Wireless, and Underwater Optical Wireless Communications 2",
+   "chairs": [
+    "Masayuki Kinoshita {Masayuki Kinoshita Dblpafxbbccb}",
+    "Zhengqiang Tang {Zhengqiang Tang Dblpceexhggi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Block Vector Directional Modulation Scheme for Overlay Image Sensor Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparative Analysis of Image Watermarking Under Partial Observation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Camera Selection for V2X-VLC: Rolling Shutter, High-Speed, and Event Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study on Performance of a Visible Light Communication System with Information Embedded in the Frequency Domain of Videos",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Complex Neural Dynamics across Neuroscience Models and Hardware 2",
+   "chairs": [
+    "Tadashi Tsubone {Tadashi Tsubone Dblpgbxbibd}",
+    "Yoko Uwate {Yoko Uwate Dblpcaxfhga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Frequency Oscillations Cooccur in Carbachol-Induced $\\beta$ Oscillations in Rat Hippocampal Slices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hardware-Efficient Ergodic Sequential Logic Central Pattern Generator for Multi-Legged Robot Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-Efficient Wireless Functional Electrical Stimulation Device Based on Ergodic Sequential Logic Biomimetics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy-Efficient and Reliable Circuits and Systems for AI and Secure Computing 2",
+   "chairs": [
+    "Hiroo Sekiya {Hiroo Sekiya Dblpifxfec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Area-Efficient Reliable 14T Hybrid Full Adder Design for In-Memory Computing Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reliable SRAM-Based Multi-Bit Multiplier Compute-in-Memory Macro for AI Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power Scalable Digital Compute-in-Memory SRAM Architecture for AI Edge Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "AI Reliability, Security and Lightweight Edge AI",
+   "chairs": [
+    "Yuichiro Shibata {Yuichiro Shibata Dblphgxjja}",
+    "Chia-Hsiang Yang {Chia-Hsiang Yang Dblpjixgffc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Fault Detection Method for Neural Networks Using Spatio-Temporal Feature Correlation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Backdoor Attack on GNN-Based Hardware Trojan Detectors Under Continual Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Configurable Open-Source FHRR Hardware Accelerator on a RISC-V Core for Embedded Hyperdimensional Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse-SNN: Runtime Sparse-Skipping for Energy-Efficient RISC-V SNN Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully Asynchronous Algorithm–Hardware Co-Design Methodology for Quantized Spiking Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensory Circuits and Systems",
+   "chairs": [
+    "Junichiro Kadomoto {Junichiro Kadomoto Dblpbgaxbggf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low-Power Impulse-Based Radar at UWB Frequencies for in Cabin Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A PWM Pixel with in-Pixel Time Domain Correlated Double Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Introducing the Neuromorphic Tri-Axial Sensor (NTAS)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NASIC: An AER Binaural 64-Channel Neuromorphic Auditory Sensor ASIC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Next-Generation High-Frequency Circuits and Systems for AI-Enabled Energy Conversion, Transmission, and Harvesting",
+   "chairs": [
+    "Wenqi Zhu {Wenqi Zhu Dblpjbxcfcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design of Broadband Class-E Inverter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GaN-BDS-Enabled Talkative Class-E Inverter without Additional Switches or Resonant Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Numerical Investigation of Output Networks for Class-E Inverters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Practical Design Method for Class-E 2 DC-DC Converters Considering Non-Ideal Component Characteristics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Resource-Balanced Hybrid ANN-KAN Based Digital Predistorter for Green Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Green Radio Frequency–Free-Space Optics Subsystem Design Considerations for Energy-Aware 5G/6G Satellite-Cellular-Wi-Fi Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Architectures for Efficient and Trustworthy Edge Computing",
+   "chairs": [
+    "Jimmy Kun-Chih Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf}",
+    "Andy Yu-Guang Chen {Yu-Guang Chen Dblpffxddce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward an Optimized FPGA-Implemented SOP System for High-Throughput Pattern Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Based Multi-Sensor Processing System for Edge Robot Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Deterministic Replay with Minimal Trace Encoding on RISC-V",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Aware Column-Like Placement for Enhancing Machine Learning Resistance of Arbiter PUFs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stealthy Aging Trojans in Delay-Locked Circuits via Path Delay Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Latency and Energy-Efficient Spiking Transformers via Time-to-First-Spike Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable-Precision Systolic Array Architecture for Efficient Convolution Acceleration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Signal Processing and Hardware Architectures",
+   "chairs": [
+    "Chris Gwo Giun Lee {Gwo Giun Lee Dblpdhxbhjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Correlation-Robust Stochastic Computing Implementation of the LMS Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Complexity 2D Frequency-Domain Wiener Equalizer for OTFS Receivers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Single-Trace Power Side-Channel Attacks on Embedded Compressed Sensing-Based Encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Accelerator for Sparse Neural Networks Using Bitmap-Based Memory Reorganization and SIMD Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Embedded Real-Time Respiratory Rate Estimation Using 77 GHz FMCW Radar on a Zynq-7000 SoC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Circuits and Systems for GenAI and LLM",
+   "chairs": [
+    "Tian-Sheuan Chang {Tian-Sheuan Chang Dblpeaxgiei}",
+    "Kenshu Seto {Kenshu Seto Dblpbixddhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hierarchical Sparsity-Aware Mixed-Precision Architecture for Visual Autoregressive Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient Approximate Logarithmic Floating-Point Multiplier with Piecewise Correction for Variational Autoencoders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Respec: Retrieval-Guided Speculative Decoding for Long-Context LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Architecture for Layer Normalization and Adamw Optimization in Transformer Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploitation of Approximation and Sparsity for LoRA Fine-Tuning on Edge Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DDPA: Dynamic-Dimensional Piecewise Approximation for Unified Activation Function Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Dual-Mode State Space Model Accelerator for Efficient Edge Inference of Mamba-2",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power and Energy Circuits and Systems 1",
+   "chairs": [
+    "Mahfuzul Islam {Islam A. K. M. Mahfuzul Dblpbcdxigda}",
+    "Po-Hung Chen {Po-Hung Chen Dblpddxechd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 4-Phase 1/15X VCR Switched-Capacitor DC-DC Converter with Four Flying-Capacitors Achieving 3W Output Power for IoT Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Design and Implementation of Cascoded Dual-Half-Bridge Resonant Converter with GaN E-HEMT for High Input Voltage High Frequency Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Gate Driver for Current Imbalance Mitigation and Power Consumption Reduction in Parallel-Connected SiC MOSFETs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Single-Stage High-Voltage on-Chip Piezoelectric Energy Harvesting Circuit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resonant Gate Driver with Optimal Charge Recycling for Power MOSFET",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxfjai": "00/5908",
+  "Dblpbfxgihhyb": "15/6877-1",
+  "Dblpdagxjfib": "306/9581",
+  "Dblpbbjxabjb": "119/0191",
+  "Dblpbfixjbce": "158/9124",
+  "Dblpcifxgffb": "285/6551",
+  "Dblpadxfhah": "03/5707",
+  "Dblpchxfeie": "27/5484",
+  "Dblpegxebae": "46/4104",
+  "Dblpgbxjedc": "61/9432",
+  "Dblpdcxbicayb": "32/1820-1",
+  "Dblpbcxdije": "12/3894",
+  "Dblpicxbgc": "82/162",
+  "Dblpcfxdghf": "25/3675",
+  "Dblpbhhxfbhd": "177/5173",
+  "Dblpifxbacje": "85/10294",
+  "Dblpecxgbei": "42/6148",
+  "Dblpfhxjedc": "57/9432",
+  "Dblphhxbhayd": "77/170-3",
+  "Dblpgjxfijg": "69/5896",
+  "Dblpggxjcg": "66/926",
+  "Dblpdchxhcea": "327/7240",
+  "Dblpegxffayf": "46/550-5",
+  "Dblpfdxdbab": "53/3101",
+  "Dblpeaxgfdi": "40/6538",
+  "Dblpccexbegb": "224/1461",
+  "Dblpcbfxgbfa": "215/6150",
+  "Dblpedexhdcg": "434/7326",
+  "Dblpbjxeiij": "19/4889",
+  "Dblpfjxbffi": "59/1558",
+  "Dblpcjxbffc": "29/1552",
+  "Dblpbejxfbda": "149/5130",
+  "Dblpcixfaff": "28/5055",
+  "Dblpfexdefh": "54/3457",
+  "Dblpgixjgbb": "68/9611",
+  "Dblpejxcfjj": "49/2599",
+  "Dblpdgxgeacyb": "36/6402-1",
+  "Dblpbgaxbggf": "160/1665",
+  "Dblpgbxjgaf": "61/9605",
+  "Dblpjcxgadd": "92/6033",
+  "Dblpeaxfhf": "40/575",
+  "Dblpfjxgegj": "59/6469",
+  "Dblpbexgicg": "14/6826",
+  "Dblpcjfxhihc": "295/7872",
+  "Dblpiexihi": "84/878",
+  "Dblpafxidaj": "05/8309",
+  "Dblpjgxhaea": "96/7040",
+  "Dblpicxggfb": "82/6651",
+  "Dblpfjxcdaj": "59/2309",
+  "Dblpdhxbhjc": "37/1792",
+  "Dblpbiaxghde": "180/6734",
+  "Dblpdbgxcbbh": "316/2117",
+  "Dblpccxccge": "22/2264",
+  "Dblpbixccbh": "18/2217",
+  "Dblpbdxchhf": "13/2775",
+  "Dblpdfxbdej": "35/1349",
+  "Dblpcfhxigaa": "257/8600",
+  "Dblpbgxhfjf": "16/7595",
+  "Dblpcejxafhi": "249/0578",
+  "Dblpbjixfggg": "198/5666",
+  "Dblpidxfeij": "83/5489",
+  "Dblpccxdgagyi": "22/3606-8",
+  "Dblphbxhech": "71/7427",
+  "Dblpdcxchgg": "32/2766",
+  "Dblpbbxdide": "11/3834",
+  "Dblpaaxihjb": "00/8791",
+  "Dblpcaxgeed": "20/6443",
+  "Dblpaaxihij": "00/8789",
+  "Dblpbaxcbb": "10/211",
+  "Dblpbbxgghe": "11/6674",
+  "Dblpajxfggh": "09/5667",
+  "Dblpbhbxjica": "171/9820",
+  "Dblpcaxfhga": "20/5760",
+  "Dblpcgxfdj": "26/539",
+  "Dblpihxjag": "87/906",
+  "Dblpjaxhecdyb": "90/7423-1",
+  "Dblpcexdeggyc": "24/3466-2",
+  "Dblpifxfec": "85/542",
+  "Dblpjaxjgb": "90/961",
+  "Dblpgexgdaj": "64/6309",
+  "Dblpgcxcjii": "62/2988",
+  "Dblpbcdxigda": "123/8630",
+  "Dblpddxechd": "33/4273",
+  "Dblpafxbbccb": "05/11221",
+  "Dblpceexhggi": "244/7668",
+  "Dblpgbxbibd": "61/1813",
+  "Dblphgxjja": "76/990",
+  "Dblpjixgffc": "98/6552",
+  "Dblpjbxcfcd": "91/2523",
+  "Dblpffxddce": "55/3324",
+  "Dblpeaxgiei": "40/6848",
+  "Dblpbixddhj": "18/3379"
+ }
+}

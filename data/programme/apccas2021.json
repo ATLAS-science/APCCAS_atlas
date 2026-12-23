@@ -1,0 +1,705 @@
+{
+ "year": 2021,
+ "source": "the programme book of APCCAS 2021 (attend.ieee.org/apccas-2021) and https://www.proceedings.com/62383.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorial: Dye Sensitized Solar Cell",
+   "chairs": [
+    "Mohd Amrallah Mustafa {Mohd Amrallah Mustafa Dblpbegxbefj}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Dye Sensitized Solar Cell",
+     "authors": [
+      "Suhaidi Shafie {Suhaidi Shafie Dblpjaxbaiic}",
+      "Mohd Amrallah Mustafa {Mohd Amrallah Mustafa Dblpbegxbefj}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial: Ultra-Low-Power and agile IC design: towards battery-less and low-cost distributed sensing",
+   "chairs": [
+    "Nasri Sulaiman {Nasri Sulaiman Dblpfcxfiab}",
+    "Kyung Ki Kim {Kyung Ki Kim Dblpcixbiff}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Ultra-Low-Power and agile IC design: towards battery-less and low-cost distributed sensing",
+     "authors": [
+      "Orazio Aiello {Orazio Aiello Dblpbcixbabb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial: Radio over IP Embedded System",
+   "chairs": [
+    "Tong Boon Tang {Tong Boon Tang Dblpghxbega}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Radio over IP Embedded System",
+     "authors": [
+      "Wira Firdaus Haji Yaakob"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial: CMOS Device Modeling",
+   "chairs": [
+    "Lini Lee {Lini Lee Dblphcxfcbj}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: CMOS Device Modeling",
+     "authors": [
+      "Philip Tan Beow Yew"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Mohd Amrallah Mustafa {Mohd Amrallah Mustafa Dblpbegxbefj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Development of Pre-dyed Dye-sensitized and Perovskite Solar Cells",
+     "authors": [
+      "Akinori Konno"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Mohd Amrallah Mustafa {Mohd Amrallah Mustafa Dblpbegxbefj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Radio Frequency Energy Harvesting for Healthcare Wearable",
+     "authors": [
+      "Harikrishnan Ramiah {Harikrishnan Ramiah Dblpbcdxdfij}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "Wan Zuha Wan Hasan {Wan Zuha Wan Hasan Dblpbddxcfge}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "RRAM for Compute-in-Memory: From Inference to Training",
+     "authors": [
+      "Shimeng Yu {Shimeng Yu Dblpgaxbbdfi}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 4",
+   "chairs": [
+    "Wan Zuha Wan Hasan {Wan Zuha Wan Hasan Dblpbddxcfge}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "New issues and proposals for new technology development seen from application examples of AI + CONNECTED technology for automotives",
+     "authors": [
+      "Masami Ikura"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 5",
+   "chairs": [
+    "Fakhrul Zaman Rokhani {Fakhrul Zaman Rokhani Dblpcexgjcb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Intelligent Systems with Ultra-Wide Power-Performance Adaptation - Going Well beyond the Diminishing Returns of Voltage Scaling",
+     "authors": [
+      "Massimo Alioto {Massimo Alioto Dblpeixehfa}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 6",
+   "chairs": [
+    "Fakhrul Zaman Rokhani {Fakhrul Zaman Rokhani Dblpcexgjcb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The State-of-the-Art and Next Generation Simulation Technologies for Analog, Mixed-Signal and Memory Design",
+     "authors": [
+      "Bo Chen"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 7",
+   "chairs": [
+    "Nasri Sulaiman {Nasri Sulaiman Dblpfcxfiab}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Towards Energy-Autonomous Bluetooth-Low-Energy Radios for IoT Applications",
+     "authors": [
+      "Pui-In Mak {Pui-In Mak Dblpibxgcce}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 8",
+   "chairs": [
+    "Asral Bahari Jambek {Asral Bahari Jambek Dblpbgbxhdgi}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Security of Edge AI – A new challenge to deep learning accelerators",
+     "authors": [
+      "Chip-Hong Chang {Chip-Hong Chang Dblpjfxbdh}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 9",
+   "chairs": [
+    "Kalai Selvan Subramaniam"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Technology as an Enabler For Sustainable Growth – The Opportunity Ahead",
+     "authors": [
+      "Suresh Kumar"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Analog and Mixed Signal Circuits and Systems 1",
+   "chairs": [
+    "Mohd Tafir Mustaffa {Mohd Tafir Mustaffa Dblpbdhxjbff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Resistor-Less CMOS Bandgap Reference with High-Order Temperature Compensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-speed CMOS ramp generator using proteretic comparator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fully-differential inverter-based OTA with improved composite transistors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An inverter-based OTA using improved composite transistors and bulk-driven common-mode rejection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Active Feedback Coefficient Tuning Technique for Compensating Time-Constant Variations in Continuous-Time Delta-Sigma Modulators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Digital Circuits and Systems 1",
+   "chairs": [
+    "Maryam Mohd Isa",
+    "Duy-Hieu Bui {Duy-Hieu Bui Dblpbedxaeag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Approximate Adder with Reduced Error and Optimized Design Metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Area-Efficient Finite Field Multiplication in $\\text{GF} (2^{n})$ Using Single-Electron Transistors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 22nm CMOS 0.2V 13.3nW 16T SRAM Using Dynamic Leakage Suppression and Half-Selected Free Technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 20 GHz 8-bit All-N-Transistor Logic CLA Using 16-nm FinFET Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sensitivity of FinFET Adders to PVT Variations and Sleep Transistor as a Mitigation Strategy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Artificial Intelligent Circuits and Systems",
+   "chairs": [
+    "Luthffi Idzhar Ismail {Luthffi Idzhar Ismail Dblpijxbbdaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Moving Drones for Wireless Coverage in a Three-Dimensional Grid Analyzed via Game Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Social Distancing Surveillance System via Inverse Perspective Mapping and Fixed-point Quantization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibration method for improving the linearity of analog-to-digital converters in CMOS image sensor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Imaging System and Technologies & Multimedia Systems and Applications",
+   "chairs": [
+    "Asral Bahari Jambek {Asral Bahari Jambek Dblpbgbxhdgi}",
+    "Tutun Juhana {Tutun Juhana Dblpfhxdaie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Motion Assisted Video-based Stereo Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stereo Point Cloud Refinement for 3D Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Quality Far Infrared Image Colorization Based on Generative Adversarial Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Real Time Video Stabilizer Based on Feature Trajectories and Global Mesh Warping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Neural Networks and Neuromorphic Engineering",
+   "chairs": [
+    "Nasri Sulaiman {Nasri Sulaiman Dblpfcxfiab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Study on Accuracy Improvement of Small Object Detection Using Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multilayer Perceptron Training Accelerator using Systolic Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Techniques for Extending Service Time for Memristor-based Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analog and Mixed Signal Circuits and Systems 2",
+   "chairs": [
+    "Mohd Tafir Mustaffa {Mohd Tafir Mustaffa Dblpbdhxjbff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asynchronous Time-domain Amperometric Sensor Interface For a Wide Range of Cdl",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A PVT-Robust Closed-Loop Dynamic Amplifier Using Three-Stage Floating Inverter Amplifier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Novel Gate Tracking and N-well Control Circuit for $2\\times \\text{VDD}$ Tolerant I/O Buffer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "$2 \\times \\text{VDD}$ Tolerant I/O with Considerations of Hot-Carrier Degradation and Gate-Oxide Reliability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Digital Circuits and Systems 2",
+   "chairs": [
+    "Kalai Selvan Subramaniam",
+    "Kwen Siong Chong {Kwen-Siong Chong Dblpfdxfjdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Digital Random Number Generator Based on Regular Sampling of Double Scroll Chaos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Random Number Generator Based on Metastability of Oscillators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and implementation of GPIO subsystem using external foundry I/O buffer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Digital Background Correction for Channel Mismatch and Third-Order Nonlinearity of TI-ADCs with VCOs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Novel March Test Algorithm Optimization Strategy for Improving Unlinked Faults Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication Circuits and Systems & Signal Processing, Control and Communications",
+   "chairs": [
+    "Nasri Sulaiman {Nasri Sulaiman Dblpfcxfiab}",
+    "Khanh N. Dang {Khanh N. Dang Dblpbiexfdei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Post-Processing of K-best MIMO Detection for High-Order Modulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Linear-Dynamic Programming for Reliability Control in Wind Energy Conversion Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "RF Integrated Circuit Design and Energy Harvesting",
+   "chairs": [
+    "Jasronita Jasni {Jasronita Jasni Dblpbfhxcgfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Broadband Tri-Coil Based Transformer Design for mm-wave Cascode Amplifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 0.1V Input Energy Harvesting Charge Pump with Dynamic Gate Biasing and Capacitance Scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Differential RF Front-end CMOS Transformer Matching for Ambient RF Energy Harvesting Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Tail Biased Class-C Voltage-Controlled-Oscillator with Double-Balanced Mixer Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of Diode-Connected and Cross-Connected CMOS Rectifiers with Adaptive Tuning for RF Energy Harvesting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Wideband CMOS Power Amplifier with Integrated Digital Linearizer and Tunable Transformer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Digital Circuits and Systems & Digital Signal Processing",
+   "chairs": [
+    "Lini Lee {Lini Lee Dblphcxfcbj}",
+    "Anastacia Alvarez {Anastacia B. Alvarez Dblpifxjhgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Automation Program for March Algorithm Fault Detection Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 2.5-GHz 2×VDD 16-nm FinFET Digital Output Buffer with Slew Rate and Duty Cycle Self-Adjustment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Digraph Filter Design Based on Directed Laplacian Matrix and Least Squares Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Multi-Source Direction of Arrival Estimation Using a Single Acoustic Vector Sensor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Nano electronics, Devices and System Integration & Sensors and Interfaces & Automotive Circuits and Systems",
+   "chairs": [
+    "Haslina Jaafar {Haslina Jaafar Dblpcjjxcbii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SD-PUF: An Area Efficient PUF Design with Signature Improvement for Spintronic Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MAGIC-Based Nonvolatile Binary Counters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A $118\\ \\text{dB}\\Omega$ 190 MHz CMOS Transimpedance Amplifier Using Phase Compensator for MEMS Beam Oscillator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Readout Circuit for Tactile Sensor with Crosstalk Suppression and Non-Uniformity Compensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Process Compensated Diagnostic Circuit For Impending Fault Detection In SRAM Write Drivers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analog and Mixed Signal Circuits and Systems 3",
+   "chairs": [
+    "Suhaidi Shafie {Suhaidi Shafie Dblpjaxbaiic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low Power Sample-and-Hold Circuit with Improved Dynamic Bias for Pipelined ADC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monolithic Implementation of Chaos Modulated VCO-based Random Number Generator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CMOS Temperature Sensor Integrated with High-Speed 10-bit Differential SAR ADC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Chips High-Speed and High-Voltage Amplifier",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biomedical and Healthcare Circuits and Systems",
+   "chairs": [
+    "Tong Boon Tang {Tong Boon Tang Dblpghxbega}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 10-bit Current-Steering DAC for Urinary Bladder Volume Measurement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fourier-Domain OCT Imaging Processor with Improved Memory Efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A real-time correlational combination algorithm to improve SNR for multi-channel neural recordings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power/Energy Devices, Circuits and Systems & Integrated Power Management Unit (PMU)",
+   "chairs": [
+    "Norhafiz Azis {Norhafiz Azis Dblpdibxcaig}",
+    "Yongfu Li {Yongfu Li Dblpjdxiejjyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Isolated ZVS DC/DC Converter with Diode-connected MOSFET in Rectifier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of 12nm Graphene Flakes in TiO2/G Composite for High Power Conversion in DSSCs: *Note: Sub-titles are not captured in Xplore and should not be used",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 1.2 μW, 1.7 μVrms ECG Acquisition IC with Low-Noise Amplifier and Full-Digital Heartbeat Detector",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A $2.8μA, sub-$1μs Output-Capacitorless LDO with Transient Detecting Control Technique",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analog and Mixed Signal Circuits and Systems 4",
+   "chairs": [
+    "Asrulnizam Abd Manaf {Asrulnizam Bin Abd Manaf Dblpbcaxdjec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A low-power 6-bit successive approximation register ADC using a new split capacitor array method",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Electronic Design Automation & High Speed and Optical Wire lined Circuits and Systems",
+   "chairs": [
+    "Kalai Selvan Subramaniam"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Game Theory Model for Multi Robot Cooperation in Industry 4.0 Scenarios",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theoretical and Experimental Analysis of Traveling Salesman Walk Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Synthesis of 3-D Crossbars for Flow-based Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 720-mVpp 224-Gb/s PAM4 Optical Receiver with Multiple Peaking Techniques in 130-nm SiGe BiCMOS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "100Gb/s PAM-4 VCSEL Driver and TIA for Short-Reach 400G-1.6T Optical Interconnects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GeronCAS Workshop (technology for older adults)",
+   "chairs": [
+    "Lini Lee {Lini Lee Dblphcxfcbj}",
+    "Yang Wei Lim {Yang Wei Lim Dblpceexheij}"
+   ],
+   "items": []
+  }
+ ],
+ "dblp": {
+  "Dblpbegxbefj": "146/1459",
+  "Dblpjaxbaiic": "90/10882",
+  "Dblpfcxfiab": "52/5801",
+  "Dblpcixbiff": "28/1855",
+  "Dblpbcixbabb": "128/1011",
+  "Dblpghxbega": "67/1460",
+  "Dblphcxfcbj": "72/5219",
+  "Dblpbcdxdfij": "123/3589",
+  "Dblpbddxcfge": "133/2564",
+  "Dblpgaxbbdfi": "60/11358",
+  "Dblpcexgjcb": "24/6921",
+  "Dblpeixehfa": "48/4750",
+  "Dblpibxgcce": "81/6224",
+  "Dblpbgbxhdgi": "161/7368",
+  "Dblpjfxbdh": "95/137",
+  "Dblpbdhxjbff": "137/9155",
+  "Dblpbedxaeag": "143/0406",
+  "Dblpijxbbdaf": "89/11305",
+  "Dblpfhxdaie": "57/3084",
+  "Dblpfdxfjdi": "53/5938",
+  "Dblpbiexfdei": "184/5348",
+  "Dblpbfhxcgfc": "157/2652",
+  "Dblpifxjhgi": "85/9768",
+  "Dblpcjjxcbii": "299/2188",
+  "Dblpdibxcaig": "381/2086",
+  "Dblpjdxiejjyc": "93/8499-2",
+  "Dblpbcaxdjec": "120/3942",
+  "Dblpceexheij": "244/7489"
+ }
+}

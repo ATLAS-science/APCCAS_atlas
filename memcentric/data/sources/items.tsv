@@ -1,0 +1,9 @@
+# One row per programme item of Memory-Centric Design. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://apccas2026.org/?page_id=495
+2026	talk	Organizing committee	Bokyung Kim [organizer]#122/9032-1	https://apccas2026.org/?page_id=495
+2026	session	Programme		https://apccas2026.org/?page_id=495
+2026	invited	Memory-Centric Computing for AI Agents: From In-Memory Circuits to Agent-Aware Systems	Bonan Yan#161/0839	https://apccas2026.org/?page_id=495
+2026	invited	Algorithms for Neuromorphic Computing: Designing Efficient Spiking Neural Networks	Youngeun Kim#	https://apccas2026.org/?page_id=495
+2026	invited	Energy-Efficient AI Processors for Emerging Mobile Robots	Dongyun Kam#234/4038	https://apccas2026.org/?page_id=495
+2026	panel	Research Opportunities and Career Development in AI Hardware and Circuits & Systems	Bokyung Kim [moderator]#122/9032-1	https://apccas2026.org/?page_id=495

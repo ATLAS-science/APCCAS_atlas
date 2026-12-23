@@ -1,0 +1,49 @@
+# Records that are not research papers of APCCAS. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# demo: live demonstrations. keynote: talks printed in the proceedings. talk: the one-page summaries of the plenary
+# speakers of 2004. skip: greetings of the organizers.
+# key, kind, year, pages, title
+doi:10.1109/apccas.2004.1412665	talk	2004	xiii-xiii	The high walls have crumpled
+doi:10.1109/apccas.2004.1412666	talk	2004	xiv-xiv	Can shannon's channel capacity be challenged?
+doi:10.1109/apccas.2004.1412667	talk	2004	xv-xv	Strategies for high-tech academia uprising in 21 century
+doi:10.1109/apccas.2004.1412668	talk	2004	xvi-xvi	Design of OTA-C oscillators and current-mode filters using network transposition
+doi:10.1109/apccas.2004.1412669	talk	2004	xvii-xvii	A location system using asynchronous distributed sensors
+doi:10.1109/apccas.2004.1412670	talk	2004	xviii-xviii	Ear-type systems
+doi:10.1109/apccas.2004.1412671	talk	2004	xix-xix	The world of flatness
+conf/apccas/Temes08	keynote	2008	1-6	New architectures for low-power delta-sigma analog-to-digital converter.
+conf/apccas/Usami08	keynote	2008	1220-1223	Powder RFID chip technology.
+conf/apccas/YooC08	keynote	2008	7-11	Body channel communication for low energy BSN/BAN.
+conf/apccas/Jamuar10	skip	2010	1	Welcome message.
+conf/apccas/LingSRC10	skip	2010	1	Technical program co-chairs' message.
+conf/apccas/DeepuZLWL14	demo	2014	177-178	Live demonstration: An ECG-on-Chip for wearable wireless sensors.
+conf/apccas/LinKFS14	demo	2014	173-174	Live demonstration: A battery smart sensor for smart grid.
+conf/apccas/MoriyamaIMN14	demo	2014	167-168	Live Demo: Sensor network system for rainwater grid: APCCAS track selection: System and networks for safe and secure life.
+conf/apccas/SutisnaLNKO14	demo	2014	171-172	Live demonstration: Hardware-software co-verification for very large scale SoC using synopsys HAPS platform.
+conf/apccas/UwaiLSONS14	demo	2014	175-176	Live demonstration: IEEE802.11 wireless LAN system verification platform.
+conf/apccas/YangLWH14	demo	2014	179-180	Live demonstration: A 3D die-level integration platform.
+conf/apccas/YehCH14	demo	2014	165-166	Live demonstration: A low-power high-level synthesis system.
+conf/apccas/ZhangZG14	demo	2014	169-170	Live demonstration: FPGA based 3840×2160 video decoding and displaying system.
+conf/apccas/AdionoFPASLF16	demo	2016	736-737	Live demonstration: MINDS - Meshed and internet networked devices system for smart home: Track selection: Embedded systems.
+conf/apccas/BaekECIKIFE16	demo	2016	740-741	Live demonstration: Signal flow platform implementation into retinal cell pathway.
+conf/apccas/GwonKSL16	demo	2016	746-747	Live demonstration: AHB based digital filter for low power mobile healthcare system.
+conf/apccas/HuangYWCCL16	demo	2016	738-739	Live demonstration: MorFPGA duo platform with dual-camera support.
+conf/apccas/LeeOJLKL16	demo	2016	744-745	Live demonstration: An FPGA based hardware compression accelerator for Hadoop system.
+conf/apccas/ShinOLL16	demo	2016	748-749	Live demonstration: CAN FD controller for in-vehicle network.
+conf/apccas/TruongPYMAK16	demo	2016	742-743	Live demonstration: Memristor synaptic array with FPGA-implemented neurons for neuromorphic pattern recognition.
+conf/apccas/ZeinolabedinDJS16	demo	2016	734-735	Live demonstration: A 128-channel spike sorting processor featuring 0.175 μW and 0.0033 mm2 per Channel in 65-nm CMOS.
+conf/apccas/Gwee20	keynote	2020	i	Hardware Attack and Assurance with Machine Learning: A Security Threat to Circuits and Systems.
+conf/apccas/Liu20	keynote	2020	i	IoT and Blockchain: Technologies, Challenges, and Applications.
+conf/apccas/ChangCHCWL24	demo	2024	804	Live Demonstration: A Soft Mist Inhaler with Sound and Motion Sensors for Improving Drug Usage Efficiency.
+conf/apccas/ChenSYWC24	demo	2024	1	NoC AI Chip Integration for Industrial IoT Fault Diagnosis and Notification System.
+conf/apccas/ChuangJHHCL24	demo	2024	811	Live Demonstration: Low Cost AES-256 Circuit Design and Application.
+conf/apccas/HuangYCTT24	demo	2024	1	Live Demonstration: Low Power and Real-Time Obstacle Avoidance System with CMOS Image Sensor and Spiking Neural Network.
+conf/apccas/KoL24	demo	2024	1	Live Demonstration: A Study on Monitoring Canine Emotional Changes through Heart Rate Variability.
+conf/apccas/Ku0LCL24	demo	2024	805	Live Demonstration: An AIoT Wearable ECG Patch with Cloud Platform for Cardiac Disease Detection.
+conf/apccas/LiaoKLL24	demo	2024	1	Live Demonstration: Portable Stimulation System for Transcutaneous Auricular Vagus Nerve Stimulation.
+conf/apccas/Miro-PanadesLBK24a	demo	2024	810	Live Demonstration: A 772μJ/frame ImageNet Feature Extractor Accelerator on HD Images at 30FPS.
+conf/apccas/ShiL24	demo	2024	1	Live Demonstration: AI-Based Arrhythmia Detection with Wearable ECG and Cloud Platform for Dog Health Monitoring.
+conf/apccas/WuCP24	demo	2024	1	Live Demonstration: Defect Detection in Material Extrusion with Multimodal Large Language Model.
+doi:10.1109/apccas64421.2026.11831331	demo	2026	1-1	Live Demonstration: Neuromorphic Tri-Axial Sensor (NTAS)
+doi:10.1109/apccas64421.2026.11831437	demo	2026	1-1	Live Demonstration: Animal Ear-Like Hazardous Sound Detection Device
+doi:10.1109/apccas64421.2026.11831485	demo	2026	1-1	Live Demonstration: Real-Time Audio Decomposition with the NASIC
+doi:10.1109/apccas64421.2026.11831537	demo	2026	1-1	Live Demonstration: Prototype Evaluation System for CAM-Based Massive-Parallel SIMD Matrix Core
+doi:10.1109/apccas64421.2026.11831547	demo	2026	1-1	Live Demonstration: Spy-Photo Prevention System Using High-Frequency Sound Beacon
